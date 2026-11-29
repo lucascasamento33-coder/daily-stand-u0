@@ -1,74 +1,4 @@
 {
-  "2026-11-18": [
-    {
-      "title": "Ecuadorean Fishermen Sue Over Deadly U.S. Military Campaign",
-      "facts": "Ecuadorean fishermen who survived a U.S. military boat strike have filed the first lawsuit against the Trump administration over what they're calling a secretive campaign that's killed more than 240 people."
-    },
-    {
-      "title": "Ukraine Destroys Key Section of Putin's Crimean Bridge",
-      "facts": "Ukraine's military severely damaged the strategic bridge linking Russia to occupied Crimea in what officials in Kyiv are calling an unprecedented attack. President Zelensky says the missile and drone assault took weeks of planning and execution."
-    },
-    {
-      "title": "Beijing Ramps Up Campaign Painting Japan as Military Threat",
-      "facts": "China's running a coordinated campaign to portray Japan as an aggressor and emerging military danger, according to an analysis by The Times tracking Beijing's rhetoric. The effort represents an intensification of China's war of words against its neighbor, with state media and official channels pushing the narrative systematically."
-    },
-    {
-      "title": "Sudan's War Trauma Fuels Wave of Drug Addiction",
-      "facts": "The anguish and trauma from Sudan's ongoing civil war are driving a surge in drug addiction among the country's young people. Health workers say they're seeing growing numbers of youth turning to drugs as a way to cope with the psychological toll of the conflict."
-    },
-    {
-      "title": "Democrats Win Senate Majority After Alaska Upset",
-      "facts": "Mary Peltola just pulled off one of the year's biggest political surprises, defeating two-term incumbent Dan Sullivan in Alaska to flip a seat that hasn't gone blue in nearly a decade. The win gives Democrats 56 seats in the Senate, a significant majority that'll reshape the balance of power in Washington."
-    },
-    {
-      "title": "Federal Judge Rules Trump's U.S. Attorney Pick Acted Unlawfully",
-      "facts": "A federal judge has declared that Bill Essayli is operating unlawfully as U.S. attorney in Los Angeles, delivering a sharp rebuke to the Trump administration's appointment process."
-    },
-    {
-      "title": "A.I. Gun Detector Mistakes Doritos for Weapon in Baltimore School",
-      "facts": "Four Baltimore high school students are suing after police handcuffed and searched them because an artificial intelligence system flagged a bag of Doritos as a gun. The school had installed A.I.-powered gun-detection technology meant to spot weapons and prevent shootings, but the system apparently confused the chip bag's shape or packaging for a firearm."
-    },
-    {
-      "title": "Debt Ceiling Crisis Looms as February Deadline Approaches",
-      "facts": "The federal government could slam into its borrowing limit as soon as February, according to new projections from the Bipartisan Policy Center. That's the moment when the Treasury Department runs out of room to issue new debt\u2014and it's coming up fast."
-    },
-    {
-      "title": "Federal Reserve Governor Refuses White House Hearing Over Due Process Concerns",
-      "facts": "Federal Reserve Governor Lisa Cook won't show up to a White House hearing unless the process gets a major overhaul, her lawyers announced. They're calling the proceeding a \"facade\" and arguing it doesn't meet basic standards of fairness or due process."
-    },
-    {
-      "title": "Britain Braces for 26 Percent Surge in Energy Bills This January",
-      "facts": "Household energy bills in the UK are forecast to jump 26 percent starting in January, adding \u00a3443 a year to what families are already paying. The increase is hitting just as new inflation figures show prices rising again across the board, compounding the squeeze on British households."
-    },
-    {
-      "title": "S&P 500 Breaks Through Key Technical Level",
-      "facts": "The S&P 500 just punched through its 200-day moving average, a line in the sand that technical analysts watch religiously. Breaking below that level is typically read as a bearish signal\u2014a sign that the market's losing momentum and could be headed for more pain."
-    },
-    {
-      "title": "Homebuilder Confidence Hits 14-Year Low as Buyers Pull Back",
-      "facts": "Homebuilders are facing their worst stretch of confidence since the financial crisis, and the numbers tell a pretty stark story. The National Association of Home Builders reported that builder sentiment has sunk to a 14-year low, with affordability woes keeping potential buyers on the sidelines."
-    },
-    {
-      "title": "White Sox Lock Down Dustin May in Three-Year Deal",
-      "facts": "The Chicago White Sox just landed starting pitcher Dustin May on a three-year contract worth $52.5 million, addressing what's been a glaring hole in their rotation. It's a significant investment for a team that's struggled to find consistent pitching, and May brings both upside and risk to the South Side."
-    },
-    {
-      "title": "Pochettino Exits USMNT on a High Note",
-      "facts": "Mauricio Pochettino coached his final game for the United States men's national team, and he's leaving on the best terms imaginable. Christian Pulisic delivered a stunning bicycle kick that helped the Americans punch their ticket to the Concacaf Nations League semifinals, capping off what players and fans are calling a perfect farewell."
-    },
-    {
-      "title": "LeBron James Sues AI Sports-Betting App Over Unauthorized Use of Identity",
-      "facts": "LeBron James is taking legal action against the makers of an AI-powered sports-betting app that's been marketing itself as \"Bron.\" The NBA superstar filed suit Tuesday, alleging the company deliberately violated his publicity rights and trademarks by using his nickname and artificially generated images of him to promote their platform. James's legal team is calling it a \"willful, bad-faith tactic\" designed to capitalize on his fame without permission or compensation."
-    },
-    {
-      "title": "Kansas Star Tyran Stokes Leaves Game Injured, MRI Scheduled",
-      "facts": "Tyran Stokes, the Kansas freshman who's projected to be the number one pick in the 2027 NBA draft, had to be helped off the court Tuesday night during the Jayhawks' win at UNLV. Stokes left the game early in the second half and is now scheduled for an MRI to determine the extent of the injury."
-    },
-    {
-      "title": "Extended Claude for Teachers Access",
-      "facts": "Anthropic's pushing its free Claude for Teachers program all the way to July 2028, giving U.S. K-12 educators another three years of no-cost access to the full platform."
-    }
-  ],
   "2026-11-19": [
     {
       "title": "Colombia's New President Courts Controversy at Every Turn",
@@ -713,6 +643,68 @@
       "section": "Claude & AI",
       "title": "Claude Ship Can Now Approve Your Pull Requests By Policy",
       "facts": "Anthropic just shipped something that changes the game for engineering teams running autonomous code workflows: Claude Ship can now review, fix, and approve pull requests based on policy rules you define upfront. This isn't Claude suggesting changes you then manually merge\u2014it's Claude executing the full review-approve-merge cycle on its own, following guardrails you set."
+    }
+  ],
+  "2026-11-29": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "10-Year Treasury Holds Near 4.85% as Refi Window Tightens for NYC Owners",
+      "facts": "The 10-year Treasury is sitting at 4.85% this week, and that's the number driving every conversation about multifamily financing right now. Agency lenders and banks still price their loans off that benchmark, so if you've got a refi coming due or you're trying to close an acquisition, you're looking at spreads that make deals pencil a lot tighter than they did two years ago."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "NYC Rent Freeze Survives Second Legal Challenge as Judge Backs Mamdani Process",
+      "facts": "Mayor Mamdani's rent freeze just cleared another court hurdle, and this time the judge didn't mince words in backing the administration's handling of the Rent Guidelines Board. Judge Lantry dismissed the landlord coalition's challenge and upheld the freeze, ruling that Mamdani didn't predetermine the outcome\u2014despite his very public campaign promise to freeze rents."
+    },
+    {
+      "section": "World News",
+      "title": "Illegal Gold Mines Become Disease Incubators Across Latin America",
+      "facts": "Gold just hit record prices, and that's setting off a deadly chain reaction across Latin America's rainforests. Illegal mining operations have exploded to meet the unprecedented demand for the precious metal, but these makeshift mines are turning into breeding grounds for some of the world's most dangerous diseases."
+    },
+    {
+      "section": "World News",
+      "title": "Spain's Prime Minister Faces Tight Election After Housing Defeat",
+      "facts": "Spaniards are heading to the polls today after Prime Minister Pedro S\u00e1nchez called a snap election following a stunning parliamentary defeat. Lawmakers rejected his proposed changes to the country's housing laws, forcing S\u00e1nchez to roll the dice on an early vote he wasn't planning to hold."
+    },
+    {
+      "section": "World News",
+      "title": "Google Halts Belgian Data Center After Illegal Construction Ruling",
+      "facts": "Google's been forced to stop construction on an artificial intelligence data center in Belgium after authorities ruled the work illegal. The tech giant had been building the facility to support its growing AI operations, but it ran into a legal wall over permits and environmental compliance."
+    },
+    {
+      "section": "World News",
+      "title": "Pakistan Deploys Troops to Saudi Arabia as Houthi Threat Grows",
+      "facts": "Pakistan's sending troops to Saudi Arabia to help bolster the kingdom's defenses against attacks from Yemen's Houthi forces. The deployment was announced just as Houthi media reported a Saudi attack on the Ras Isa port in Yemen, underscoring how tense the region remains."
+    },
+    {
+      "section": "US News",
+      "title": "Republicans Fracture Over Trump Movement After Election Losses",
+      "facts": "The Republican Party is tearing itself apart over what comes next for the MAGA movement President Trump launched. The fight's escalating inside the GOP after what party insiders are calling a midterm wipeout, with factions battling over whether to double down on Trump's brand of politics or chart a new course."
+    },
+    {
+      "section": "US News",
+      "title": "More Than 50,000 Still Without Power After Thanksgiving Storm",
+      "facts": "Thanksgiving weekend turned dark for tens of thousands of families on the East Coast, and it's still not over. More than 50,000 customers were sitting without electricity Saturday night, days after a powerful storm ripped through the region toppling trees and snapping power lines."
+    },
+    {
+      "section": "Sports",
+      "title": "Toronto Spends Record $115 Million on a Reliever as Rotation Gamble Continues",
+      "facts": "The Toronto Blue Jays just handed a relief pitcher the richest contract a reliever has ever received in baseball history. Adrian Morejon, a left-hander, agreed to a five-year, $115 million deal that shatters previous records for bullpen arms and signals Toronto's all-in approach to competing in the American League East."
+    },
+    {
+      "section": "Sports",
+      "title": "Manchester United Faces Genuine Threat of Relegation Under Pochettino",
+      "facts": "Manchester United is in a relegation fight, and the new manager isn't sugarcoating it. Mauricio Pochettino told reporters this week that the club's storied history won't keep them in the Premier League, warning bluntly that \"you cannot win only with the badge and with the history.\" United's in serious trouble\u2014the kind of trouble that has Pochettino mapping out a survival plan rather than talking about Champions League football."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Wizards Fire Coach Keefe After Four Dismal Seasons",
+      "facts": "The Washington Wizards have fired head coach Brian Keefe following another blowout loss, this time to the Magic. Keefe's tenure ends with a 50-173 record across four seasons\u2014one of the worst coaching runs in recent NBA history."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Karpathy Builds Civilization-Style Map of America Using Claude Code and 31 Federal Data Sets",
+      "facts": "Andrej Karpathy just released something that shows where Claude Code is heading\u2014and it's not another chatbot demo. The Anthropic researcher set Claude loose on 31 different federal data sets and had it build a playable, Civilization-style map of the entire United States, complete with terrain, resources, population centers, and infrastructure layers."
     }
   ]
 }
