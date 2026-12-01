@@ -31,6 +31,8 @@ GITHUB_REPO       = os.environ["GITHUB_REPO"]
 GMAIL_USER        = os.environ["GMAIL_USER"]
 GMAIL_APP_PASS    = os.environ["GMAIL_APP_PASS"]
 YOUR_EMAIL        = os.environ["YOUR_EMAIL"]
+# Model alias (no date) so a model retirement does not silently kill the brief. Override with env var BRIEF_MODEL.
+BRIEF_MODEL       = os.environ.get("BRIEF_MODEL", "claude-sonnet-5-5")
 
 SECTION_ORDER = [
     "US Real Estate (NYC Focus)",
@@ -603,7 +605,7 @@ The full story ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ�
 Output only the story in this format. No preamble."""
 
         msg = client.messages.create(
-            model="claude-sonnet-4-5-20250929",
+            model=BRIEF_MODEL,
             max_tokens=1200,
             messages=[{"role": "user", "content": prompt}]
         )
@@ -702,7 +704,7 @@ CLAUDE CAPABILITY SPOTLIGHT - DAILY TUTORIAL (NOT NEWS): - FIRST CHECK the headl
                           recent_titles=recent_titles, extra_note=extra, n_stories=n_stories)
 
     msg = client.messages.create(
-        model="claude-sonnet-4-5-20250929",
+        model=BRIEF_MODEL,
         max_tokens=4500 if section == "US Real Estate (NYC Focus)" else 2500,
         messages=[{"role": "user", "content": prompt}]
     )
@@ -733,7 +735,7 @@ Label each story only by its headline ÃÂÃÂÃÂÃÂÃÂÃ
     prompt = build_prompt("World News", all_headlines, is_monday=is_monday,
                           recent_titles=recent_titles, extra_note=extra, n_stories=4)
     msg = client.messages.create(
-        model="claude-sonnet-4-5-20250929",
+        model=BRIEF_MODEL,
         max_tokens=3000,
         messages=[{"role": "user", "content": prompt}]
     )
@@ -758,7 +760,7 @@ ECONOMY SECTION RULES:
                           recent_titles=recent_titles, extra_note=extra, n_stories=3)
 
     msg = client.messages.create(
-        model="claude-sonnet-4-5-20250929",
+        model=BRIEF_MODEL,
         max_tokens=2500,
         messages=[{"role": "user", "content": prompt}]
     )
