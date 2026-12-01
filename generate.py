@@ -1357,20 +1357,22 @@ def main():
 
 
 def send_mms_alert(error_msg):
-    """Send an MMS to phone when the brief generator fails."""
+    """Email an alert when the brief fails (Verizon email-to-text no longer works).
+    Goes to ALERT_EMAIL if set, otherwise YOUR_EMAIL."""
+    to_addr = os.environ.get("ALERT_EMAIL", YOUR_EMAIL)
     try:
         msg = MIMEMultipart()
         msg["From"] = GMAIL_USER
-        msg["To"] = "5514868234@vzwpix.com"
-        msg["Subject"] = "Daily Brief Error"
-        body = "Daily Brief FAILED:\n" + str(error_msg)[:1000]
+        msg["To"] = to_addr
+        msg["Subject"] = "\u26a0 Daily Brief problem: " + (str(error_msg).strip().splitlines() or ["error"])[-1][:80]
+        body = "Daily Brief problem:\n\n" + str(error_msg)[:3000]
         msg.attach(MIMEText(body, "plain"))
         with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
             s.login(GMAIL_USER, GMAIL_APP_PASS)
-            s.sendmail(GMAIL_USER, "5514868234@vzwpix.com", msg.as_string())
-        print("MMS alert sent.")
+            s.sendmail(GMAIL_USER, to_addr, msg.as_string())
+        print("Alert email sent.")
     except Exception as e:
-        print("Failed to send MMS alert:", e)
+        print("Failed to send alert email:", e)
 
 
 if __name__ == "__main__":
