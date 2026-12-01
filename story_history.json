@@ -625,47 +625,102 @@
     {
       "section": "US Real Estate (NYC Focus)",
       "title": "Ten-Year Treasury Punches Back Above 5%",
-      "facts": "The 10-year Treasury yield has moved back above 5%, according to CNBC and Mortgage Professional America. That reverses the dip to 4.85% we were tracking earlier this week."
+      "facts": "The ten-year Treasury yield is back above 5%, and that's a long way from the 4.85% we were tracking earlier this week. Both CNBC and Mortgage Professional America flagged the move today."
     },
     {
       "section": "US Real Estate (NYC Focus)",
-      "title": "Slate Deploys $166 Million Construction Loan for Astoria Multifamily Project",
-      "facts": "Slate Property Group has closed a $166 million construction loan for a multifamily project in Astoria, Queens. REBusinessOnline, Law360, and citybiz all reported the financing."
+      "title": "Landmarks Commission Clears Way to Demolish West-Park Presbyterian",
+      "facts": "The Landmarks Preservation Commission voted Tuesday to approve a hardship application for West-Park Presbyterian Church at 165 West 86th Street on the Upper West Side. That vote strips the building of its landmark status and clears the path for demolition."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Slate Provides $166 Million Construction Loan for Astoria Multifamily Project",
+      "facts": "Slate Property Group has deployed a $166 million construction loan for a multifamily project in Astoria, Queens. REBusinessOnline, Law360, and citybiz all reported the financing."
     },
     {
       "section": "Economy",
-      "title": "Unions Tell Democrats to Put Health Care First",
-      "facts": "Labor leaders have a message for the lawmakers they helped elect: fix health care. Union officials say they want Democrats in Congress to make it the top item on their agenda."
+      "title": "Amazon Taps a Dot-Com-Era Playbook to Pay for AI",
+      "facts": "Amazon is looking to borrow as much as $15 billion, and the tool it's reaching for dates back to the dot-com years. The company plans to raise the money by issuing convertible notes."
+    },
+    {
+      "section": "Economy",
+      "title": "Unions Tell Their Congressional Allies: Fix Health Care Costs",
+      "facts": "Labor leaders have a message for the lawmakers they helped elect: health care is the priority. Unions are putting health care at the top of their wish list for Democrats in Congress."
+    },
+    {
+      "section": "Economy",
+      "title": "Ford Ends Car Production in Cologne After More Than a Century",
+      "facts": "Ford is ending car production in Germany after more than 100 years. The carmaker says it will stop making cars at its factory in Cologne because it can't see a way to make the site profitable."
     },
     {
       "section": "US Stocks",
-      "title": "Corporate Insiders Are Buying the Dip Again",
-      "facts": "Executives are putting their own money into their own companies, and they're doing it at a pace Wall Street hasn't seen in three years. Corporate insiders bought shares in November at the highest rate since then, according to the latest look at insider activity."
+      "title": "Micron Jumps 6.7% on a Chip-Stock Rally With No Company News",
+      "facts": "Micron Technology shares rose 6.7% on Monday, nearly ten times the 0.7% gain in the S&P 500. The company put out no earnings report and no SEC filing around the move."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Salesforce Reports Wednesday, With the Stock Priced Below the Market",
+      "facts": "Salesforce shares closed Monday at $193.56, and the company reports earnings on Wednesday, December 2. The stock is down about 14% over the past year with dividends counted, while the S&P 500 gained about 9%."
     },
     {
       "section": "World News",
-      "title": "Spain's Conservatives Win the Vote but Need Vox to Govern",
-      "facts": "Spain's election has produced a winner who still can't count on a majority. The conservatives came first in Sunday's vote, but they can't form a government without the support of the anti-immigration party Vox."
+      "title": "Xi Pledges \"Firm Support\" to Kim as North Korean Leader Arrives in Beijing",
+      "facts": "Kim Jong Un is now in China, and he's already heard what he came for. On the first day of his state visit, Chinese President Xi Jinping vowed \"firm support\" to the North Korean leader."
+    },
+    {
+      "section": "World News",
+      "title": "Spain's Conservatives Win, But Vox Holds the Key",
+      "facts": "Spain's conservatives won Sunday's election, but winning isn't the same as governing. They can't form a majority without the support of Vox, the anti-immigration party."
+    },
+    {
+      "section": "World News",
+      "title": "India's Plan to Redraw Parliament Clears Its First Hurdle",
+      "facts": "India's government has taken the first step toward the biggest overhaul of its parliament in half a century. Bills introduced by Prime Minister Narendra Modi's government passed the lower house this week."
+    },
+    {
+      "section": "World News",
+      "title": "Eisenkot Says He Has the Deals to Replace Netanyahu",
+      "facts": "Israeli opposition leader Gadi Eisenkot says he's done it. He has struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu."
     },
     {
       "section": "US News",
-      "title": "Schumer Holds Off a Challenge to Return as Majority Leader",
-      "facts": "Schumer is back in the top job, and the way he got there says a lot about how Senate politics actually works. The veteran of almost 50 years in Congress held off a challenge to his leadership."
+      "title": "Supreme Court Review of AR-15 Ban Rattles Sandy Hook Families",
+      "facts": "For the Sandy Hook families, a law they fought for is about to face the nation's highest court. The Supreme Court is reviewing Connecticut's ban on AR-15-style weapons."
+    },
+    {
+      "section": "US News",
+      "title": "How Trump Made More Than a Billion Dollars in Crypto",
+      "facts": "President Trump made more than a billion dollars from crypto in just one year. That figure comes from a New York Times investigation that took more than a year to put together."
+    },
+    {
+      "section": "US News",
+      "title": "Schumer Holds Off Challenge to Return as Majority Leader",
+      "facts": "Chuck Schumer has his job back, and he got it the old-fashioned way: by working the inside game. The veteran of almost 50 years in Congress held off a challenge to return as majority leader."
     },
     {
       "section": "Sports",
-      "title": "Manchester United Loses Its Director of Football in the Middle of a Survival Fight",
-      "facts": "Jason Wilcox is out as Manchester United's director of football, and the club has confirmed he's gone. The exit lands at a delicate moment."
+      "title": "Baseball Braces for a Lockout, and Few Expect a Quick Fix",
+      "facts": "The clock is running down to 11:59 p.m. Eastern, and when it hits, baseball's labor fight moves from the negotiating table to a lockout."
+    },
+    {
+      "section": "Sports",
+      "title": "Padres Lock Up Closer Mason Miller With $83 Million Extension",
+      "facts": "The San Diego Padres have paid a closer like an ace. Sources told ESPN the Padres and Mason Miller have agreed to a six-year, $83 million contract extension."
     },
     {
       "section": "Basketball (NBA & College)",
-      "title": "Redick Wants Answers on How Doncic Is Being Officiated",
-      "facts": "JJ Redick says Luka Doncic is being reffed by \"football rules,\" and he plans to take it up with the league. The Lakers coach said he intends to reach out to the league office to discuss how the officials are treating his MVP candidate."
+      "title": "Redick Wants Answers From the League on How Luka Doncic Is Being Officiated",
+      "facts": "Lakers coach JJ Redick says Luka Doncic is being officiated by \"football rules,\" and he plans to take that complaint straight to the league office. Redick said he intends to reach out to the NBA to discuss how Doncic, an MVP candidate, is being called."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Adam Silver \"Open-Minded\" About Shorter NBA Games to Protect Stars",
+      "facts": "NBA commissioner Adam Silver says he's willing to consider shortening games, and the reason is injuries to the league's biggest names. Silver told ESPN on Monday that he's \"open-minded\" about the idea."
     },
     {
       "section": "Claude & AI",
-      "title": "Prompt-Injection Defense for Headless Agents: Split the Reader From the Actor",
-      "facts": "Cisco and Anthropic just announced they're securing Claude Cowork with Cisco's AI Defense, which is a good reminder that the real attack surface on your Mac mini is the text your agents read, not the model itself. The elite pattern here is to break the lethal trifecta."
+      "title": "Prompt-Injection Defense: Split the Reader From the Actor",
+      "facts": "Your Gmail-facing scheduled tasks are your biggest attack surface, and the fix isn't a better system prompt. It's architecture."
     }
   ]
 }
