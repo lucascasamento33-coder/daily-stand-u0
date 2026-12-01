@@ -775,7 +775,7 @@ ECONOMY SECTION RULES:
 def parse_stories(raw, section):
     n = SECTION_STORY_COUNTS.get(section, 3)
     stories = []
-    blocks = re.findall(r"###\s*(.*?)\s*###", raw, re.DOTALL)
+    blocks = [b for b in re.split(r"###", raw) if "TITLE:" in b]  # tolerate shared ### separators
     for block in blocks:
         block = block.strip()
         title_match = re.search(r"TITLE:\s*(.+)", block)
