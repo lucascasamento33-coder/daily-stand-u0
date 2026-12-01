@@ -34,6 +34,11 @@ YOUR_EMAIL        = os.environ["YOUR_EMAIL"]
 # Model alias (no date) so a model retirement does not silently kill the brief. Override with env var BRIEF_MODEL.
 BRIEF_MODEL       = os.environ.get("BRIEF_MODEL", "claude-sonnet-5-5")
 
+
+def _msg_text(msg):
+    """Join the text blocks of a response (newer models return thinking blocks first)."""
+    return "".join(getattr(b, "text", "") for b in msg.content if getattr(b, "type", "") == "text")
+
 SECTION_ORDER = [
     "US Real Estate (NYC Focus)",
     "Economy",
@@ -606,10 +611,10 @@ Output only the story in this format. No preamble."""
 
         msg = client.messages.create(
             model=BRIEF_MODEL,
-            max_tokens=1200,
+            max_tokens=4000,
             messages=[{"role": "user", "content": prompt}]
         )
-        all_stories_raw.append(msg.content[0].text.strip())
+        all_stories_raw.append(_msg_text(msg).strip())
         print(f"  ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ {region_name} story written")
 
     return "\n\n".join(all_stories_raw)
@@ -705,10 +710,10 @@ CLAUDE CAPABILITY SPOTLIGHT - DAILY TUTORIAL (NOT NEWS): - FIRST CHECK the headl
 
     msg = client.messages.create(
         model=BRIEF_MODEL,
-        max_tokens=4500 if section == "US Real Estate (NYC Focus)" else 2500,
+        max_tokens=10000 if section == "US Real Estate (NYC Focus)" else 8000,
         messages=[{"role": "user", "content": prompt}]
     )
-    return msg.content[0].text.strip()
+    return _msg_text(msg).strip()
 
 
 
@@ -736,10 +741,10 @@ Label each story only by its headline ÃÂÃÂÃÂÃÂÃÂÃ
                           recent_titles=recent_titles, extra_note=extra, n_stories=4)
     msg = client.messages.create(
         model=BRIEF_MODEL,
-        max_tokens=3000,
+        max_tokens=9000,
         messages=[{"role": "user", "content": prompt}]
     )
-    return msg.content[0].text.strip()
+    return _msg_text(msg).strip()
 
 
 def summarize_economy(client, us_headlines, world_headlines, is_monday=False, recent_titles=None):
@@ -761,10 +766,10 @@ ECONOMY SECTION RULES:
 
     msg = client.messages.create(
         model=BRIEF_MODEL,
-        max_tokens=2500,
+        max_tokens=8000,
         messages=[{"role": "user", "content": prompt}]
     )
-    return msg.content[0].text.strip()
+    return _msg_text(msg).strip()
 
 
 def parse_stories(raw, section):
