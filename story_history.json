@@ -1,66 +1,4 @@
 {
-  "2026-11-21": [
-    {
-      "title": "Mexican Army Captures Top Drug Lord in Fierce Gunbattle",
-      "facts": "The Mexican military just landed one of its most significant cartel arrests in years\u2014Fausto Isidro Meza Flores, better known as El Chapo Isidro, is now in custody after a firefight broke out during his capture. He was on the FBI's ten most wanted list and had been evading authorities for more than a decade."
-    },
-    {
-      "title": "Britain and EU Quietly Dismantle Brexit Barriers",
-      "facts": "A decade after Britain voted to leave the European Union, London and Brussels are now systematically removing the trade barriers that Brexit created. The two sides have been rolling back customs checks, easing regulatory friction, and restoring cooperation on everything from security to data sharing."
-    },
-    {
-      "title": "Russian Missiles Strike Polish Territory",
-      "facts": "Russian missiles have hit Polish soil, and Warsaw is accusing Moscow of intentional provocation. Poland's government says the strikes were deliberate, raising the stakes in an already tense standoff between NATO and Russia."
-    },
-    {
-      "title": "Iraqi Forces Move Into Iran-Backed Militia Stronghold",
-      "facts": "Iraqi army and police units have entered territory controlled by Kataib Hezbollah for the first time in over a decade, marking a rare challenge to one of Iran's most powerful proxy militias. The deployment puts government forces inside areas that have effectively been off-limits since the militia consolidated power during the fight against ISIS."
-    },
-    {
-      "title": "Federal Court Strikes Down Pregnant Workers' Protection Law",
-      "facts": "A federal appeals court just wiped out a law designed to protect pregnant workers, ruling it unconstitutional because Congress passed it using proxy voting during the COVID-19 pandemic. The Fifth Circuit Court of Appeals handed down the decision, saying the remote voting procedure violated the Constitution's requirement that lawmakers be physically present to pass legislation."
-    },
-    {
-      "title": "Washington State Hits Company with $9 Million Fine After Fatal Tank Implosion",
-      "facts": "Washington state just levied a nine-million-dollar fine against Nippon Dynawave Packaging after investigators determined the company knew conditions at its Longview plant were unsafe before a tank implosion killed a worker. State safety officials say the company ignored warning signs that could have prevented the tragedy."
-    },
-    {
-      "title": "California Couple Charged with Murdering Son-in-Law in Suburban Park",
-      "facts": "A pair of California grandparents are facing murder charges after prosecutors say they gunned down their son-in-law in a suburban park while he spent time with his three children. Jonathan McKinsey, 40, was killed in what authorities are calling a targeted attack, and his wife's parents are now behind bars."
-    },
-    {
-      "title": "Commerce Approved A.I. Chip Sales to Chinese Military-Linked Firms",
-      "facts": "Lawmakers just released confidential documents showing the Commerce Department approved sales of more than 800,000 advanced A.I. chips to Chinese companies\u2014including some with ties to China's military."
-    },
-    {
-      "title": "GTA 6 Breaks Records With $3.8 Billion Opening Day",
-      "facts": "Grand Theft Auto VI just pulled in $3.8 billion in a single day, smashing every entertainment launch record in history. That figure beats every video game debut ever and dwarfs even the biggest single-day box office hauls from Hollywood blockbusters."
-    },
-    {
-      "title": "S&P 500 Enters Correction Territory After Tech Rout",
-      "facts": "The S&P 500 just slid into correction territory, dropping 8.6% for the week in one of the worst selloffs since 2020. That means the index is now down more than 10% from its recent peak\u2014the technical definition of a correction that signals investors are getting nervous."
-    },
-    {
-      "title": "Mortgage Rates Hold Steady Despite Market Turmoil",
-      "facts": "Mortgage rates aren't budging despite this week's massive stock sell-off, and that's leaving would-be buyers scratching their heads. Even with lower energy prices and significant turbulence in equities markets, the Fed is maintaining what experts are calling a very hawkish stance on monetary policy."
-    },
-    {
-      "title": "Home Equity Borrowing Poised for Multi-Year Run",
-      "facts": "Home equity lines of credit and second mortgages are likely to stay busy through at least 2027, and the so-called lock-in effect is the main reason why. Lenders are reporting that homeowners locked into low first-mortgage rates are increasingly tapping equity instead of selling and refinancing at today's higher rates."
-    },
-    {
-      "title": "Kane Faces Months on Sidelines After Ankle Injury",
-      "facts": "Ballon d'Or winner Harry Kane is facing several months out of action after tearing a ligament in his left ankle during Bayern Munich's draw with Cologne. It's a devastating blow for both the striker and his club, coming right in the middle of Bayern's push for silverware across multiple competitions."
-    },
-    {
-      "title": "Harden Passes Kobe for Third-Most 50-Point Games in NBA History",
-      "facts": "James Harden just etched his name deeper into basketball history. The star guard dropped 51 points in what analysts are calling a \"vintage\" performance, marking the 26th time he's reached the 50-point mark in his career."
-    },
-    {
-      "title": "Claude Extended Thinking Just Helped Crack Math's Most Famous Problem",
-      "facts": "A mathematician at Anthropic claims he's solved the Riemann hypothesis\u2014the most famous unsolved problem in mathematics, standing for 167 years\u2014and he says Claude's extended thinking mode was central to the proof. The Riemann hypothesis deals with the distribution of prime numbers, and it's so fundamental that hundreds of other mathematical theorems depend on it being true."
-    }
-  ],
   "2026-11-22": [
     {
       "title": "Mexico Captures \"Most Dangerous\" Cartel Leader in Coordinated Operation",
@@ -721,6 +659,113 @@
       "section": "Claude & AI",
       "title": "Prompt-Injection Defense: Split the Reader From the Actor",
       "facts": "Your Gmail-facing scheduled tasks are your biggest attack surface, and the fix isn't a better system prompt. It's architecture."
+    }
+  ],
+  "2026-12-02": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Ten-Year Holds Above 5% While Refi Crunch Warnings Pile Up",
+      "facts": "A ten-year Treasury yield sitting above 5% is the number every multifamily owner with a maturity on the calendar is staring at. CNBC reports it's holding there as traders look ahead to jobs data."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Flatbush Collapse Fallout: DOB Halts Work at 36 Sites",
+      "facts": "Thirty-six construction sites are now stopped in the wake of the Flatbush collapse. The Department of Buildings investigated 167 projects tied to the fallout and temporarily shut down nearly a quarter of them."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Multi-Housing News Ranks October's Top Five NYC Multifamily Sales",
+      "facts": "Multi-Housing News has published its list of the top five NYC multifamily building sales for October 2026, the kind of monthly scorecard operators use to gauge where pricing really sits. The summary we have doesn't include the buyers, sellers, prices, or unit counts, so I'm not going to put numbers on any of it."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "421-a Tax Breaks Expire, Putting Rent Discounts at Risk",
+      "facts": "Bisnow is flagging a problem for owners of buildings that benefited from 421-a: as those tax breaks expire, the rent discounts attached to them are at risk. The headline doesn't give the building counts, timelines, or the specific mechanics, so treat this as an early flag."
+    },
+    {
+      "section": "Economy",
+      "title": "Warren Buffett Dies at 96",
+      "facts": "Warren Buffett has died at the age of 96, and the tributes started almost immediately. Former presidents Barack Obama and Bill Clinton were among those leading them."
+    },
+    {
+      "section": "Economy",
+      "title": "Nvidia's Huang Grilled for 12 Hours Over China Spy Scandal",
+      "facts": "Jensen Huang spent about twelve hours answering questions from lawmakers, and Republicans say they left unconvinced. They described the Nvidia CEO as evasive."
+    },
+    {
+      "section": "Economy",
+      "title": "White House Says Lutnick Will Testify Before Senate Banking Committee",
+      "facts": "The White House has reversed course. Commerce Secretary Howard Lutnick will appear before the Senate Banking Committee after all."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Executives Are Buying Their Own Stocks at a Three-Year High",
+      "facts": "Company insiders have been putting their own money on the line, and they did it more in November than at any point in three years. Executives bought shares in their own companies last month at the highest rate since 2023."
+    },
+    {
+      "section": "US Stocks",
+      "title": "The 2027 Risks Wall Street May Be Underpricing",
+      "facts": "One research firm thinks investors are getting too comfortable about 2027. Its warning is that markets are complacent about how much monetary tightening is coming, how sticky inflation could prove, and the potential for a sudden growth shock."
+    },
+    {
+      "section": "World News",
+      "title": "Pentagon Says China Tested a New Space-Based Weapon",
+      "facts": "The Pentagon says China has tested a new weapon in space. That's the claim, and it's the kind that gets attention in Washington, Beijing and well beyond."
+    },
+    {
+      "section": "World News",
+      "title": "Draft U.S. Arctic Strategy Would Push Allies to Spend More",
+      "facts": "A draft U.S. strategy for the Arctic would lean on America's allies to pay more for security in the far north."
+    },
+    {
+      "section": "World News",
+      "title": "Filipinos Watch Duterte's Trial With Sorrow, Anger and Cheer",
+      "facts": "In the Philippines, families who lost loved ones in Rodrigo Duterte's so-called war on drugs are watching a moment they've long waited for. The former president is now being tried in The Hague."
+    },
+    {
+      "section": "World News",
+      "title": "Winter Storm Exposes Gaza's Fragile Shelters",
+      "facts": "A winter storm has torn through Gaza's shelters, and at least 20,000 tents are flooded. Displaced Palestinians are facing a harsh winter with torn tarpaulins as their main protection against the rain and cold."
+    },
+    {
+      "section": "US News",
+      "title": "Emails Describe How a Corruption Probe of Tom Homan Was Shut Down",
+      "facts": "One of the emails cites \"resource limitations\" as the reason an investigation into a senior adviser to President Trump was stopped. That adviser is Tom Homan, the president's border czar."
+    },
+    {
+      "section": "US News",
+      "title": "U.S. Attorney Boutros Faces Misconduct Inquiry Over Failed 'Broadview Six' Case",
+      "facts": "U.S. Attorney Andrew Boutros is about to take the stand in front of a federal judge, and the subject is his own office's conduct."
+    },
+    {
+      "section": "US News",
+      "title": "Federal Election Commission Hasn't Met in 19 Months as 2028 Race Looms",
+      "facts": "The agency charged with policing federal campaign finance hasn't held a meeting in 19 months. That's the Federal Election Commission, and it now has a backlog of more than 300 cases."
+    },
+    {
+      "section": "Sports",
+      "title": "Baseball Locks Out Its Players as Salary Cap Fight Boils Over",
+      "facts": "The lockout is no longer a threat. It's here."
+    },
+    {
+      "section": "Sports",
+      "title": "USWNT Stunned by Jamaica in First-Ever Loss, Misses Concacaf W Final",
+      "facts": "Jamaica just did something no one had done before. The Jamaicans beat the United States women's national team 1-0 on Tuesday in Mansfield, Texas."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Haliburton Is Back, and the Pacers Notice Right Away",
+      "facts": "Tyrese Haliburton is back on the floor for the Pacers, and it clearly meant something to the whole building. He played for the first time since October 26 after sitting out with a strained hamstring."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Mavericks Reverse Course, Will Build New Arena in Downtown Dallas",
+      "facts": "The Mavericks have changed their minds about where they're going to play. The team reached a deal with the city of Dallas to build a new arena and entertainment complex in downtown Dallas, in an area near City Hall."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Claude on Your Wrist: Treat the Watch as a Voice Front Door to Your Mac Mini",
+      "facts": "Claude now has an Apple Watch app you can talk to, and the non-obvious play is to stop thinking of it as a tiny chatbot. Think of it as an intake valve for the 24/7 machine you already have running."
     }
   ]
 }
