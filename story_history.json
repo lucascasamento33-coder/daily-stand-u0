@@ -1,38 +1,4 @@
 {
-  "2026-11-22": [
-    {
-      "title": "Mexico Captures \"Most Dangerous\" Cartel Leader in Coordinated Operation",
-      "facts": "Mexican authorities arrested Fausto Isidro Meza Flores in a dramatic shootout, nabbing a man U.S. officials called the most dangerous criminal in Mexico."
-    },
-    {
-      "title": "South Korea's Education Minister Steps Down Over Exam Security Fiasco",
-      "facts": "South Korea's education minister resigned after announcing last-minute anti-cheating measures just two days before the country's high-stakes college entrance exam\u2014a move that sparked immediate public outrage. Choi Kyo-jin admitted the new rules, which included loud phone alerts and eyeglass inspections to prevent AI-assisted cheating, caused chaos and confusion for hundreds of thousands of students."
-    },
-    {
-      "title": "Federal Judge Blocks Trump Homelessness Policy Overhaul",
-      "facts": "A federal judge in Rhode Island just halted the Trump administration's plan to fundamentally reshape how the country addresses homelessness. The ruling blocks an effort to shift federal aid away from housing subsidies toward treatment programs for mental illness and addiction."
-    },
-    {
-      "title": "Trump Signs Bill Ending the Penny",
-      "facts": "The penny is officially done. President Trump signed legislation Friday that formally ends production of the one-cent coin, more than a year after the U.S."
-    },
-    {
-      "title": "Senate Passes Bill to Speed Up Housing Construction Approvals",
-      "facts": "The Senate just voted 62-33 to pass the BAAJA measure, a bill designed to cut through the red tape slowing down federally backed housing projects across the country. Housing advocates are celebrating the milestone, calling it one of the most significant federal moves on housing supply in years."
-    },
-    {
-      "title": "Kansas City Current Win First NWSL Championship",
-      "facts": "The Kansas City Current are champions for the first time in franchise history, beating the Washington Spirit 2-1 to claim the NWSL Championship. Alex DiBernardo scored what turned out to be the winner with an Olimpico goal\u2014that's a shot straight from a corner kick that goes directly into the net without anyone touching it."
-    },
-    {
-      "title": "Wembanyama Drops 50 Points in Just 18 Minutes of Action",
-      "facts": "Victor Wembanyama put together one of the most efficient scoring performances the NBA has seen in years, dropping 50 points against the Pelicans on Sunday\u2014and he did it in just 18 minutes of game time. It's his third career 50-point game, a remarkable milestone for a player still early in his career."
-    },
-    {
-      "title": "Claude AI Helps Mathematician Tackle the Riemann Hypothesis",
-      "facts": "A mathematician working at Anthropic claims he's proved the Riemann Hypothesis\u2014one of the most famous unsolved problems in all of mathematics\u2014and he says Claude AI was part of the breakthrough. Two independent groups of mathematicians have now verified the proof, lending credibility to what would be a historic achievement in number theory."
-    }
-  ],
   "2026-11-23": [
     {
       "title": "Colombia Marks Decade Since Historic Peace Accord",
@@ -766,6 +732,113 @@
       "section": "Claude & AI",
       "title": "Claude on Your Wrist: Treat the Watch as a Voice Front Door to Your Mac Mini",
       "facts": "Claude now has an Apple Watch app you can talk to, and the non-obvious play is to stop thinking of it as a tiny chatbot. Think of it as an intake valve for the 24/7 machine you already have running."
+    }
+  ],
+  "2026-12-03": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Fed Hikes Expected This Month and Again Early Next Year",
+      "facts": "Reuters reports the Federal Reserve is expected to raise interest rates this month and again early next year. For anyone holding floating-rate debt, that's a second leg of tightening already priced into the conversation."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Nearly 80,000 NYC Apartments Could Lose Rent Protections",
+      "facts": "The New York Post is reporting that nearly 80,000 New York City apartments could lose their rent protections, with tenants facing big rent hikes as a result. The headline doesn't spell out the mechanism, the timeline, or which buildings are affected, so treat the number as a flag, not a finished picture."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "JLL Arranges Long Island City Multifamily Refinancing",
+      "facts": "JLL has arranged a refinancing of about $19.3 million for a Long Island City multifamily property, according to Yield PRO and Multifamily & Affordable Housing Business. Yield PRO puts it at $19.25 million."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Citi Field Casino Clears Public Design Commission",
+      "facts": "The $8 billion casino complex that Mets owner Steve Cohen wants next to Citi Field just got a key approval. On Monday, the city's Public Design Commission voted 7-1 to approve the hotel and casino component of Metropolitan Park."
+    },
+    {
+      "section": "Economy",
+      "title": "Hiring Is Up and Immigration Is Down, and the Labor Market Is Feeling Both",
+      "facts": "Two forces are pulling on America's labor market at once, and they don't point in the same direction. More jobs are being created, while fewer immigrants are arriving to fill them."
+    },
+    {
+      "section": "Economy",
+      "title": "Lutnick Sets Dec. 17 Date for Closed-Door Senate Testimony on Nvidia",
+      "facts": "Here's what's new: Commerce Secretary Howard Lutnick now has a date. He's set to testify before a Senate committee on December 17, under oath but behind closed doors."
+    },
+    {
+      "section": "Economy",
+      "title": "UK Petrol Prices Post Biggest Monthly Drop on Record",
+      "facts": "Petrol prices in Britain fell by 16 pence in November, the largest monthly drop on record. For drivers, that's a welcome change at the pump after a rough stretch."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Salesforce Slides as Light Guidance Revives Growth Worries",
+      "facts": "Salesforce investors got the report they were bracing for, and they didn't like it. The stock is falling hard after the company's earnings, and the reason is the outlook rather than the past quarter."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Cybersecurity Stocks Jump and Bitcoin Slumps After Big Tech's Encryption Warning",
+      "facts": "A warning about encryption has split the market in two. Cybersecurity stocks jumped while bitcoin slumped, after Anthropic, Microsoft and OpenAI were among the companies saying organizations must strengthen their security now."
+    },
+    {
+      "section": "World News",
+      "title": "Russian Strikes Hit Kyiv's Opera House and a Shopping Centre as Air Defences Are Overwhelmed",
+      "facts": "Firefighters were nearly finished putting out the flames at Kyiv's drone-struck opera house when a second building nearby was gutted. The day wasn't over yet."
+    },
+    {
+      "section": "World News",
+      "title": "Record 15,754 Migrants Reach Spain's Canary Islands in a Single Month",
+      "facts": "Spain's interior ministry says 15,754 migrants reached the Canary Islands by boat from West Africa in November. That's a record."
+    },
+    {
+      "section": "World News",
+      "title": "Nepal Declares Thousands of Missing Dead After August Floods",
+      "facts": "Nepal has told thousands of families what many feared: their missing relatives are now officially dead. The government had previously listed more than 5,500 people as missing after the August floods."
+    },
+    {
+      "section": "World News",
+      "title": "Iran Looks to Regional Neighbours to Offset US Trade Restrictions",
+      "facts": "Iran is turning to its neighbours to cushion the blow of American economic pressure. Al Jazeera reports that Tehran is eyeing stronger economic ties through the ECO group, a regional bloc."
+    },
+    {
+      "section": "US News",
+      "title": "U.S. Manufacturing Shows Signs of a Rebound on the A.I. Build-Out",
+      "facts": "The artificial intelligence boom is doing something a lot of people didn't expect. It's pulling American factories out of a slump."
+    },
+    {
+      "section": "US News",
+      "title": "Tribal Leaders Say Permitting Bill Leaves Them Feeling Betrayed",
+      "facts": "\"We feel betrayed.\" That's how Native American leaders are describing their reaction to a bipartisan permitting bill in Congress. What stings most is who helped write it."
+    },
+    {
+      "section": "US News",
+      "title": "Telegram That Warned Washington of Pearl Harbor Attack Resurfaces After 85 Years",
+      "facts": "A piece of paper that carried the first warning of the Pearl Harbor attack to Washington has been found again, 85 years later. It's a telegram alerting Washington to the attack, and federal agents tracked it down."
+    },
+    {
+      "section": "Sports",
+      "title": "Baseball's Lockout Day One: Union Vows It Won't Be Bullied on a Salary Cap",
+      "facts": "Hours after MLB owners locked out the players, the head of the players' union came out swinging. The MLBPA leader said the union won't be bullied into accepting the owners' salary-cap proposal."
+    },
+    {
+      "section": "Sports",
+      "title": "Man United Lose a Third Straight League Game as Pochettino Posts Worst Start in 105 Years",
+      "facts": "Manchester United have now lost three league games in a row. That has given Mauricio Pochettino the worst start of any United manager in 105 years."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Suns Send Jalen Green to Pelicans for Dejounte Murray in Swap of Guards",
+      "facts": "Jalen Green is on the move, and so is Dejounte Murray. The Suns are trading Green to the Pelicans for Murray, according to sources who spoke to ESPN."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Doncic's 45-Point Triple-Double Writes a New Line in the NBA Record Book",
+      "facts": "Luka Doncic just did something no one in NBA history has done. He put up 45 points, with at least 10 rebounds, 10 assists and five steals, and the Lakers rallied to win."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Claude Agents on Bedrock: Use the Public Preview as a Second Runtime for Your Mac Mini Tasks",
+      "facts": "Your whole automation stack currently has one point of failure, and it's a Mac mini on a shelf. AWS just put Claude agents into Bedrock in public preview, and the non-obvious play is to treat that as a second runtime for your scheduled tasks, not a new toy."
     }
   ]
 }
