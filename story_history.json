@@ -1,62 +1,4 @@
 {
-  "2026-11-24": [
-    {
-      "title": "Malaysia to Return Thousands of Rohingya Refugees to Myanmar",
-      "facts": "Malaysia's planning to send thousands of Rohingya refugees back to Myanmar, just days after the world's top court ruled that Myanmar committed genocide against the minority group. The timing is stunning\u2014the International Court of Justice issued its genocide ruling only five days ago."
-    },
-    {
-      "title": "Japan Breaks with U.S. to Defend International Criminal Court",
-      "facts": "Japan's new prime minister is openly defying Washington on one of the Trump administration's biggest international targets. Sanae Takaichi welcomed the president of the International Criminal Court this week and pledged to accelerate Japan's financial support for the tribunal\u2014precisely as the White House is working to cripple it."
-    },
-    {
-      "title": "Family Separations at the Northern Border",
-      "facts": "Deportation fears are splitting Haitian families apart at the Canadian border, and it's happening in a way that echoes the chaos of earlier immigration crackdowns. Some family members fleeing north are being denied entry into Canada, then turned back and detained by U.S."
-    },
-    {
-      "title": "Chicago's Tax Incentive Gap",
-      "facts": "A major tax incentive program credited with transforming downtown Chicago has left some of the city's poorest neighborhoods almost entirely behind, according to a new investigation by The Times. The program, designed to spur development and investment, funneled resources and projects into the urban core while low-income areas saw little to none of the benefit."
-    },
-    {
-      "title": "Senior FBI Official Retiring",
-      "facts": "Christopher Raia, the FBI's number-two official, is stepping down before the end of the year, according to sources familiar with the decision. Raia is a veteran agent who's spent years in senior leadership at the bureau, and his departure marks another high-level exit in recent months."
-    },
-    {
-      "title": "Commerce Department Approved Massive AI Chip Sales to Chinese Military-Linked Firms",
-      "facts": "The Commerce Department signed off on sales of more than 800,000 Nvidia AI chips to Chinese companies\u2014some with direct ties to Beijing's military\u2014according to confidential documents lawmakers just released. The approvals are now at the center of a firestorm on Capitol Hill, where members are questioning how such a massive transfer of cutting-edge technology got the green light."
-    },
-    {
-      "title": "French Drugmaker Sanofi Pays $41 Billion for U.S. Biotech Insmed",
-      "facts": "Sanofi just struck the biggest biotech deal in nearly three years, agreeing to pay $41 billion for U.S.-based Insmed in a move that reshapes the global pharmaceutical landscape. The French drugmaker is shelling out that hefty sum to help offset looming patent cliffs\u2014those dreaded moments when blockbuster drugs lose exclusivity and generic competition floods in."
-    },
-    {
-      "title": "Bank of America Maps Out Bull and Bear Traps for Global Investors",
-      "facts": "Bank of America's chief strategist Michael Hartnett is telling clients to stay defensive until global interest rate hikes finally stop\u2014and he's penciling that in for next spring. Hartnett's tactical playbook calls for steering clear of risk until central banks around the world finish their tightening campaigns and financial conditions start to ease."
-    },
-    {
-      "title": "Chip Stocks Power Market's Best Day in Months",
-      "facts": "The S&P 500 just posted its strongest single-day rally since April, riding a three trillion dollar surge in chip stocks back from the brink. Nvidia and its semiconductor peers led the charge on Monday, pulling the broader market out of correction territory\u2014at least temporarily."
-    },
-    {
-      "title": "Raleigh's Zoning Overhaul Delivers a 15% Drop in Rents",
-      "facts": "Raleigh just proved that building more housing actually works. A new study from Pew Research found that the city's inflation-adjusted rents fell 15% between 2022 and 2025, right in the middle of a building boom triggered by zoning reforms."
-    },
-    {
-      "title": "Skubal Signs Record $450 Million Deal With Mets",
-      "facts": "Tarik Skubal just reset the market for elite pitchers. The reigning American League Cy Young winner agreed to a $450 million contract with the New York Mets, making it the largest deal ever handed to a pitcher in baseball history."
-    },
-    {
-      "title": "U.S. Set to Co-Host 2031 Women's World Cup",
-      "facts": "The United States will co-host the Women's World Cup in 2031, FIFA confirmed, bringing the tournament back to American soil for the first time since 2003. The announcement also awarded the 2035 edition to the United Kingdom, mapping out the next decade of women's soccer's marquee event."
-    },
-    {
-      "title": "Nets Lose Rookie Traore for Two Months With Hamstring Injury",
-      "facts": "The Brooklyn Nets will be without rookie guard Nolan Traore for at least the next two months after he strained his right hamstring. The team announced Monday that Traore will be reevaluated in eight to ten weeks, which means he'll miss a significant chunk of his first NBA season."
-    },
-    {
-      "title": "Anthropic Ships Claude Ship: AI That Reviews and Approves Your Pull Requests",
-      "facts": "Anthropic just dropped Claude Ship, and it's a full-loop code review agent\u2014meaning Claude can now review your pull requests, propose fixes, and merge them without you touching the keyboard. The feature went live for GitHub integrations, letting teams route routine PRs straight to Claude for analysis, security checks, and approval."
-    }
-  ],
   "2026-11-25": [
     {
       "title": "Mexico Probes Ex-Prosecutor Who Worked with CIA",
@@ -868,6 +810,108 @@
       "section": "Claude & AI",
       "title": "Honeytokens for Headless Agents: Plant Bait Your Mac Mini Should Never Touch",
       "facts": "Anthropic just published a piece on containing AI agents with honeytokens. The pattern is worth stealing for your 12 scheduled tasks, because it works as a tripwire rather than a wall."
+    }
+  ],
+  "2026-12-05": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Fed Hike Seen Next Week, Two More Penciled In for 2027",
+      "facts": "Reuters says the Fed is expected to raise rates next week, with two more hikes on tap in 2027. That's new since we last checked in."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Rent Freeze Moves From the Courtroom to the Operating Statement",
+      "facts": "The legal fight over the rent freeze is settling, and the argument is shifting to what it does to buildings. Bushwick Daily reports the judge upheld the freeze but called Mayor Mamdani's campaign promise \"irresponsible.\" That's a sharper description than the earlier coverage of the ruling gave."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Brandy Melville Family Likely Behind $31 Million SoHo Buy at 521 Broadway",
+      "facts": "An entity called TMEC Soho has paid $31 million for 521 Broadway, and signs point to the family behind fashion brand Brandy Melville. The property is a five-story, 13,730-square-foot retail and office building between Spring and Broome streets in SoHo."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Bank Multifamily Books Look Healthy Even as Trouble Shows Up Elsewhere",
+      "facts": "Bank multifamily loans appear healthy, even with problems at United Fidelity, according to Multifamily Dive. That headline is the reassurance side of a mixed picture."
+    },
+    {
+      "section": "Economy",
+      "title": "U.S. Employers Cut 6,000 Jobs in November, Yet Unemployment Falls",
+      "facts": "Economists expected the U.S. economy to add 90,000 jobs in November."
+    },
+    {
+      "section": "Economy",
+      "title": "Wall Street Goes Round the Clock as All-Night Trading Starts Sunday",
+      "facts": "Wall Street is about to stop closing for the night. Round-the-clock share trading kicks off this Sunday across five U.S."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Nvidia Delays a Key Filing, Citing \"Material Weaknesses\" as the Stock Slides Further",
+      "facts": "Nvidia's own leaders \"failed to set an appropriate tone.\" That's the company's admission, and it came as Nvidia said it was delaying its 10-Q filing. The company blamed \"material weaknesses\" in its protocols."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Cheniere Energy and Roivant Sciences Get S&P 500 Spots",
+      "facts": "Two companies are about to get a promotion on Wall Street. Cheniere Energy and Roivant Sciences will join the S&P 500 on December 21."
+    },
+    {
+      "section": "World News",
+      "title": "Canadian Pilot Showers Havana With Leaflets Urging Cuba's Government to Fall",
+      "facts": "A small plane buzzed over Havana, and out came leaflets calling for the overthrow of Cuba's government. The man flying it is a Canadian pilot."
+    },
+    {
+      "section": "World News",
+      "title": "Moscow Points to a Dubious \"Transcript\" to Argue Europe Should Stay Out of Ukraine Talks",
+      "facts": "The Kremlin is building a case on a document that few people believe is real. It's a supposed transcript of a conversation between the leaders of France and Britain."
+    },
+    {
+      "section": "World News",
+      "title": "Militants Kill Five and Seize Foreign Hostages at Pakistan's Reko Diq Mine",
+      "facts": "Five people are dead and foreign workers are being held hostage after a militant attack on the Reko Diq mining project in Pakistan's Balochistan province. Australians and South Africans are reportedly among the hostages."
+    },
+    {
+      "section": "World News",
+      "title": "Pilot Rescued After a U.S. Fighter Jet Goes Down in the Strait of Hormuz",
+      "facts": "A U.S. fighter jet has gone down in the Strait of Hormuz, and the pilot has been pulled out alive."
+    },
+    {
+      "section": "US News",
+      "title": "Army Set to Execute Nidal Hasan by Firing Squad at Fort Hood",
+      "facts": "The Supreme Court has declined to step in, which clears the way for the Army to execute Nidal Hasan on Saturday. Hasan, the Fort Hood shooter, will be shot to death by firing squad at Fort Hood, Texas."
+    },
+    {
+      "section": "US News",
+      "title": "RNC Chair Faces Challenge as Republicans Argue Over Life After Midterm Defeats",
+      "facts": "The man President Trump handpicked to run the Republican National Committee is now fighting to keep his job. A challenge to the chair has exposed the party's divide over how to move forward after heavy midterm defeats."
+    },
+    {
+      "section": "US News",
+      "title": "At 88, Maxine Waters Fights a Younger Challenger for a Final Turn as Committee Chair",
+      "facts": "Maxine Waters is 88 years old, and she isn't ready to step aside. The congresswoman wants one more chance to chair a key House committee."
+    },
+    {
+      "section": "Sports",
+      "title": "Purdy Cleared, Garrett Hurting: Week 13 Opens With Quarterback Questions",
+      "facts": "Brock Purdy is back. San Francisco coach Kyle Shanahan says his quarterback is \"good to go\" against the Giants after Purdy missed last week's game with an ankle injury."
+    },
+    {
+      "section": "Sports",
+      "title": "Oakland Roots Fold, Leaving a Hole in the USL Championship",
+      "facts": "Oakland Roots are done. The USL Championship club has ceased operations and won't compete in the 2027 season, the league and the team announced on Friday."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Curry Back at Warriors Practice, Targeting a Return Next Week",
+      "facts": "Stephen Curry is practicing again. The Warriors guard was back on the floor Friday as he works his way back from a torn right oblique muscle."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Wembanyama Drops 40 and Calls the Spurs' Starting Five the NBA's Best",
+      "facts": "Victor Wembanyama scored 40 points Friday night, and afterward he made a bold claim. He said the Spurs have \"the best lineup in the NBA.\" San Antonio beat its opponent 129-122 in the NBA Cup quarterfinals, and the win sends the Spurs on to the semifinals."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Pre-Storage File Checks: Build the Same Gate Before Your Mac Mini Ever Opens an Attachment",
+      "facts": "Anthropic has added pre-storage file checks to Claude Enterprise, and the headline doesn't spell out what the checks look for, so read the docs before assuming anything. The design choice is the useful part."
     }
   ]
 }
