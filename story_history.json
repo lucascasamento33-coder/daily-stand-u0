@@ -1,66 +1,4 @@
 {
-  "2026-11-25": [
-    {
-      "title": "Mexico Probes Ex-Prosecutor Who Worked with CIA",
-      "facts": "A former Mexican prosecutor who fled to the United States is now under investigation for suspected collusion with drug cartels. The twist?"
-    },
-    {
-      "title": "Russia's Leaked Data Reveals Nearly Half a Million Dead in Ukraine",
-      "facts": "Leaked Russian government figures show the country has lost close to 500,000 people since launching its full-scale invasion of Ukraine. The data reveals how profoundly the war has altered mortality patterns across Russia, painting a stark picture of the conflict's human cost."
-    },
-    {
-      "title": "Solomon Islands Signs Security Deal with Australia, Sidelining China",
-      "facts": "The Solomon Islands just signed a new security treaty with Australia that effectively shuts the door on Chinese military ambitions in the Pacific. The accord comes two years after a controversial 2022 agreement between the Solomons and Beijing raised alarm bells across the region, with fears China would establish a military foothold on the strategically located island nation."
-    },
-    {
-      "title": "Israeli Opposition Moves to Form Government as Iran War Looms",
-      "facts": "Israeli opposition leader Eisenkot is making moves to form a new government, but the timing couldn't be more precarious\u2014there's growing speculation that Prime Minister Netanyahu might drag the country into another war with Iran to hold onto power. The question hanging over Israeli politics right now is whether Netanyahu would escalate regional conflict to derail coalition talks and save his own political career."
-    },
-    {
-      "title": "Six Dead in Plane Crash Off Mississippi Coast",
-      "facts": "Divers recovered the remains of six people from a plane that went down near Horn Island off the Mississippi coast, the Coast Guard confirmed. The aircraft crashed in waters near the barrier island, though officials haven't yet released details about what caused it to go down or when exactly the crash occurred."
-    },
-    {
-      "title": "Measles Surge Pushes Families to Cancel Thanksgiving Travel",
-      "facts": "Some new parents are skipping Thanksgiving travel altogether this year, too worried about measles exposure to risk planes, trains, or even long car trips. Measles cases have been climbing across the country, and that's got families with infants rethinking holiday plans they'd normally take for granted."
-    },
-    {
-      "title": "Fuel Leak at Honolulu-Area Power Plant Sparks Backlash",
-      "facts": "A fuel leak at a power plant near Honolulu has set off a political firestorm, with Hawaii's governor and the city's mayor both going after the facility's operator. Governor Josh Green signed an executive order this week requiring immediate reporting of any oil spill, a direct response to what local officials are calling unacceptable delays in notification."
-    },
-    {
-      "title": "Commerce Department Approved Massive Nvidia Chip Sales to Chinese Military-Linked Firms",
-      "facts": "Lawmakers just disclosed that the Commerce Department greenlit sales of more than 800,000 artificial intelligence chips from Nvidia to Chinese companies\u2014and some of those buyers have ties to China's military. The confidential information, now made public, reveals the scale of approvals that went through despite growing national security concerns about advanced semiconductor technology reaching Beijing."
-    },
-    {
-      "title": "White House Set to Unveil Sweeping New Tariffs on Major Trading Partners",
-      "facts": "The United States is preparing to announce a new round of tariffs that would hit many of America's biggest trading partners, including China and the European Union. Details of the plan haven't been fully released yet, but officials say the levies could reshape trade relationships across multiple continents."
-    },
-    {
-      "title": "Britain Faces Another Energy Bill Shock as Gas Prices Surge",
-      "facts": "Household energy bills in the UK are about to jump 26 percent starting in January, pushing the typical annual cost from \u00a31,723 to \u00a32,166. The increase is being driven by a surge in wholesale gas prices, and the regulator Ofgem is raising the price cap that affects millions of homes across Britain."
-    },
-    {
-      "title": "JPMorgan Sees S&P 500 Climbing to 8,200",
-      "facts": "JPMorgan's strategists are calling the current market downturn exactly what investors need to hear\u2014it's actually part of the path to much higher prices. The firm is now projecting the S&P 500 will climb to 8,200, a significant jump from current levels."
-    },
-    {
-      "title": "Pennsylvania Mortgage Company Settles Federal Kickback Case",
-      "facts": "A Pennsylvania mortgage lender just agreed to pay sixty-five thousand dollars to settle allegations that its joint venture arrangement violated federal anti-kickback rules. The case offers a window into how the government's enforcing RESPA\u2014the Real Estate Settlement Procedures Act\u2014when it comes to partnerships between lenders and real estate firms."
-    },
-    {
-      "title": "Steelers Bench Rodgers, Hand Starting Job to Rudolph",
-      "facts": "The Pittsburgh Steelers are making a quarterback change. Coach Mike McCarthy has benched Aaron Rodgers and named Mason Rudolph the new starter."
-    },
-    {
-      "title": "Lakers Join Growing Number of NBA Teams Partnering With Prediction Markets",
-      "facts": "The Los Angeles Lakers announced a partnership with Kalshi on Tuesday, making them the latest NBA franchise to jump into the prediction markets business. It's a sign of how quickly these platforms are spreading through professional sports."
-    },
-    {
-      "title": "Claude Can Now Build You a Desktop App in One Conversation",
-      "facts": "Anthropic just flipped the script on desktop software\u2014Claude can now turn any Artifact you create in a conversation into a standalone Mac or Windows app that runs outside the browser. You chat with Claude, build a tool or interface using Artifacts, and then export it as a native desktop application with one click."
-    }
-  ],
   "2026-11-26": [
     {
       "title": "Brazil Recruits Duped Into Russian Front Lines",
@@ -912,6 +850,103 @@
       "section": "Claude & AI",
       "title": "Pre-Storage File Checks: Build the Same Gate Before Your Mac Mini Ever Opens an Attachment",
       "facts": "Anthropic has added pre-storage file checks to Claude Enterprise, and the headline doesn't spell out what the checks look for, so read the docs before assuming anything. The design choice is the useful part."
+    }
+  ],
+  "2026-12-06": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Nearly $250 Billion in Multifamily Loans Face a Refinancing Test",
+      "facts": "Nearly $250 billion in multifamily loans are heading into a refinancing test, according to Multifamily Executive. The headline doesn't break out loan vintages, maturity dates, or how much of that debt sits in New York City, so treat the figure as a sizing of the national problem rather than a local one."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Rent Freeze Court Tally: Two Wins in Three Challenges",
+      "facts": "The Real Deal's NY Dirt column is now scoring the legal fight over Mayor Mamdani's rent freeze, and the tally is two wins for the mayor out of three court challenges. The summary doesn't say what the third challenge was or how it came out, so that part is unresolved on our end."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Marcus & Millichap Sells Six-Building Brooklyn Multifamily Portfolio for $14.85 Million",
+      "facts": "Marcus & Millichap has closed a $14.85 million sale of a six-property multifamily portfolio in Brooklyn, according to Yield PRO. That works out to roughly $2.5 million per building on average."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "57,000 Rent-Stabilized Apartments Sit Empty Despite Heavy Demand",
+      "facts": "About 57,000 rent-stabilized apartments in New York City are sitting empty even though demand is described as sky-high, according to a Yahoo piece asking why. The summary we have doesn't lay out the explanation, so I won't guess at causes."
+    },
+    {
+      "section": "Economy",
+      "title": "Tax-Loss Harvesting: A $700,000 Question About a Popular Strategy",
+      "facts": "A reader with a $700,000 investment account has a decision to make. Their adviser wants them to sell their mutual funds and begin tax-loss harvesting."
+    },
+    {
+      "section": "Economy",
+      "title": "Anthropic Investor Warns of \"Human Extinction in the Next Few Years\" Without AI Controls",
+      "facts": "Billionaire Jaan Tallinn has issued a stark warning about artificial intelligence. He is an investor in Anthropic, and he told the BBC that if governments don't act, he expects \"human extinction in the next few years.\" His message was that AI has to be kept under human control."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Four \"Chokepoint\" Stocks for Investors Tired of AI Whiplash",
+      "facts": "If the swings in AI stocks have worn you out, one fund manager says there's another way to play the boom. The pitch is to buy the chokepoints."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Jensen Huang's Senate Appearance Left a Different Impression Than Expected",
+      "facts": "The most telling thing about Jensen Huang's trip to the Senate may not have been anything he said. A new column argues the answers weren't the revealing part."
+    },
+    {
+      "section": "World News",
+      "title": "Canada Crowned CONCACAF Women's Champions With 3-1 Win Over Jamaica",
+      "facts": "Canada's women are the new champions of CONCACAF, the governing body for soccer in North and Central America and the Caribbean. They beat Jamaica 3-1 in the final."
+    },
+    {
+      "section": "World News",
+      "title": "MI6 Chief Warns That Merging Conflicts Are Getting Harder to End",
+      "facts": "The head of Britain's foreign intelligence service says the world could be in for some difficult times. In a warning, the chief of MI6 said global conflicts are merging, and that this is making them harder to bring to a close."
+    },
+    {
+      "section": "World News",
+      "title": "Thousands Gather at Bondi Beach One Year After Hanukkah Mass Shooting",
+      "facts": "Thousands of people are gathering at Bondi Beach in Sydney to mark one year since a deadly mass shooting at a Hanukkah celebration. The crowds came to the same stretch of sand that became the scene of the attack."
+    },
+    {
+      "section": "World News",
+      "title": "Israel Says Strike Killed Hamas Military Chief Nafez Sabih",
+      "facts": "The Israeli military says it has killed the man who led Hamas's armed wing. In a statement, the IDF said an overnight strike in Gaza killed Nafez Sabih, the head of Hamas's military wing."
+    },
+    {
+      "section": "US News",
+      "title": "Chuck Schumer Says He'll Retire in 2028",
+      "facts": "Chuck Schumer has set an end date for a career that has run nearly half a century. The New York Democrat says he will retire in 2028."
+    },
+    {
+      "section": "US News",
+      "title": "CIA Director Confirms Alice Huang's Ties to Chinese Intelligence",
+      "facts": "The head of the CIA has now weighed in on a case that mixes spycraft with the race over artificial intelligence. Director John Ratcliffe broadly confirmed Alice Huang's ties to Chinese intelligence."
+    },
+    {
+      "section": "Sports",
+      "title": "Pochettino Gets His First United Win, but Fan Protests Overshadow the Day",
+      "facts": "Mauricio Pochettino finally has a win as Manchester United manager. It came with a lot of noise around it."
+    },
+    {
+      "section": "Sports",
+      "title": "Seiya Suzuki's Padres Contract Won't Be Fully Paid Until 2050",
+      "facts": "Seiya Suzuki will still be collecting checks from the San Diego Padres in December 2050, when he's 56 years old. That's one of the details in his new five-year, $110 million contract."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Warriors Expect Stephen Curry Back Monday After Nine-Game Absence",
+      "facts": "Stephen Curry's return now has a date. The Warriors expect their guard back on the floor Monday night against the Pelicans in New Orleans, sources told ESPN's Shams Charania."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Tatum Calls 27-Point Night a \"Big Step\" in Return From Achilles Tear",
+      "facts": "Jayson Tatum is still early in his recovery from an Achilles tear, and he just put up one of his most encouraging performances yet. He scored an efficient 27 points as Boston beat Detroit in the NBA Cup."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Prompt Caching Gaps: Schedule Your Mac Mini Tasks Around the Cache Clock",
+      "facts": "The New Stack reports that your coffee breaks could be driving up your Claude API bill, and Anthropic has explained why. The headline doesn't give the mechanics, so check the current caching docs for exact lifetimes."
     }
   ]
 }
