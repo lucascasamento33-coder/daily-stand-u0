@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Daily Brief &middot; Sunday, December 6, 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Mono:wght@300;400;500&display=swap');
+:root{--bg:#f5f0e8;--ink:#1a1410;--muted:#7a7060;--dim:#c8c0b0;--rule:#d8d0c0;--accent:#c8390a;--card:#ede8e0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'Lora',Georgia,serif;padding-bottom:130px}
+.mast{border-bottom:3px double var(--ink);padding:16px 20px 12px;text-align:center}
+.mast-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.meta,.badge{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.meta{color:var(--muted)}.badge{color:#2a7a3a;border:1px solid #2a7a3a;padding:2px 8px}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:clamp(42px,12vw,72px);letter-spacing:.04em;line-height:1}
+.logo span{color:var(--accent)}
+.hrule{height:1px;background:var(--ink);margin:8px 0 6px}
+.tagline{font-family:'Lora',serif;font-style:italic;font-size:11px;color:var(--muted)}
+.stats{display:flex;border-bottom:1px solid var(--rule);font-family:'DM Mono',monospace;font-size:10px;color:var(--muted)}
+.stat{flex:1;padding:8px 12px;border-right:1px solid var(--rule);text-align:center}
+.stat:last-child{border-right:none}
+.sv{font-size:18px;color:var(--ink);display:block;font-weight:500}
+.pa-wrap{padding:14px 20px;border-bottom:1px solid var(--rule)}
+.pa{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:var(--bg);border:none;padding:14px;font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.12em;cursor:pointer;transition:background .15s}
+.pa:hover{background:var(--accent)}
+.sh{display:flex;align-items:center;padding:0 20px;margin-top:24px}
+.sl{font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:.25em;color:#fff;padding:3px 10px}
+.sln{flex:1;height:2px;background:var(--rule);margin-left:10px}
+.sl-list{padding:0 20px}
+.card{border-bottom:1px solid var(--rule);padding:14px 0;cursor:pointer;position:relative;transition:background .15s}
+.card:hover,.card.active{background:var(--card);margin:0 -20px;padding:14px 20px}
+.card.active::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent)}
+.kicker{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.num{font-family:'DM Mono',monospace;font-size:9px;color:var(--dim)}
+.stag{font-family:'DM Mono',monospace;font-size:8px;letter-spacing:.15em;text-transform:uppercase;padding:1px 6px;color:#fff;border-radius:1px}
+.stitle{font-family:'Lora',serif;font-size:15px;font-weight:600;line-height:1.35;color:var(--ink);margin-bottom:5px}
+.sbody{font-size:13px;line-height:1.65;color:var(--muted)}
+.bars{display:none;align-items:flex-end;gap:2px;height:14px;margin-top:8px}
+.card.active .bars{display:flex}
+.bars span{display:block;width:3px;border-radius:1px;background:var(--accent);animation:bw .8s ease-in-out infinite}
+.bars span:nth-child(1){height:6px}.bars span:nth-child(2){height:12px;animation-delay:.1s}
+.bars span:nth-child(3){height:8px;animation-delay:.2s}.bars span:nth-child(4){height:14px;animation-delay:.05s}
+.bars span:nth-child(5){height:5px;animation-delay:.15s}
+@keyframes bw{0%,100%{transform:scaleY(.4);opacity:.5}50%{transform:scaleY(1);opacity:1}}
+.footer{padding:20px;font-family:'DM Mono',monospace;font-size:9px;color:var(--dim);border-top:1px solid var(--rule);margin-top:20px;text-align:center;line-height:1.8}
+.player{position:fixed;bottom:0;left:0;right:0;background:var(--ink);border-top:3px solid var(--accent);padding:10px 16px 20px;z-index:100}
+.pnow{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.pnow-t{color:#f5f0e8;font-size:10px;flex:1;margin-left:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pctrl{display:flex;align-items:center;gap:10px}
+.pbtn{width:42px;height:42px;border-radius:50%;background:var(--accent);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .15s}
+.pbtn:hover{background:#e04010}.pbtn:active{transform:scale(.95)}.pbtn svg{fill:white}
+.pskip{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.pskip svg{fill:rgba(255,255,255,.6)}
+.pw{flex:1}
+.pt{width:100%;height:3px;background:rgba(255,255,255,.12);border-radius:2px;cursor:pointer;margin-bottom:4px}
+.pf{height:100%;background:var(--accent);border-radius:2px;width:0%;transition:width .5s linear}
+.tr{display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:rgba(255,255,255,.35)}
+.spd{font-family:'DM Mono',monospace;font-size:10px;color:rgba(255,255,255,.5);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:5px 8px;cursor:pointer;border-radius:2px}
+</style>
+</head>
+<body>
+<div class="mast">
+  <div class="mast-top">
+    <span class="meta">SUNDAY, DECEMBER 6, 2026</span>
+    <span class="badge">  AI GENERATED</span>
+  </div>
+  <div class="logo">Daily <span>Brief</span></div>
+  <div class="hrule"></div>
+    <div class="tagline">Sunday, December 6, 2026 &middot; 19 stories &middot; ~43 min</div>
+</div>
+<div class="stats">
+  <div class="stat"><span class="sv">19</span>Stories</div>
+    <div class="stat"><span class="sv">8</span>Sections</div>
+  <div class="stat"><span class="sv">~43m</span>Duration</div>
+</div>
+<div class="pa-wrap">
+  <button class="pa" onclick="startAll()">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+    PLAY ALL STORIES
+  </button>
+</div>
+<div class="sh"><span class="sl" style="background:#2a7a3a">RE   NYC</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="0" data-speech="RE   NYC. Nearly $250 Billion in Multifamily Loans Face a Refinancing Test. Nearly $250 billion in multifamily loans are heading into a refinancing test, according to Multifamily Executive. The headline doesn&#39;t break out loan vintages, maturity dates, or how much of that debt sits in New York City, so treat the figure as a sizing of the national problem rather than a local one. The rate backdrop makes it hard to ignore. Reuters says the Fed is expected to raise rates next week, with two more hikes on tap in 2027, and TRT World puts next week&#39;s expected move at 25 basis points. The ten-year Treasury was reported above 5% earlier this week, and that&#39;s the benchmark agency lenders and banks price from. For an NYC owner with a maturity coming up, that means refinancing at a much higher coupon than the loan being replaced. Anyone on floating-rate debt faces higher carry costs with each hike. There&#39;s a counterweight on the bank side: Multifamily Dive reports that bank multifamily loans look healthy despite problems at United Fidelity. A healthy bank book doesn&#39;t mean easy credit, though, especially on rent-stabilized collateral where the rent freeze caps income growth. If you&#39;ve got paper maturing in the next year or two, the lender conversations are worth having now, before the rate path firms up." onclick="playStory(0)">
+<div class="kicker"><span class="num">01</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">Nearly $250 Billion in Multifamily Loans Face a Refinancing Test</div>
+<div class="sbody">Nearly $250 billion in multifamily loans are heading into a refinancing test, according to Multifamily Executive. The headline doesn&#39;t break out loan vintages, maturity dates, or how much of that debt sits in New York City, so treat the figure as a sizing of the national problem rather than a local one. The rate backdrop makes it hard to ignore. Reuters says the Fed is expected to raise rates next week, with two more hikes on tap in 2027, and TRT World puts next week&#39;s expected move at 25 basis points. The ten-year Treasury was reported above 5% earlier this week, and that&#39;s the benchmark agency lenders and banks price from. For an NYC owner with a maturity coming up, that means refinancing at a much higher coupon than the loan being replaced. Anyone on floating-rate debt faces higher carry costs with each hike. There&#39;s a counterweight on the bank side: Multifamily Dive reports that bank multifamily loans look healthy despite problems at United Fidelity. A healthy bank book doesn&#39;t mean easy credit, though, especially on rent-stabilized collateral where the rent freeze caps income growth. If you&#39;ve got paper maturing in the next year or two, the lender conversations are worth having now, before the rate path firms up.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="1" data-speech="RE   NYC. Rent Freeze Court Tally: Two Wins in Three Challenges. The Real Deal&#39;s NY Dirt column is now scoring the legal fight over Mayor Mamdani&#39;s rent freeze, and the tally is two wins for the mayor out of three court challenges. The summary doesn&#39;t say what the third challenge was or how it came out, so that part is unresolved on our end. We do know about one of the wins. Judge Lantry dismissed a landlord coalition&#39;s challenge and upheld the freeze, ruling that Mamdani didn&#39;t predetermine the outcome despite his public campaign promise to freeze rents. Critics haven&#39;t gone quiet outside the courtroom. The Cato Institute published a piece arguing that Mamdani&#39;s rent control narrative is bad for New York. The administration&#39;s position, as reflected in the court rulings, is that the Rent Guidelines Board process was properly followed. For operators, the practical read is that litigation hasn&#39;t unwound the freeze, so stabilized renewal revenue is flat in your underwriting. The pressure moves to the expense side and to the debt service coverage covenants on your loans. If one of the three cases is still live, that&#39;s the one to watch." onclick="playStory(1)">
+<div class="kicker"><span class="num">02</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">Rent Freeze Court Tally: Two Wins in Three Challenges</div>
+<div class="sbody">The Real Deal&#39;s NY Dirt column is now scoring the legal fight over Mayor Mamdani&#39;s rent freeze, and the tally is two wins for the mayor out of three court challenges. The summary doesn&#39;t say what the third challenge was or how it came out, so that part is unresolved on our end. We do know about one of the wins. Judge Lantry dismissed a landlord coalition&#39;s challenge and upheld the freeze, ruling that Mamdani didn&#39;t predetermine the outcome despite his public campaign promise to freeze rents. Critics haven&#39;t gone quiet outside the courtroom. The Cato Institute published a piece arguing that Mamdani&#39;s rent control narrative is bad for New York. The administration&#39;s position, as reflected in the court rulings, is that the Rent Guidelines Board process was properly followed. For operators, the practical read is that litigation hasn&#39;t unwound the freeze, so stabilized renewal revenue is flat in your underwriting. The pressure moves to the expense side and to the debt service coverage covenants on your loans. If one of the three cases is still live, that&#39;s the one to watch.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="2" data-speech="RE   NYC. Marcus &amp; Millichap Sells Six-Building Brooklyn Multifamily Portfolio for $14.85 Million. Marcus &amp; Millichap has closed a $14.85 million sale of a six-property multifamily portfolio in Brooklyn, according to Yield PRO. That works out to roughly $2.5 million per building on average. The headline doesn&#39;t name the buyer or seller, and it doesn&#39;t give unit counts, so there&#39;s no price per unit to quote. Even so, it shows where the small-balance end of the Brooklyn market is trading. Brokers are bundling several small buildings into one portfolio sale, a format that tends to suit owners looking to exit multiple assets at once. There was also financing news in the borough. Commercial Observer reports that Integritas Capital lent $54 million for a Brooklyn multifamily tower, which suggests lenders are still writing checks in Brooklyn. The two deals sit at opposite ends of the size spectrum, and both closed under a rate environment where the ten-year has been above 5%. Without cap rates or unit counts, we can&#39;t say whether the portfolio traded at a premium or a discount. If those numbers surface, they&#39;ll be a useful comp for anyone pricing outer-borough walk-ups." onclick="playStory(2)">
+<div class="kicker"><span class="num">03</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">Marcus &amp; Millichap Sells Six-Building Brooklyn Multifamily Portfolio for $14.85 Million</div>
+<div class="sbody">Marcus &amp; Millichap has closed a $14.85 million sale of a six-property multifamily portfolio in Brooklyn, according to Yield PRO. That works out to roughly $2.5 million per building on average. The headline doesn&#39;t name the buyer or seller, and it doesn&#39;t give unit counts, so there&#39;s no price per unit to quote. Even so, it shows where the small-balance end of the Brooklyn market is trading. Brokers are bundling several small buildings into one portfolio sale, a format that tends to suit owners looking to exit multiple assets at once. There was also financing news in the borough. Commercial Observer reports that Integritas Capital lent $54 million for a Brooklyn multifamily tower, which suggests lenders are still writing checks in Brooklyn. The two deals sit at opposite ends of the size spectrum, and both closed under a rate environment where the ten-year has been above 5%. Without cap rates or unit counts, we can&#39;t say whether the portfolio traded at a premium or a discount. If those numbers surface, they&#39;ll be a useful comp for anyone pricing outer-borough walk-ups.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="3" data-speech="RE   NYC. 57,000 Rent-Stabilized Apartments Sit Empty Despite Heavy Demand. About 57,000 rent-stabilized apartments in New York City are sitting empty even though demand is described as sky-high, according to a Yahoo piece asking why. The summary we have doesn&#39;t lay out the explanation, so I won&#39;t guess at causes. The number lands in a crowded week of stabilized-housing headlines. The New York Post recently reported that nearly 80,000 apartments could lose rent protections, and the WSJ has been running a series on what a rent-stabilized apartment looks like in New York. Vacancy is a pressure point for owners and policymakers for different reasons. Owners face carrying costs on units that aren&#39;t producing rent, and a rent freeze limits how quickly income can recover once those units are re-let. Tenant advocates and city officials will likely point to the same figure as evidence of supply that isn&#39;t reaching renters. Both sides are likely to cite it in the debate over the rent freeze and enforcement. For an operator, it&#39;s a prompt to check your own offline-unit count and your timeline for turning those units, since your own vacancy numbers may be asked about in policy fights." onclick="playStory(3)">
+<div class="kicker"><span class="num">04</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">57,000 Rent-Stabilized Apartments Sit Empty Despite Heavy Demand</div>
+<div class="sbody">About 57,000 rent-stabilized apartments in New York City are sitting empty even though demand is described as sky-high, according to a Yahoo piece asking why. The summary we have doesn&#39;t lay out the explanation, so I won&#39;t guess at causes. The number lands in a crowded week of stabilized-housing headlines. The New York Post recently reported that nearly 80,000 apartments could lose rent protections, and the WSJ has been running a series on what a rent-stabilized apartment looks like in New York. Vacancy is a pressure point for owners and policymakers for different reasons. Owners face carrying costs on units that aren&#39;t producing rent, and a rent freeze limits how quickly income can recover once those units are re-let. Tenant advocates and city officials will likely point to the same figure as evidence of supply that isn&#39;t reaching renters. Both sides are likely to cite it in the debate over the rent freeze and enforcement. For an operator, it&#39;s a prompt to check your own offline-unit count and your timeline for turning those units, since your own vacancy numbers may be asked about in policy fights.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a6a5a">ECONOMY</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="4" data-speech="ECONOMY. Tax-Loss Harvesting: A $700,000 Question About a Popular Strategy. A reader with a $700,000 investment account has a decision to make. Their adviser wants them to sell their mutual funds and begin tax-loss harvesting. The reader has heard the strategy &quot;is not always as successful as it sounds,&quot; and that skepticism is reasonable.
+
+Tax-loss harvesting means selling investments that have lost value. The losses can offset taxable gains elsewhere in a portfolio, which lowers the tax bill. The benefit is real, but it depends on a few things. It matters whether the account is taxable, whether the investor has gains to offset, and what they buy in place of what they sold.
+
+Overhauling a whole portfolio carries costs of its own. Selling mutual funds can trigger taxes and fees, and it can leave an investor with a different mix of holdings than they intended. Losses harvested today can also mean a lower cost basis on the replacement investments, which can raise taxes later.
+
+The reader&#39;s real question is whether the adviser&#39;s recommendation serves their goals or the adviser&#39;s process. Anyone in this spot can ask for the expected tax savings in dollars, and for a list of the fees and trades involved. The reader&#39;s skepticism is a fair place to start that conversation." onclick="playStory(4)">
+<div class="kicker"><span class="num">05</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">Tax-Loss Harvesting: A $700,000 Question About a Popular Strategy</div>
+<div class="sbody">A reader with a $700,000 investment account has a decision to make. Their adviser wants them to sell their mutual funds and begin tax-loss harvesting. The reader has heard the strategy &quot;is not always as successful as it sounds,&quot; and that skepticism is reasonable.
+
+Tax-loss harvesting means selling investments that have lost value. The losses can offset taxable gains elsewhere in a portfolio, which lowers the tax bill. The benefit is real, but it depends on a few things. It matters whether the account is taxable, whether the investor has gains to offset, and what they buy in place of what they sold.
+
+Overhauling a whole portfolio carries costs of its own. Selling mutual funds can trigger taxes and fees, and it can leave an investor with a different mix of holdings than they intended. Losses harvested today can also mean a lower cost basis on the replacement investments, which can raise taxes later.
+
+The reader&#39;s real question is whether the adviser&#39;s recommendation serves their goals or the adviser&#39;s process. Anyone in this spot can ask for the expected tax savings in dollars, and for a list of the fees and trades involved. The reader&#39;s skepticism is a fair place to start that conversation.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="5" data-speech="ECONOMY. Anthropic Investor Warns of &quot;Human Extinction in the Next Few Years&quot; Without AI Controls. Billionaire Jaan Tallinn has issued a stark warning about artificial intelligence. He is an investor in Anthropic, and he told the BBC that if governments don&#39;t act, he expects &quot;human extinction in the next few years.&quot; His message was that AI has to be kept under human control.
+
+It&#39;s an unusual statement from someone with money in the industry. Tallinn&#39;s argument, as reported, is aimed at governments rather than at companies. He wants regulators to set limits before the technology moves beyond human oversight.
+
+His prediction is his own view, and it is at the far end of the debate. Many people who follow AI take the risks seriously but disagree about how fast they could arrive. Others argue that heavy regulation could slow innovation. The source material doesn&#39;t include any government response.
+
+The warning lands as AI is reshaping markets and corporate strategy. Anthropic itself has recently gone public and is being fast-tracked into the Nasdaq-100. That means ordinary investors, including people with retirement accounts, now have money tied to the industry.
+
+The outcome of this argument matters for the economy as well as for safety. Rules written in the next few years could set how fast AI spreads through business, and who is accountable when it fails. Tallinn is betting that the cost of waiting is too high." onclick="playStory(5)">
+<div class="kicker"><span class="num">06</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">Anthropic Investor Warns of &quot;Human Extinction in the Next Few Years&quot; Without AI Controls</div>
+<div class="sbody">Billionaire Jaan Tallinn has issued a stark warning about artificial intelligence. He is an investor in Anthropic, and he told the BBC that if governments don&#39;t act, he expects &quot;human extinction in the next few years.&quot; His message was that AI has to be kept under human control.
+
+It&#39;s an unusual statement from someone with money in the industry. Tallinn&#39;s argument, as reported, is aimed at governments rather than at companies. He wants regulators to set limits before the technology moves beyond human oversight.
+
+His prediction is his own view, and it is at the far end of the debate. Many people who follow AI take the risks seriously but disagree about how fast they could arrive. Others argue that heavy regulation could slow innovation. The source material doesn&#39;t include any government response.
+
+The warning lands as AI is reshaping markets and corporate strategy. Anthropic itself has recently gone public and is being fast-tracked into the Nasdaq-100. That means ordinary investors, including people with retirement accounts, now have money tied to the industry.
+
+The outcome of this argument matters for the economy as well as for safety. Rules written in the next few years could set how fast AI spreads through business, and who is accountable when it fails. Tallinn is betting that the cost of waiting is too high.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a4a8a">STOCKS</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="6" data-speech="STOCKS. Four &quot;Chokepoint&quot; Stocks for Investors Tired of AI Whiplash. If the swings in AI stocks have worn you out, one fund manager says there&#39;s another way to play the boom. The pitch is to buy the chokepoints. These are companies the physical AI buildout can&#39;t easily do without. The manager&#39;s list has four names, and the headline gives us three of the picks. One is TSMC. The other two are what the summary calls under-the-radar Japanese robotics companies. It doesn&#39;t name them, so neither will I. The idea is to skip the daily guessing about which AI software winner comes out on top and own the hardware and machinery that every winner needs. It&#39;s also a way to step away from the crowded trade. We&#39;ve reported that roughly four dollars in every ten in the S&amp;P 500 is riding on the AI buildout, so plenty of index investors already own a big slug of this theme. That&#39;s a reason to ask what you actually hold before adding more. This is one money manager&#39;s view, not a forecast, and a chokepoint stock can still fall with the rest of the group when sentiment turns. For ordinary investors, the takeaway is to look at where your AI exposure sits and whether it&#39;s concentrated in a few headline names." onclick="playStory(6)">
+<div class="kicker"><span class="num">07</span><span class="stag" style="background:#1a4a8a">STOCKS</span></div>
+<div class="stitle">Four &quot;Chokepoint&quot; Stocks for Investors Tired of AI Whiplash</div>
+<div class="sbody">If the swings in AI stocks have worn you out, one fund manager says there&#39;s another way to play the boom. The pitch is to buy the chokepoints. These are companies the physical AI buildout can&#39;t easily do without. The manager&#39;s list has four names, and the headline gives us three of the picks. One is TSMC. The other two are what the summary calls under-the-radar Japanese robotics companies. It doesn&#39;t name them, so neither will I. The idea is to skip the daily guessing about which AI software winner comes out on top and own the hardware and machinery that every winner needs. It&#39;s also a way to step away from the crowded trade. We&#39;ve reported that roughly four dollars in every ten in the S&amp;P 500 is riding on the AI buildout, so plenty of index investors already own a big slug of this theme. That&#39;s a reason to ask what you actually hold before adding more. This is one money manager&#39;s view, not a forecast, and a chokepoint stock can still fall with the rest of the group when sentiment turns. For ordinary investors, the takeaway is to look at where your AI exposure sits and whether it&#39;s concentrated in a few headline names.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="7" data-speech="STOCKS. Jensen Huang&#39;s Senate Appearance Left a Different Impression Than Expected. The most telling thing about Jensen Huang&#39;s trip to the Senate may not have been anything he said. A new column argues the answers weren&#39;t the revealing part. What stood out was the man himself. Huang was once regarded as an AI kingpin, and the column describes him in Washington as gray, ordinary and humbled. That&#39;s a striking change in tone for someone who has been a fixture of the AI boom. The piece reads as a character portrait rather than a market report, so there&#39;s no new stock move or number attached to it. Still, investors have a way of watching how leaders carry themselves under pressure. The timing matters, because Nvidia recently said it was delaying its 10-Q filing and pointed to material weaknesses. The company also admitted that its own leaders failed to set an appropriate tone. The headline doesn&#39;t say whether the Senate appearance is connected to that filing delay, so I won&#39;t suggest it is. What we can say is that the story around AI&#39;s biggest names is shifting from swagger toward scrutiny, and for anyone with AI exposure in a retirement account, that shift is worth tracking." onclick="playStory(7)">
+<div class="kicker"><span class="num">08</span><span class="stag" style="background:#1a4a8a">STOCKS</span></div>
+<div class="stitle">Jensen Huang&#39;s Senate Appearance Left a Different Impression Than Expected</div>
+<div class="sbody">The most telling thing about Jensen Huang&#39;s trip to the Senate may not have been anything he said. A new column argues the answers weren&#39;t the revealing part. What stood out was the man himself. Huang was once regarded as an AI kingpin, and the column describes him in Washington as gray, ordinary and humbled. That&#39;s a striking change in tone for someone who has been a fixture of the AI boom. The piece reads as a character portrait rather than a market report, so there&#39;s no new stock move or number attached to it. Still, investors have a way of watching how leaders carry themselves under pressure. The timing matters, because Nvidia recently said it was delaying its 10-Q filing and pointed to material weaknesses. The company also admitted that its own leaders failed to set an appropriate tone. The headline doesn&#39;t say whether the Senate appearance is connected to that filing delay, so I won&#39;t suggest it is. What we can say is that the story around AI&#39;s biggest names is shifting from swagger toward scrutiny, and for anyone with AI exposure in a retirement account, that shift is worth tracking.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#c8390a">WORLD</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="8" data-speech="WORLD. Canada Crowned CONCACAF Women&#39;s Champions With 3-1 Win Over Jamaica. Canada&#39;s women are the new champions of CONCACAF, the governing body for soccer in North and Central America and the Caribbean. They beat Jamaica 3-1 in the final. The result puts the regional title in Canadian hands. It also gives Jamaica a runner-up finish in the tournament.
+
+The hosts had a good day in the third-place match too. The United States beat Mexico 3-1 in that game, so Mexico leaves the tournament in fourth place. Both matches ended with the same scoreline, three goals to one.
+
+The summaries we have don&#39;t say who scored or how the finals unfolded. What&#39;s clear is the order of finish: Canada first, Jamaica second, the United States third and Mexico fourth. For Canada, it&#39;s a title won in a tournament played in the United States. For Jamaica, reaching the final is a strong showing in a field that included two of the region&#39;s bigger soccer nations." onclick="playStory(8)">
+<div class="kicker"><span class="num">09</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Canada Crowned CONCACAF Women&#39;s Champions With 3-1 Win Over Jamaica</div>
+<div class="sbody">Canada&#39;s women are the new champions of CONCACAF, the governing body for soccer in North and Central America and the Caribbean. They beat Jamaica 3-1 in the final. The result puts the regional title in Canadian hands. It also gives Jamaica a runner-up finish in the tournament.
+
+The hosts had a good day in the third-place match too. The United States beat Mexico 3-1 in that game, so Mexico leaves the tournament in fourth place. Both matches ended with the same scoreline, three goals to one.
+
+The summaries we have don&#39;t say who scored or how the finals unfolded. What&#39;s clear is the order of finish: Canada first, Jamaica second, the United States third and Mexico fourth. For Canada, it&#39;s a title won in a tournament played in the United States. For Jamaica, reaching the final is a strong showing in a field that included two of the region&#39;s bigger soccer nations.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="9" data-speech="WORLD. MI6 Chief Warns That Merging Conflicts Are Getting Harder to End. The head of Britain&#39;s foreign intelligence service says the world could be in for some difficult times. In a warning, the chief of MI6 said global conflicts are merging, and that this is making them harder to bring to a close. &quot;We could be in for some difficult times,&quot; she said.
+
+The idea is that crises once seen as separate are now tangled together. That makes each one harder to resolve on its own, because a move in one theatre can affect another. It&#39;s a sober assessment, and it comes from the person who runs the agency that gathers Britain&#39;s intelligence overseas.
+
+She singled out two countries as the most acute threats to peace, Russia and Iran. The summary doesn&#39;t specify what she pointed to in each case. Public remarks from a serving spy chief are rare, so when one speaks this plainly, governments and allies tend to listen.
+
+The warning is a judgment, not an announcement of new action. It does show how Britain&#39;s intelligence leadership is framing the coming period. Its view is that the conflicts are not winding down and are increasingly connected. The practical question for governments is whether diplomacy aimed at ending one conflict can succeed when it is tied to others." onclick="playStory(9)">
+<div class="kicker"><span class="num">10</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">MI6 Chief Warns That Merging Conflicts Are Getting Harder to End</div>
+<div class="sbody">The head of Britain&#39;s foreign intelligence service says the world could be in for some difficult times. In a warning, the chief of MI6 said global conflicts are merging, and that this is making them harder to bring to a close. &quot;We could be in for some difficult times,&quot; she said.
+
+The idea is that crises once seen as separate are now tangled together. That makes each one harder to resolve on its own, because a move in one theatre can affect another. It&#39;s a sober assessment, and it comes from the person who runs the agency that gathers Britain&#39;s intelligence overseas.
+
+She singled out two countries as the most acute threats to peace, Russia and Iran. The summary doesn&#39;t specify what she pointed to in each case. Public remarks from a serving spy chief are rare, so when one speaks this plainly, governments and allies tend to listen.
+
+The warning is a judgment, not an announcement of new action. It does show how Britain&#39;s intelligence leadership is framing the coming period. Its view is that the conflicts are not winding down and are increasingly connected. The practical question for governments is whether diplomacy aimed at ending one conflict can succeed when it is tied to others.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="10" data-speech="WORLD. Thousands Gather at Bondi Beach One Year After Hanukkah Mass Shooting. Thousands of people are gathering at Bondi Beach in Sydney to mark one year since a deadly mass shooting at a Hanukkah celebration. The crowds came to the same stretch of sand that became the scene of the attack. Anniversaries like this are a time for remembrance, and for a community that is still absorbing what happened.
+
+The shooting struck a Hanukkah gathering, which was meant to be a celebration. A year on, people have come together at the beach to remember those who were killed. The size of the turnout shows how deeply the attack affected Sydney and Australia more broadly.
+
+The summary we have doesn&#39;t give a death toll or details on the investigation. It also doesn&#39;t say what speakers or officials have said at the commemoration. What it does establish is that this is a public act of mourning on a significant scale, with thousands taking part.
+
+Commemorations like this often draw a mix of survivors, families, community leaders and ordinary residents. Others come simply to show solidarity with those affected. For many in Sydney, the anniversary is a reminder that the city is still living in the aftermath of the shooting." onclick="playStory(10)">
+<div class="kicker"><span class="num">11</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Thousands Gather at Bondi Beach One Year After Hanukkah Mass Shooting</div>
+<div class="sbody">Thousands of people are gathering at Bondi Beach in Sydney to mark one year since a deadly mass shooting at a Hanukkah celebration. The crowds came to the same stretch of sand that became the scene of the attack. Anniversaries like this are a time for remembrance, and for a community that is still absorbing what happened.
+
+The shooting struck a Hanukkah gathering, which was meant to be a celebration. A year on, people have come together at the beach to remember those who were killed. The size of the turnout shows how deeply the attack affected Sydney and Australia more broadly.
+
+The summary we have doesn&#39;t give a death toll or details on the investigation. It also doesn&#39;t say what speakers or officials have said at the commemoration. What it does establish is that this is a public act of mourning on a significant scale, with thousands taking part.
+
+Commemorations like this often draw a mix of survivors, families, community leaders and ordinary residents. Others come simply to show solidarity with those affected. For many in Sydney, the anniversary is a reminder that the city is still living in the aftermath of the shooting.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="11" data-speech="WORLD. Israel Says Strike Killed Hamas Military Chief Nafez Sabih. The Israeli military says it has killed the man who led Hamas&#39;s armed wing. In a statement, the IDF said an overnight strike in Gaza killed Nafez Sabih, the head of Hamas&#39;s military wing. The IDF said he was targeted &quot;to remove the threat he posed.&quot;
+
+If confirmed, it would be the removal of the group&#39;s top military figure. The announcement comes from the Israeli side. The summary we have doesn&#39;t include a response from Hamas, and it doesn&#39;t say how Israel confirmed the death.
+
+The details of the strike are also thin. We know it happened overnight, and that it was in Gaza. The summary doesn&#39;t say whether anyone else was killed or where exactly the strike took place.
+
+The IDF&#39;s wording suggests it sees Sabih as a continuing danger, and that is the justification it gave. Killings of senior militant commanders are often followed by questions about retaliation and about who takes over. Those answers aren&#39;t yet clear. The next things to watch are whether Hamas confirms the death and how the group responds." onclick="playStory(11)">
+<div class="kicker"><span class="num">12</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Israel Says Strike Killed Hamas Military Chief Nafez Sabih</div>
+<div class="sbody">The Israeli military says it has killed the man who led Hamas&#39;s armed wing. In a statement, the IDF said an overnight strike in Gaza killed Nafez Sabih, the head of Hamas&#39;s military wing. The IDF said he was targeted &quot;to remove the threat he posed.&quot;
+
+If confirmed, it would be the removal of the group&#39;s top military figure. The announcement comes from the Israeli side. The summary we have doesn&#39;t include a response from Hamas, and it doesn&#39;t say how Israel confirmed the death.
+
+The details of the strike are also thin. We know it happened overnight, and that it was in Gaza. The summary doesn&#39;t say whether anyone else was killed or where exactly the strike took place.
+
+The IDF&#39;s wording suggests it sees Sabih as a continuing danger, and that is the justification it gave. Killings of senior militant commanders are often followed by questions about retaliation and about who takes over. Those answers aren&#39;t yet clear. The next things to watch are whether Hamas confirms the death and how the group responds.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a5c8a">US</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="12" data-speech="US. Chuck Schumer Says He&#39;ll Retire in 2028. Chuck Schumer has set an end date for a career that has run nearly half a century. The New York Democrat says he will retire in 2028. He waited to say so until he had secured the post of majority leader for the next Congress, and he refused to commit to leaving before that. Schumer said he wanted to go on his own terms. He has spent almost 50 years in Congress and rose to become the top Senate Democrat. This follows his return to the leader&#39;s job, which he won after holding off a challenge. The announcement means his party&#39;s leadership now has a visible horizon for the first time. It also raises the question of who will want to succeed him, though nothing in today&#39;s reporting says who that might be. For now, Schumer has the leadership post he wanted and a timetable for stepping away from it." onclick="playStory(12)">
+<div class="kicker"><span class="num">13</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">Chuck Schumer Says He&#39;ll Retire in 2028</div>
+<div class="sbody">Chuck Schumer has set an end date for a career that has run nearly half a century. The New York Democrat says he will retire in 2028. He waited to say so until he had secured the post of majority leader for the next Congress, and he refused to commit to leaving before that. Schumer said he wanted to go on his own terms. He has spent almost 50 years in Congress and rose to become the top Senate Democrat. This follows his return to the leader&#39;s job, which he won after holding off a challenge. The announcement means his party&#39;s leadership now has a visible horizon for the first time. It also raises the question of who will want to succeed him, though nothing in today&#39;s reporting says who that might be. For now, Schumer has the leadership post he wanted and a timetable for stepping away from it.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="13" data-speech="US. CIA Director Confirms Alice Huang&#39;s Ties to Chinese Intelligence. The head of the CIA has now weighed in on a case that mixes spycraft with the race over artificial intelligence. Director John Ratcliffe broadly confirmed Alice Huang&#39;s ties to Chinese intelligence. The word &quot;broadly&quot; matters here, because it suggests he confirmed the general picture rather than every detail. The summary doesn&#39;t spell out who Huang is or what she is accused of doing, so we&#39;ll leave it there. Ratcliffe did say something revealing about why he thinks the case matters. He said it was good that China&#39;s efforts to obtain Nvidia chips had come under public scrutiny now. His reasoning was timing. In his view, the United States still has a lead in AI over Beijing. The comments tie a counterintelligence matter directly to the contest over advanced computing hardware, and they come from the person running America&#39;s main foreign intelligence agency." onclick="playStory(13)">
+<div class="kicker"><span class="num">14</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">CIA Director Confirms Alice Huang&#39;s Ties to Chinese Intelligence</div>
+<div class="sbody">The head of the CIA has now weighed in on a case that mixes spycraft with the race over artificial intelligence. Director John Ratcliffe broadly confirmed Alice Huang&#39;s ties to Chinese intelligence. The word &quot;broadly&quot; matters here, because it suggests he confirmed the general picture rather than every detail. The summary doesn&#39;t spell out who Huang is or what she is accused of doing, so we&#39;ll leave it there. Ratcliffe did say something revealing about why he thinks the case matters. He said it was good that China&#39;s efforts to obtain Nvidia chips had come under public scrutiny now. His reasoning was timing. In his view, the United States still has a lead in AI over Beijing. The comments tie a counterintelligence matter directly to the contest over advanced computing hardware, and they come from the person running America&#39;s main foreign intelligence agency.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#8a4a1a">SPORTS</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="14" data-speech="SPORTS. Pochettino Gets His First United Win, but Fan Protests Overshadow the Day. Mauricio Pochettino finally has a win as Manchester United manager. It came with a lot of noise around it. United beat Coventry City, and the result looks like the start of his reign at last. But the day began with fans trying to stop the team from reaching Old Trafford, and those protests delayed the Premier League fixture.
+
+Here&#39;s what&#39;s new since we last covered United. Last time, they had lost three league games in a row, which gave Pochettino the worst start of any United manager in 105 years. That run is over now.
+
+Coverage of the match says United stormed past Coventry. The same coverage says one win is unlikely to end the protests. The delay was real, and the fans involved haven&#39;t shown any sign of backing down.
+
+Afterward, Pochettino spoke about the fans directly. He said he wants to &quot;build a bridge&quot; with them. That&#39;s a notable tone for a manager who has spent the past week being blunt about how much trouble the club is in.
+
+The win gives him a little breathing room on the pitch. Off it, the bridge he&#39;s talking about will take longer to build than ninety minutes." onclick="playStory(14)">
+<div class="kicker"><span class="num">15</span><span class="stag" style="background:#8a4a1a">SPORTS</span></div>
+<div class="stitle">Pochettino Gets His First United Win, but Fan Protests Overshadow the Day</div>
+<div class="sbody">Mauricio Pochettino finally has a win as Manchester United manager. It came with a lot of noise around it. United beat Coventry City, and the result looks like the start of his reign at last. But the day began with fans trying to stop the team from reaching Old Trafford, and those protests delayed the Premier League fixture.
+
+Here&#39;s what&#39;s new since we last covered United. Last time, they had lost three league games in a row, which gave Pochettino the worst start of any United manager in 105 years. That run is over now.
+
+Coverage of the match says United stormed past Coventry. The same coverage says one win is unlikely to end the protests. The delay was real, and the fans involved haven&#39;t shown any sign of backing down.
+
+Afterward, Pochettino spoke about the fans directly. He said he wants to &quot;build a bridge&quot; with them. That&#39;s a notable tone for a manager who has spent the past week being blunt about how much trouble the club is in.
+
+The win gives him a little breathing room on the pitch. Off it, the bridge he&#39;s talking about will take longer to build than ninety minutes.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="15" data-speech="SPORTS. Seiya Suzuki&#39;s Padres Contract Won&#39;t Be Fully Paid Until 2050. Seiya Suzuki will still be collecting checks from the San Diego Padres in December 2050, when he&#39;s 56 years old. That&#39;s one of the details in his new five-year, $110 million contract. The deal includes $21 million in deferred money, and that portion won&#39;t be fully paid until that month.
+
+Deferred money is a familiar tool in big baseball contracts. A team pays part of the salary years or decades after the player earns it. For Suzuki, that means about $21 million of the $110 million total comes long after the contract&#39;s playing years are over.
+
+The Padres have had a busy offseason, and this detail shows how they&#39;re structuring their deals. We don&#39;t have more on how the deferrals affect the team&#39;s books, so we&#39;ll leave that part alone.
+
+The timing matters too. Baseball is now in a lockout, so free agency has gone quiet, and deals like this one are among the last major pieces of business before the shutdown. Any player who hadn&#39;t signed by December 1 now has to wait for baseball to come back.
+
+For Suzuki, the money is settled, though some of it will arrive decades from now." onclick="playStory(15)">
+<div class="kicker"><span class="num">16</span><span class="stag" style="background:#8a4a1a">SPORTS</span></div>
+<div class="stitle">Seiya Suzuki&#39;s Padres Contract Won&#39;t Be Fully Paid Until 2050</div>
+<div class="sbody">Seiya Suzuki will still be collecting checks from the San Diego Padres in December 2050, when he&#39;s 56 years old. That&#39;s one of the details in his new five-year, $110 million contract. The deal includes $21 million in deferred money, and that portion won&#39;t be fully paid until that month.
+
+Deferred money is a familiar tool in big baseball contracts. A team pays part of the salary years or decades after the player earns it. For Suzuki, that means about $21 million of the $110 million total comes long after the contract&#39;s playing years are over.
+
+The Padres have had a busy offseason, and this detail shows how they&#39;re structuring their deals. We don&#39;t have more on how the deferrals affect the team&#39;s books, so we&#39;ll leave that part alone.
+
+The timing matters too. Baseball is now in a lockout, so free agency has gone quiet, and deals like this one are among the last major pieces of business before the shutdown. Any player who hadn&#39;t signed by December 1 now has to wait for baseball to come back.
+
+For Suzuki, the money is settled, though some of it will arrive decades from now.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#6a2a8a">BBALL</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="16" data-speech="BBALL. Warriors Expect Stephen Curry Back Monday After Nine-Game Absence. Stephen Curry&#39;s return now has a date. The Warriors expect their guard back on the floor Monday night against the Pelicans in New Orleans, sources told ESPN&#39;s Shams Charania. That would end a nine-game absence. Here&#39;s what&#39;s new since we last checked in: Curry was back at practice Friday and the target was only &quot;next week,&quot; and now the target is Monday. He&#39;s been working his way back from a torn right oblique muscle. This is a sourced report, not an official announcement, so the plan could still change. Still, it&#39;s the clearest sign yet that his recovery is on track. Golden State has had to get through nine games without him, and his return is a lift to the lineup. Monday&#39;s game in New Orleans is the one to watch." onclick="playStory(16)">
+<div class="kicker"><span class="num">17</span><span class="stag" style="background:#6a2a8a">BBALL</span></div>
+<div class="stitle">Warriors Expect Stephen Curry Back Monday After Nine-Game Absence</div>
+<div class="sbody">Stephen Curry&#39;s return now has a date. The Warriors expect their guard back on the floor Monday night against the Pelicans in New Orleans, sources told ESPN&#39;s Shams Charania. That would end a nine-game absence. Here&#39;s what&#39;s new since we last checked in: Curry was back at practice Friday and the target was only &quot;next week,&quot; and now the target is Monday. He&#39;s been working his way back from a torn right oblique muscle. This is a sourced report, not an official announcement, so the plan could still change. Still, it&#39;s the clearest sign yet that his recovery is on track. Golden State has had to get through nine games without him, and his return is a lift to the lineup. Monday&#39;s game in New Orleans is the one to watch.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="17" data-speech="BBALL. Tatum Calls 27-Point Night a &quot;Big Step&quot; in Return From Achilles Tear. Jayson Tatum is still early in his recovery from an Achilles tear, and he just put up one of his most encouraging performances yet. He scored an efficient 27 points as Boston beat Detroit in the NBA Cup. Afterward, Tatum said the night &quot;was a big step.&quot; Those are his words, and they matter coming from a player still working his way back from a major injury. The headline here is the efficiency. He didn&#39;t need a huge volume of shots to reach 27, and that suggests he&#39;s finding his rhythm. He also described himself as still early in the process. In other words, the Celtics aren&#39;t treating this as the finish line. For Boston, a win over Detroit in the NBA Cup with Tatum rounding into form is the kind of result that raises expectations for what comes next. The question now is whether he can build on it in the games ahead." onclick="playStory(17)">
+<div class="kicker"><span class="num">18</span><span class="stag" style="background:#6a2a8a">BBALL</span></div>
+<div class="stitle">Tatum Calls 27-Point Night a &quot;Big Step&quot; in Return From Achilles Tear</div>
+<div class="sbody">Jayson Tatum is still early in his recovery from an Achilles tear, and he just put up one of his most encouraging performances yet. He scored an efficient 27 points as Boston beat Detroit in the NBA Cup. Afterward, Tatum said the night &quot;was a big step.&quot; Those are his words, and they matter coming from a player still working his way back from a major injury. The headline here is the efficiency. He didn&#39;t need a huge volume of shots to reach 27, and that suggests he&#39;s finding his rhythm. He also described himself as still early in the process. In other words, the Celtics aren&#39;t treating this as the finish line. For Boston, a win over Detroit in the NBA Cup with Tatum rounding into form is the kind of result that raises expectations for what comes next. The question now is whether he can build on it in the games ahead.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#d4660a">AI</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="18" data-speech="AI. Prompt Caching Gaps: Schedule Your Mac Mini Tasks Around the Cache Clock. The New Stack reports that your coffee breaks could be driving up your Claude API bill, and Anthropic has explained why. The headline doesn&#39;t give the mechanics, so check the current caching docs for exact lifetimes. The point for you is that a cache is a clock, not a vault. Idle gaps let the cached prefix expire, and the next call pays full price to rebuild it.
+
+That changes how you should lay out your twelve scheduled tasks. Most people think about caching inside a single run. The sharper move is thinking across runs. If two tasks share a big static prefix, like your standing instructions, tool definitions, and a lease-abstraction rubric, schedule them back to back instead of hours apart. The second one reads the warm cache at the discounted rate instead of rebuilding it.
+
+Here&#39;s a concrete version. Say your morning Buildium rent-roll audit and your violation-tracking sweep both open with the same long block. That block holds your portfolio conventions, unit naming rules, and escalation criteria. Right now they probably fire at unrelated times, so each pays full price for that prefix. Move the second job to start a minute or two after the first finishes, and put the shared block first in both prompts, with anything variable, like today&#39;s date or the new rows, after it. Caching only works on an identical prefix, so one stray timestamp near the top breaks the whole thing.
+
+Then audit your own logs. Have each headless run record how many input tokens were read from cache versus written fresh. Most API responses report this in the usage block. If your cache-read numbers are near zero on tasks you assumed were cached, you&#39;ve found money on the table.
+
+There&#39;s also a trade-off to weigh. If a task runs once a day, a longer-lived cache option, if your plan offers one, may cost more to write than it saves. In that case, skip caching on that task and consolidate the work into a batch with its neighbors instead.
+
+For property work, this pays off most on the repetitive jobs: tenant email drafting against a fixed tone guide, vendor bill review against a fixed approval policy, and lease summarization against one extraction template. These all reuse the same long instructions with small variable payloads. Cluster them into a single early-morning window and the shared prefix gets paid for once. Try it this week by reordering one pair of tasks and comparing the cache-read counts before and after." onclick="playStory(18)">
+<div class="kicker"><span class="num">19</span><span class="stag" style="background:#d4660a">AI</span></div>
+<div class="stitle">Prompt Caching Gaps: Schedule Your Mac Mini Tasks Around the Cache Clock</div>
+<div class="sbody">The New Stack reports that your coffee breaks could be driving up your Claude API bill, and Anthropic has explained why. The headline doesn&#39;t give the mechanics, so check the current caching docs for exact lifetimes. The point for you is that a cache is a clock, not a vault. Idle gaps let the cached prefix expire, and the next call pays full price to rebuild it.
+
+That changes how you should lay out your twelve scheduled tasks. Most people think about caching inside a single run. The sharper move is thinking across runs. If two tasks share a big static prefix, like your standing instructions, tool definitions, and a lease-abstraction rubric, schedule them back to back instead of hours apart. The second one reads the warm cache at the discounted rate instead of rebuilding it.
+
+Here&#39;s a concrete version. Say your morning Buildium rent-roll audit and your violation-tracking sweep both open with the same long block. That block holds your portfolio conventions, unit naming rules, and escalation criteria. Right now they probably fire at unrelated times, so each pays full price for that prefix. Move the second job to start a minute or two after the first finishes, and put the shared block first in both prompts, with anything variable, like today&#39;s date or the new rows, after it. Caching only works on an identical prefix, so one stray timestamp near the top breaks the whole thing.
+
+Then audit your own logs. Have each headless run record how many input tokens were read from cache versus written fresh. Most API responses report this in the usage block. If your cache-read numbers are near zero on tasks you assumed were cached, you&#39;ve found money on the table.
+
+There&#39;s also a trade-off to weigh. If a task runs once a day, a longer-lived cache option, if your plan offers one, may cost more to write than it saves. In that case, skip caching on that task and consolidate the work into a batch with its neighbors instead.
+
+For property work, this pays off most on the repetitive jobs: tenant email drafting against a fixed tone guide, vendor bill review against a fixed approval policy, and lease summarization against one extraction template. These all reuse the same long instructions with small variable payloads. Cluster them into a single early-morning window and the shared prefix gets paid for once. Try it this week by reordering one pair of tasks and comparing the cache-read counts before and after.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div>
+<div class="footer">
+    Generated by Claude AI &middot; Reuters &middot; NYT &middot; BBC &middot; FT &middot; MarketWatch &middot; ESPN &middot; The Real Deal &middot; HousingWire<br>
+    Sunday, December 6, 2026 &middot; Your Daily Brief
+</div>
+<div class="player">
+  <div class="pnow"><span>Now Playing</span><span class="pnow-t" id="nt">Tap Play All to begin</span></div>
+  <div class="pctrl">
+    <button class="pbtn" onclick="togglePlay()"><svg id="pi" width="20" height="20" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+    <button class="pskip" onclick="skipNext()"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg></button>
+    <div class="pw">
+      <div class="pt" onclick="seek(event)"><div class="pf" id="pf"></div></div>
+      <div class="tr"><span id="tc">0:00</span><span id="tt">0:00</span></div>
+    </div>
+    <button class="spd" id="sb" onclick="cycleSPd()">1.1x</button>
+  </div>
+</div>
+<script>
+const cards=Array.from(document.querySelectorAll('.card'));
+const stories=cards.map(c=>({title:c.querySelector('.stitle').textContent,speech:c.dataset.speech}));
+let cur=-1,going=false,paused=false,allMode=false,si=2,utt=null,dur=0,el=0,ts=null,tid=null;
+    const spds=[0.85,1,1.1,1.2,1.5,1.75],slab=['0.85x','1x','1.1x','1.2x','1.5x','1.75x'];
+const syn=window.speechSynthesis;
+function gv(){
+  const v=syn.getVoices();
+  const preferred=['Samantha','Karen','Daniel','Google US English','Google UK English Female','Microsoft Zira','Microsoft Mark','Moira','Tessa'];
+  for(const name of preferred){const f=v.find(x=>x.name.includes(name)&&x.lang.startsWith('en'));if(f)return f;}
+  return v.find(x=>x.lang==='en-US')||v.find(x=>x.lang.startsWith('en'))||v[0];
+}
+function fmt(s){if(!s||isNaN(s))return'0:00';return Math.floor(s/60)+':'+(Math.floor(s%60)+'').padStart(2,'0');}
+function tick(){if(!ts)return;el=(Date.now()-ts)/1000;document.getElementById('pf').style.width=Math.min(el/dur*100,100)+'%';document.getElementById('tc').textContent=fmt(el);}
+function setActive(i){cards.forEach(c=>c.classList.remove('active'));if(i>=0){cards[i].classList.add('active');cards[i].scrollIntoView({behavior:'smooth',block:'center'});}}
+function playStory(i,auto=false){
+  if(!auto)allMode=false;
+  syn.cancel();clearInterval(tid);going=false;paused=false;
+  cur=i;const s=stories[i];
+  document.getElementById('nt').textContent=s.title;
+  setActive(i);
+  utt=new SpeechSynthesisUtterance(s.speech);
+  utt.rate=spds[si];utt.pitch=1.05;utt.volume=1;
+  const v=gv();if(v)utt.voice=v;
+  dur=s.speech.split(' ').length/(150*spds[si])*60;
+  document.getElementById('tt').textContent=fmt(dur);
+  document.getElementById('tc').textContent='0:00';
+  document.getElementById('pf').style.width='0%';
+  utt.onstart=()=>{going=true;ts=Date.now();tid=setInterval(tick,600);document.getElementById('pi').innerHTML='<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';};
+  utt.onend=()=>{going=false;clearInterval(tid);document.getElementById('pf').style.width='100%';document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>';if(allMode&&cur<stories.length-1)setTimeout(()=>playStory(cur+1,true),700);else if(allMode){document.getElementById('nt').textContent='  All stories complete!';setActive(-1);allMode=false;}};
+  utt.onerror=()=>{going=false;clearInterval(tid);document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>'};
+  syn.speak(utt);
+}
+function togglePlay(){
+  if(!going&&!paused){if(cur===-1&&stories.length){allMode=true;playStory(0,true);}else if(cur>=0)playStory(cur,allMode);return;}
+  if(going){syn.pause();going=false;paused=true;clearInterval(tid);document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>';}
+  else{syn.resume();going=true;paused=false;ts=Date.now()-(el*1000);tid=setInterval(tick,600);document.getElementById('pi').innerHTML='<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';}
+}
+function skipNext(){if(cur<stories.length-1)playStory(cur+1,allMode);}
+function startAll(){allMode=true;playStory(0,true);}
+function cycleSpd(){si=(si+1)%spds.length;document.getElementById('sb').textContent=slab[si];if(going||paused){const i=cur;syn.cancel();clearInterval(tid);going=false;paused=false;playStory(i,allMode);}}
+function seek(e){el=(e.offsetX/e.currentTarget.offsetWidth)*dur;if(cur>=0){const i=cur;syn.cancel();clearInterval(tid);going=false;paused=false;playStory(i,allMode);}}
+if(syn.onvoiceschanged!==undefined)syn.onvoiceschanged=()=>{};
+</script>
+</body>
+</html>
