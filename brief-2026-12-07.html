@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Daily Brief &middot; Monday, December 7, 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Mono:wght@300;400;500&display=swap');
+:root{--bg:#f5f0e8;--ink:#1a1410;--muted:#7a7060;--dim:#c8c0b0;--rule:#d8d0c0;--accent:#c8390a;--card:#ede8e0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'Lora',Georgia,serif;padding-bottom:130px}
+.mast{border-bottom:3px double var(--ink);padding:16px 20px 12px;text-align:center}
+.mast-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.meta,.badge{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.meta{color:var(--muted)}.badge{color:#2a7a3a;border:1px solid #2a7a3a;padding:2px 8px}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:clamp(42px,12vw,72px);letter-spacing:.04em;line-height:1}
+.logo span{color:var(--accent)}
+.hrule{height:1px;background:var(--ink);margin:8px 0 6px}
+.tagline{font-family:'Lora',serif;font-style:italic;font-size:11px;color:var(--muted)}
+.stats{display:flex;border-bottom:1px solid var(--rule);font-family:'DM Mono',monospace;font-size:10px;color:var(--muted)}
+.stat{flex:1;padding:8px 12px;border-right:1px solid var(--rule);text-align:center}
+.stat:last-child{border-right:none}
+.sv{font-size:18px;color:var(--ink);display:block;font-weight:500}
+.pa-wrap{padding:14px 20px;border-bottom:1px solid var(--rule)}
+.pa{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:var(--bg);border:none;padding:14px;font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.12em;cursor:pointer;transition:background .15s}
+.pa:hover{background:var(--accent)}
+.sh{display:flex;align-items:center;padding:0 20px;margin-top:24px}
+.sl{font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:.25em;color:#fff;padding:3px 10px}
+.sln{flex:1;height:2px;background:var(--rule);margin-left:10px}
+.sl-list{padding:0 20px}
+.card{border-bottom:1px solid var(--rule);padding:14px 0;cursor:pointer;position:relative;transition:background .15s}
+.card:hover,.card.active{background:var(--card);margin:0 -20px;padding:14px 20px}
+.card.active::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent)}
+.kicker{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.num{font-family:'DM Mono',monospace;font-size:9px;color:var(--dim)}
+.stag{font-family:'DM Mono',monospace;font-size:8px;letter-spacing:.15em;text-transform:uppercase;padding:1px 6px;color:#fff;border-radius:1px}
+.stitle{font-family:'Lora',serif;font-size:15px;font-weight:600;line-height:1.35;color:var(--ink);margin-bottom:5px}
+.sbody{font-size:13px;line-height:1.65;color:var(--muted)}
+.bars{display:none;align-items:flex-end;gap:2px;height:14px;margin-top:8px}
+.card.active .bars{display:flex}
+.bars span{display:block;width:3px;border-radius:1px;background:var(--accent);animation:bw .8s ease-in-out infinite}
+.bars span:nth-child(1){height:6px}.bars span:nth-child(2){height:12px;animation-delay:.1s}
+.bars span:nth-child(3){height:8px;animation-delay:.2s}.bars span:nth-child(4){height:14px;animation-delay:.05s}
+.bars span:nth-child(5){height:5px;animation-delay:.15s}
+@keyframes bw{0%,100%{transform:scaleY(.4);opacity:.5}50%{transform:scaleY(1);opacity:1}}
+.footer{padding:20px;font-family:'DM Mono',monospace;font-size:9px;color:var(--dim);border-top:1px solid var(--rule);margin-top:20px;text-align:center;line-height:1.8}
+.player{position:fixed;bottom:0;left:0;right:0;background:var(--ink);border-top:3px solid var(--accent);padding:10px 16px 20px;z-index:100}
+.pnow{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.pnow-t{color:#f5f0e8;font-size:10px;flex:1;margin-left:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pctrl{display:flex;align-items:center;gap:10px}
+.pbtn{width:42px;height:42px;border-radius:50%;background:var(--accent);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .15s}
+.pbtn:hover{background:#e04010}.pbtn:active{transform:scale(.95)}.pbtn svg{fill:white}
+.pskip{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.pskip svg{fill:rgba(255,255,255,.6)}
+.pw{flex:1}
+.pt{width:100%;height:3px;background:rgba(255,255,255,.12);border-radius:2px;cursor:pointer;margin-bottom:4px}
+.pf{height:100%;background:var(--accent);border-radius:2px;width:0%;transition:width .5s linear}
+.tr{display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:rgba(255,255,255,.35)}
+.spd{font-family:'DM Mono',monospace;font-size:10px;color:rgba(255,255,255,.5);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:5px 8px;cursor:pointer;border-radius:2px}
+</style>
+</head>
+<body>
+<div class="mast">
+  <div class="mast-top">
+    <span class="meta">MONDAY, DECEMBER 7, 2026</span>
+    <span class="badge">  AI GENERATED</span>
+  </div>
+  <div class="logo">Daily <span>Brief</span></div>
+  <div class="hrule"></div>
+    <div class="tagline">Monday Brief &middot; December 5&ndash;December 6 + Today &middot; 21 stories &middot; ~48 min</div>
+</div>
+<div class="stats">
+  <div class="stat"><span class="sv">21</span>Stories</div>
+    <div class="stat"><span class="sv">8</span>Sections</div>
+  <div class="stat"><span class="sv">~48m</span>Duration</div>
+</div>
+<div class="pa-wrap">
+  <button class="pa" onclick="startAll()">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+    PLAY ALL STORIES
+  </button>
+</div>
+<div class="sh"><span class="sl" style="background:#2a7a3a">RE   NYC</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="0" data-speech="RE   NYC. Trump Wants a &quot;Giant&quot; Rate Cut While the Market Prices Hikes. Donald Trump is publicly urging the Federal Reserve to approve a &quot;giant&quot; interest-rate cut, and he&#39;s doing it just ahead of this week&#39;s Fed meeting. Al Jazeera and UPI both carried the call. The expectations reported earlier point the other way. Reuters has said the Fed is expected to raise rates at this meeting, with two more hikes penciled in for 2027, and The Motley Fool is now running a piece on how many hikes forecasters see next year. Against that backdrop, WSJ reports Treasury yields are broadly stable heading into the meeting, with eurozone yields mixed. The headline doesn&#39;t give levels, so I won&#39;t put a number on today&#39;s ten-year. The last firm reading we had was a ten-year above 5% earlier this month. For an NYC multifamily owner, the practical read is that the market is not pricing relief. Agency and bank loans still key off that ten-year, and floating-rate borrowers are looking at a second leg of tightening. If you have a maturity in the next twelve months, the Fed&#39;s statement and the press conference matter more than any political pressure. Watch the forward guidance on 2027, because that&#39;s what will move term pricing on your refi quotes." onclick="playStory(0)">
+<div class="kicker"><span class="num">01</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">Trump Wants a &quot;Giant&quot; Rate Cut While the Market Prices Hikes</div>
+<div class="sbody">Donald Trump is publicly urging the Federal Reserve to approve a &quot;giant&quot; interest-rate cut, and he&#39;s doing it just ahead of this week&#39;s Fed meeting. Al Jazeera and UPI both carried the call. The expectations reported earlier point the other way. Reuters has said the Fed is expected to raise rates at this meeting, with two more hikes penciled in for 2027, and The Motley Fool is now running a piece on how many hikes forecasters see next year. Against that backdrop, WSJ reports Treasury yields are broadly stable heading into the meeting, with eurozone yields mixed. The headline doesn&#39;t give levels, so I won&#39;t put a number on today&#39;s ten-year. The last firm reading we had was a ten-year above 5% earlier this month. For an NYC multifamily owner, the practical read is that the market is not pricing relief. Agency and bank loans still key off that ten-year, and floating-rate borrowers are looking at a second leg of tightening. If you have a maturity in the next twelve months, the Fed&#39;s statement and the press conference matter more than any political pressure. Watch the forward guidance on 2027, because that&#39;s what will move term pricing on your refi quotes.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="1" data-speech="RE   NYC. Cato Takes Aim at Mamdani&#39;s Rent Control Argument. The Cato Institute has published a new piece titled &quot;Mamdani&#39;s Rent Control Fairy Tale Is Bad News for New York — But He Keeps Telling It.&quot; It&#39;s an opinion piece from a think tank, and it argues against the mayor&#39;s rent stabilization message. The policy side of the story is still moving. As previously reported, Mayor Mamdani&#39;s rent freeze has now won two of three court challenges. The Real Deal&#39;s NY Dirt column is keeping that tally, and we don&#39;t have details on the third challenge. Bushwick Daily reported that the judge upheld the freeze but called the mayor&#39;s campaign promise &quot;irresponsible.&quot; Other recent coverage says about 5,000 more households now qualify for the expanded freeze after the income cap rose to $75,000. Supporters of the freeze say it protects tenants, and critics say it squeezes building economics. Cato&#39;s piece is part of the second argument. For operators, the fight has moved from the courtroom to the operating statement. The argument that matters is what a freeze does to your NOI against rising costs, and the commentary will keep shaping how Albany and the Rent Guidelines Board are pressed on that." onclick="playStory(1)">
+<div class="kicker"><span class="num">02</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">Cato Takes Aim at Mamdani&#39;s Rent Control Argument</div>
+<div class="sbody">The Cato Institute has published a new piece titled &quot;Mamdani&#39;s Rent Control Fairy Tale Is Bad News for New York — But He Keeps Telling It.&quot; It&#39;s an opinion piece from a think tank, and it argues against the mayor&#39;s rent stabilization message. The policy side of the story is still moving. As previously reported, Mayor Mamdani&#39;s rent freeze has now won two of three court challenges. The Real Deal&#39;s NY Dirt column is keeping that tally, and we don&#39;t have details on the third challenge. Bushwick Daily reported that the judge upheld the freeze but called the mayor&#39;s campaign promise &quot;irresponsible.&quot; Other recent coverage says about 5,000 more households now qualify for the expanded freeze after the income cap rose to $75,000. Supporters of the freeze say it protects tenants, and critics say it squeezes building economics. Cato&#39;s piece is part of the second argument. For operators, the fight has moved from the courtroom to the operating statement. The argument that matters is what a freeze does to your NOI against rising costs, and the commentary will keep shaping how Albany and the Rent Guidelines Board are pressed on that.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="2" data-speech="RE   NYC. Sky Equity Lands $360 Million Construction Loan for 356 Fulton Street. Sky Equity Group has secured a $360 million construction loan for 356 Fulton Street in Downtown Brooklyn, according to Yield PRO. That&#39;s a big ticket for a single Downtown Brooklyn site, and it sits near the top of the construction financings we&#39;ve seen in recent weeks. The headline doesn&#39;t name the lender, the unit count, the program, or the loan terms. So I&#39;m not going to guess at a loan-per-unit figure or a spread. What the number does tell you is that construction debt is still available for well-capitalized Brooklyn sponsors. That fits the pattern of recent large Brooklyn and Queens financings, including the $166 million Astoria loan and the $135 million luxury loan from Goose Property Management. If you hold older outer-borough stock, the read-through is that lenders are putting capital into new supply even with the ten-year hovering around 5%. New supply can eventually compete with your free-market units in nearby submarkets. For Downtown Brooklyn, it also adds to the pipeline an owner has to price against when setting renewals. We&#39;ll watch for lender details as the loan gets recorded." onclick="playStory(2)">
+<div class="kicker"><span class="num">03</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">Sky Equity Lands $360 Million Construction Loan for 356 Fulton Street</div>
+<div class="sbody">Sky Equity Group has secured a $360 million construction loan for 356 Fulton Street in Downtown Brooklyn, according to Yield PRO. That&#39;s a big ticket for a single Downtown Brooklyn site, and it sits near the top of the construction financings we&#39;ve seen in recent weeks. The headline doesn&#39;t name the lender, the unit count, the program, or the loan terms. So I&#39;m not going to guess at a loan-per-unit figure or a spread. What the number does tell you is that construction debt is still available for well-capitalized Brooklyn sponsors. That fits the pattern of recent large Brooklyn and Queens financings, including the $166 million Astoria loan and the $135 million luxury loan from Goose Property Management. If you hold older outer-borough stock, the read-through is that lenders are putting capital into new supply even with the ten-year hovering around 5%. New supply can eventually compete with your free-market units in nearby submarkets. For Downtown Brooklyn, it also adds to the pipeline an owner has to price against when setting renewals. We&#39;ll watch for lender details as the loan gets recorded.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="3" data-speech="RE   NYC. Integritas Capital Lends $54 Million on a Brooklyn Multifamily Tower. Integritas Capital has lent $54 million on a Brooklyn multifamily tower, Commercial Observer reports. It&#39;s a more modest financing than the $360 million Fulton Street construction loan, and it shows a different part of the capital stack at work. The headline doesn&#39;t give the address, the borrower, the unit count, or the loan structure. So there&#39;s no price per unit and no rate to report. Integritas is a private lender here, not a bank or an agency. That matters because private lenders tend to fill the gap when conventional underwriting gets harder, particularly with the ten-year above 5% earlier this month. For owners, a deal like this is a reminder that financing options exist off the agency track, though usually at a higher cost. Earlier this week we flagged that nearly $250 billion in multifamily loans nationally face a refinancing test, and alternative lenders are likely to pick up part of that work. We&#39;ll update when more terms surface, including whether this is a refinance, a bridge, or a takeout of construction debt." onclick="playStory(3)">
+<div class="kicker"><span class="num">04</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">Integritas Capital Lends $54 Million on a Brooklyn Multifamily Tower</div>
+<div class="sbody">Integritas Capital has lent $54 million on a Brooklyn multifamily tower, Commercial Observer reports. It&#39;s a more modest financing than the $360 million Fulton Street construction loan, and it shows a different part of the capital stack at work. The headline doesn&#39;t give the address, the borrower, the unit count, or the loan structure. So there&#39;s no price per unit and no rate to report. Integritas is a private lender here, not a bank or an agency. That matters because private lenders tend to fill the gap when conventional underwriting gets harder, particularly with the ten-year above 5% earlier this month. For owners, a deal like this is a reminder that financing options exist off the agency track, though usually at a higher cost. Earlier this week we flagged that nearly $250 billion in multifamily loans nationally face a refinancing test, and alternative lenders are likely to pick up part of that work. We&#39;ll update when more terms surface, including whether this is a refinance, a bridge, or a takeout of construction debt.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a6a5a">ECONOMY</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="4" data-speech="ECONOMY. Warsh&#39;s Silence Leaves the Fed&#39;s 2027 Path an Open Question. Federal Reserve Chairman Kevin Warsh is about to oversee another rate hike, and almost nobody outside the central bank knows how many more he wants. That&#39;s the new wrinkle heading into this week&#39;s meeting. The Fed is widely expected to raise rates for the second time this year at its final gathering of 2026. The debate has already moved on to how fast the central bank should go in 2027. Warsh has been averse to sharing his own policy preferences, and that reluctance is stoking uncertainty about the Fed&#39;s strategy for taming inflation. Earlier reporting said markets were penciling in two more hikes next year, but that&#39;s an expectation, not a promise from the chair. A central bank that doesn&#39;t telegraph its next moves can leave investors guessing, and it can leave businesses unsure when to borrow or hire. For ordinary households, the stakes show up in what they pay on credit cards, car loans, and variable-rate debt. Savers may like higher rates, while borrowers feel the squeeze. Watch this week&#39;s meeting for any hint from Warsh about 2027, because his reluctance to say more is itself the story." onclick="playStory(4)">
+<div class="kicker"><span class="num">05</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">Warsh&#39;s Silence Leaves the Fed&#39;s 2027 Path an Open Question</div>
+<div class="sbody">Federal Reserve Chairman Kevin Warsh is about to oversee another rate hike, and almost nobody outside the central bank knows how many more he wants. That&#39;s the new wrinkle heading into this week&#39;s meeting. The Fed is widely expected to raise rates for the second time this year at its final gathering of 2026. The debate has already moved on to how fast the central bank should go in 2027. Warsh has been averse to sharing his own policy preferences, and that reluctance is stoking uncertainty about the Fed&#39;s strategy for taming inflation. Earlier reporting said markets were penciling in two more hikes next year, but that&#39;s an expectation, not a promise from the chair. A central bank that doesn&#39;t telegraph its next moves can leave investors guessing, and it can leave businesses unsure when to borrow or hire. For ordinary households, the stakes show up in what they pay on credit cards, car loans, and variable-rate debt. Savers may like higher rates, while borrowers feel the squeeze. Watch this week&#39;s meeting for any hint from Warsh about 2027, because his reluctance to say more is itself the story.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="5" data-speech="ECONOMY. Can AI Cut Through the Red Tape Slowing Home Construction?. A new crop of companies is betting that artificial intelligence can speed up the construction of American homes. The pitch is aimed less at hammers and nails than at paperwork. Government inefficiency is a culprit in the slow process of home building, and these firms want to sell software that clears what&#39;s been called bureaucratic sludge. The idea is that tools able to handle the reviews, approvals, and back-and-forth of the permitting process could shorten the wait before a shovel hits the ground. The source material doesn&#39;t say how well any of these products work or how many local governments have signed on, so it&#39;s too early to call this a fix. It does show how far the housing conversation has moved. Builders, officials, and tech companies are all now looking at process delays, not just land and lumber costs. For a family priced out of the market, time matters, because every month a project sits in review adds to the cost that eventually lands on buyers and renters. Supporters of faster approvals say they could help supply. Others may worry about how technology gets used in public decision-making. Either way, expect more companies to chase this market as the housing shortage drags on." onclick="playStory(5)">
+<div class="kicker"><span class="num">06</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">Can AI Cut Through the Red Tape Slowing Home Construction?</div>
+<div class="sbody">A new crop of companies is betting that artificial intelligence can speed up the construction of American homes. The pitch is aimed less at hammers and nails than at paperwork. Government inefficiency is a culprit in the slow process of home building, and these firms want to sell software that clears what&#39;s been called bureaucratic sludge. The idea is that tools able to handle the reviews, approvals, and back-and-forth of the permitting process could shorten the wait before a shovel hits the ground. The source material doesn&#39;t say how well any of these products work or how many local governments have signed on, so it&#39;s too early to call this a fix. It does show how far the housing conversation has moved. Builders, officials, and tech companies are all now looking at process delays, not just land and lumber costs. For a family priced out of the market, time matters, because every month a project sits in review adds to the cost that eventually lands on buyers and renters. Supporters of faster approvals say they could help supply. Others may worry about how technology gets used in public decision-making. Either way, expect more companies to chase this market as the housing shortage drags on.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="6" data-speech="ECONOMY. Budget Airline Collapses Could Mean Higher Fares for Everyone. If more budget airlines go under, flying is going to get more expensive, and that&#39;s the warning now being sounded. Airlines are struggling with a deep and sustained rise in fuel costs, triggered by the conflict in the Middle East. For the low-cost carriers, that squeeze is especially tough, because their business model depends on keeping fares as low as possible. When one of them fails, the cheapest seats disappear with it. Fewer competitors can mean less pressure on the carriers that remain, and that&#39;s the basis for the prediction that ticket prices will rise. The warning doesn&#39;t put a number on how much fares could climb or name which airlines are at greatest risk. But the logic is simple enough for any traveler. Budget carriers often set the floor on prices for a route, and without them, the floor moves up. That matters well beyond holiday trips, since affordable flights are how many families visit relatives and how many small businesses move people around. Airlines can only absorb higher costs for so long before they pass them on or close down. The next few months will show whether the weakest carriers can hold on, and whether travelers end up footing the bill either way." onclick="playStory(6)">
+<div class="kicker"><span class="num">07</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">Budget Airline Collapses Could Mean Higher Fares for Everyone</div>
+<div class="sbody">If more budget airlines go under, flying is going to get more expensive, and that&#39;s the warning now being sounded. Airlines are struggling with a deep and sustained rise in fuel costs, triggered by the conflict in the Middle East. For the low-cost carriers, that squeeze is especially tough, because their business model depends on keeping fares as low as possible. When one of them fails, the cheapest seats disappear with it. Fewer competitors can mean less pressure on the carriers that remain, and that&#39;s the basis for the prediction that ticket prices will rise. The warning doesn&#39;t put a number on how much fares could climb or name which airlines are at greatest risk. But the logic is simple enough for any traveler. Budget carriers often set the floor on prices for a route, and without them, the floor moves up. That matters well beyond holiday trips, since affordable flights are how many families visit relatives and how many small businesses move people around. Airlines can only absorb higher costs for so long before they pass them on or close down. The next few months will show whether the weakest carriers can hold on, and whether travelers end up footing the bill either way.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a4a8a">STOCKS</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="7" data-speech="STOCKS. Goldman Sachs Sees $1 Trillion Buyback Years Becoming the Norm. Goldman Sachs says a trillion dollars in share buybacks a year could become routine for the S&amp;P 500. That&#39;s the bank&#39;s view, and it comes with a twist for anyone chasing the artificial intelligence boom. Goldman argues the next big AI winners won&#39;t necessarily be tech stocks, and it&#39;s pointing investors toward other sectors instead. The summary we have doesn&#39;t name those sectors, so I won&#39;t guess at them.
+
+The logic runs through cash. A buyback is when a company uses its own money to repurchase its shares, which shrinks the share count and can lift earnings per share. Goldman expects investors to focus more and more on companies with the robust cash flow to keep doing that at scale.
+
+For ordinary investors, that&#39;s a shift in what to look for. The question becomes less about who&#39;s selling the most AI hardware and more about who&#39;s generating enough cash to return it to shareholders year after year. Index funds and 401(k)s tied to the S&amp;P 500 feel this too, because the index is where those buyback dollars are concentrated.
+
+There&#39;s a caution built in. This is one bank&#39;s forecast, not a certainty, and buybacks depend on companies continuing to produce strong cash flow. Still, it&#39;s a different way to think about the AI trade at a moment when many investors are tired of the swings in the obvious names." onclick="playStory(7)">
+<div class="kicker"><span class="num">08</span><span class="stag" style="background:#1a4a8a">STOCKS</span></div>
+<div class="stitle">Goldman Sachs Sees $1 Trillion Buyback Years Becoming the Norm</div>
+<div class="sbody">Goldman Sachs says a trillion dollars in share buybacks a year could become routine for the S&amp;P 500. That&#39;s the bank&#39;s view, and it comes with a twist for anyone chasing the artificial intelligence boom. Goldman argues the next big AI winners won&#39;t necessarily be tech stocks, and it&#39;s pointing investors toward other sectors instead. The summary we have doesn&#39;t name those sectors, so I won&#39;t guess at them.
+
+The logic runs through cash. A buyback is when a company uses its own money to repurchase its shares, which shrinks the share count and can lift earnings per share. Goldman expects investors to focus more and more on companies with the robust cash flow to keep doing that at scale.
+
+For ordinary investors, that&#39;s a shift in what to look for. The question becomes less about who&#39;s selling the most AI hardware and more about who&#39;s generating enough cash to return it to shareholders year after year. Index funds and 401(k)s tied to the S&amp;P 500 feel this too, because the index is where those buyback dollars are concentrated.
+
+There&#39;s a caution built in. This is one bank&#39;s forecast, not a certainty, and buybacks depend on companies continuing to produce strong cash flow. Still, it&#39;s a different way to think about the AI trade at a moment when many investors are tired of the swings in the obvious names.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="8" data-speech="STOCKS. Bernstein Warns Micron&#39;s Memory-Chip Edge Could Flip Into a Weakness. Micron Technology&#39;s stock is set to fall after an analyst at Bernstein warned that the company&#39;s biggest advantage could turn into a problem. The issue is Micron&#39;s relatively high exposure to conventional dynamic random-access memory, known as DRAM. Until now, that exposure has worked in the company&#39;s favor.
+
+According to Bernstein, that could change soon, and the same exposure could become a disadvantage. The summary we have doesn&#39;t spell out what would trigger the reversal, so the mechanics are Bernstein&#39;s to explain.
+
+The warning lands on a stock that&#39;s been moving sharply. A week ago, Micron shares jumped 6.7% in a chip-stock rally that came with no earnings report and no SEC filing from the company. That kind of move suggests the stock has been trading on sentiment around the sector as much as on company news.
+
+For investors, the takeaway is about what&#39;s inside the stock. Micron has been a way to play the memory side of the chip boom, and this call says the specific kind of memory matters. If you hold Micron directly or through a semiconductor fund, it&#39;s worth knowing how much of your exposure rides on one product category. This is a single analyst&#39;s view, and other analysts may see it differently." onclick="playStory(8)">
+<div class="kicker"><span class="num">09</span><span class="stag" style="background:#1a4a8a">STOCKS</span></div>
+<div class="stitle">Bernstein Warns Micron&#39;s Memory-Chip Edge Could Flip Into a Weakness</div>
+<div class="sbody">Micron Technology&#39;s stock is set to fall after an analyst at Bernstein warned that the company&#39;s biggest advantage could turn into a problem. The issue is Micron&#39;s relatively high exposure to conventional dynamic random-access memory, known as DRAM. Until now, that exposure has worked in the company&#39;s favor.
+
+According to Bernstein, that could change soon, and the same exposure could become a disadvantage. The summary we have doesn&#39;t spell out what would trigger the reversal, so the mechanics are Bernstein&#39;s to explain.
+
+The warning lands on a stock that&#39;s been moving sharply. A week ago, Micron shares jumped 6.7% in a chip-stock rally that came with no earnings report and no SEC filing from the company. That kind of move suggests the stock has been trading on sentiment around the sector as much as on company news.
+
+For investors, the takeaway is about what&#39;s inside the stock. Micron has been a way to play the memory side of the chip boom, and this call says the specific kind of memory matters. If you hold Micron directly or through a semiconductor fund, it&#39;s worth knowing how much of your exposure rides on one product category. This is a single analyst&#39;s view, and other analysts may see it differently.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#c8390a">WORLD</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="9" data-speech="WORLD. Eisenkot Forms an &quot;Emergency Government&quot; to Replace Netanyahu, but a Confidence Vote Awaits. Gadi Eisenkot says he now has a government. Last time we reported that he&#39;d struck coalition deals, and the new development is that he has formed what he calls an &quot;emergency government.&quot; The former military chief says he had no choice but to do it this way. He plans to keep negotiating afterward to broaden his coalition.
+
+That sequence matters because the arrangement is still fragile. Eisenkot must survive a vote of confidence in Parliament this week. If he does, he could replace Prime Minister Benjamin Netanyahu within days. The potential partners are a varied group: rival generals, centrists, and both Arab and Haredi leaders. Reports also say he could face unrest from within his own coalition. That&#39;s the risk with a government assembled from so many different camps. Netanyahu has not been reported to have conceded anything in the material we have. So the next few days will decide whether Eisenkot&#39;s government is sworn in or falls apart before it starts." onclick="playStory(9)">
+<div class="kicker"><span class="num">10</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Eisenkot Forms an &quot;Emergency Government&quot; to Replace Netanyahu, but a Confidence Vote Awaits</div>
+<div class="sbody">Gadi Eisenkot says he now has a government. Last time we reported that he&#39;d struck coalition deals, and the new development is that he has formed what he calls an &quot;emergency government.&quot; The former military chief says he had no choice but to do it this way. He plans to keep negotiating afterward to broaden his coalition.
+
+That sequence matters because the arrangement is still fragile. Eisenkot must survive a vote of confidence in Parliament this week. If he does, he could replace Prime Minister Benjamin Netanyahu within days. The potential partners are a varied group: rival generals, centrists, and both Arab and Haredi leaders. Reports also say he could face unrest from within his own coalition. That&#39;s the risk with a government assembled from so many different camps. Netanyahu has not been reported to have conceded anything in the material we have. So the next few days will decide whether Eisenkot&#39;s government is sworn in or falls apart before it starts.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="10" data-speech="WORLD. Zelensky Tells Britain Russia &quot;Hates You&quot; and Warns of Financial-Market Attacks. Ukraine&#39;s president has told Britain to expect more trouble from Moscow, and he used blunt language to say it. During a visit to the UK, Volodymyr Zelensky said Russia &quot;hates you.&quot; He warned that Russia will step up its hybrid attacks. He also said financial markets will be among the targets.
+
+Hybrid attacks generally mean pressure applied below the threshold of open warfare. The description in our source material doesn&#39;t spell out which methods Zelensky has in mind. His mention of financial markets suggests he sees the economic front as the next place Russia may push. The warning also lands just after the head of MI6 said global conflicts are merging and getting harder to end. Zelensky&#39;s message is that Britain isn&#39;t a bystander. He is telling the UK it is a target in its own right. There&#39;s no word in our material on how the British government responded to his comments." onclick="playStory(10)">
+<div class="kicker"><span class="num">11</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Zelensky Tells Britain Russia &quot;Hates You&quot; and Warns of Financial-Market Attacks</div>
+<div class="sbody">Ukraine&#39;s president has told Britain to expect more trouble from Moscow, and he used blunt language to say it. During a visit to the UK, Volodymyr Zelensky said Russia &quot;hates you.&quot; He warned that Russia will step up its hybrid attacks. He also said financial markets will be among the targets.
+
+Hybrid attacks generally mean pressure applied below the threshold of open warfare. The description in our source material doesn&#39;t spell out which methods Zelensky has in mind. His mention of financial markets suggests he sees the economic front as the next place Russia may push. The warning also lands just after the head of MI6 said global conflicts are merging and getting harder to end. Zelensky&#39;s message is that Britain isn&#39;t a bystander. He is telling the UK it is a target in its own right. There&#39;s no word in our material on how the British government responded to his comments.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="11" data-speech="WORLD. U.S. Says Fighter Jet Downed Near Hormuz Was Hit by Friendly Fire. The F-16 that went down near the Strait of Hormuz wasn&#39;t shot down by an enemy. The U.S. military now says it was hit by another American aircraft. That&#39;s the new detail since we first reported the jet&#39;s loss and the pilot&#39;s rescue.
+
+According to the U.S. military, the F-16 was accidentally targeted by another U.S. aircraft. The pilot ejected and was picked up by a drone boat. Our summary doesn&#39;t say how the mix-up happened or whether anyone has been held responsible. The friendly-fire finding changes the picture of the incident. It happened in one of the world&#39;s most closely watched waterways, where U.S. forces are operating in a tense environment. Expect questions about how an American jet came to be targeted by one of its own side. The pilot&#39;s survival is the one clear piece of good news in the account." onclick="playStory(11)">
+<div class="kicker"><span class="num">12</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">U.S. Says Fighter Jet Downed Near Hormuz Was Hit by Friendly Fire</div>
+<div class="sbody">The F-16 that went down near the Strait of Hormuz wasn&#39;t shot down by an enemy. The U.S. military now says it was hit by another American aircraft. That&#39;s the new detail since we first reported the jet&#39;s loss and the pilot&#39;s rescue.
+
+According to the U.S. military, the F-16 was accidentally targeted by another U.S. aircraft. The pilot ejected and was picked up by a drone boat. Our summary doesn&#39;t say how the mix-up happened or whether anyone has been held responsible. The friendly-fire finding changes the picture of the incident. It happened in one of the world&#39;s most closely watched waterways, where U.S. forces are operating in a tense environment. Expect questions about how an American jet came to be targeted by one of its own side. The pilot&#39;s survival is the one clear piece of good news in the account.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="12" data-speech="WORLD. India&#39;s Women&#39;s Quota Promises a Third of Parliament&#39;s Seats, but Inequality Is the Bigger Test. India now has a law that promises women one-third of the seats in Parliament. That&#39;s a sweeping change, and it follows the bills Prime Minister Narendra Modi&#39;s government pushed through the lower house, which we covered earlier. Supporters see it as a way to bring far more women into national politics.
+
+But the harder questions are about the society around the law. Longstanding gender discrimination and sexual violence are described as bigger challenges than the legislation itself. In other words, reserving seats doesn&#39;t automatically change the conditions women face when they try to run, campaign or serve. Our source material doesn&#39;t give a timeline for when the quota takes effect or how the seats would be allocated. It also doesn&#39;t include reaction from political parties. The law is part of a wider overhaul of India&#39;s parliament. What happens next is whether it changes who actually holds power, or whether the old barriers persist." onclick="playStory(12)">
+<div class="kicker"><span class="num">13</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">India&#39;s Women&#39;s Quota Promises a Third of Parliament&#39;s Seats, but Inequality Is the Bigger Test</div>
+<div class="sbody">India now has a law that promises women one-third of the seats in Parliament. That&#39;s a sweeping change, and it follows the bills Prime Minister Narendra Modi&#39;s government pushed through the lower house, which we covered earlier. Supporters see it as a way to bring far more women into national politics.
+
+But the harder questions are about the society around the law. Longstanding gender discrimination and sexual violence are described as bigger challenges than the legislation itself. In other words, reserving seats doesn&#39;t automatically change the conditions women face when they try to run, campaign or serve. Our source material doesn&#39;t give a timeline for when the quota takes effect or how the seats would be allocated. It also doesn&#39;t include reaction from political parties. The law is part of a wider overhaul of India&#39;s parliament. What happens next is whether it changes who actually holds power, or whether the old barriers persist.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a5c8a">US</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="13" data-speech="US. Supreme Court Weighs Parental Rights Against State Policy on Trans Minors. The Supreme Court is hearing a case that pits parents&#39; rights against a state&#39;s rules on children who leave home. A group of parents objects to Washington State&#39;s family notification policies. Those policies cover runaway children who seek gender-transition treatments. The parents&#39; complaint is about how, and whether, families are told when a minor in that situation turns up seeking care.
+
+The case sits where two of the most contested areas of American law meet. One is the scope of parental authority over children&#39;s medical decisions. The other is how states handle minors who run away from home. Supporters of the parents&#39; position see a question of fundamental family rights. Supporters of the state&#39;s approach see a policy built around the circumstances of runaway children. The justices will weigh those competing views.
+
+Whatever the court decides could reach beyond Washington. Other states may be watching to see how much room the justices give them on notification rules. There&#39;s no ruling yet, so for now this is a question the court is working through." onclick="playStory(13)">
+<div class="kicker"><span class="num">14</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">Supreme Court Weighs Parental Rights Against State Policy on Trans Minors</div>
+<div class="sbody">The Supreme Court is hearing a case that pits parents&#39; rights against a state&#39;s rules on children who leave home. A group of parents objects to Washington State&#39;s family notification policies. Those policies cover runaway children who seek gender-transition treatments. The parents&#39; complaint is about how, and whether, families are told when a minor in that situation turns up seeking care.
+
+The case sits where two of the most contested areas of American law meet. One is the scope of parental authority over children&#39;s medical decisions. The other is how states handle minors who run away from home. Supporters of the parents&#39; position see a question of fundamental family rights. Supporters of the state&#39;s approach see a policy built around the circumstances of runaway children. The justices will weigh those competing views.
+
+Whatever the court decides could reach beyond Washington. Other states may be watching to see how much room the justices give them on notification rules. There&#39;s no ruling yet, so for now this is a question the court is working through.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="14" data-speech="US. TikTok&#39;s $300 Million Settlement Helped Pay for Trump&#39;s D.C. Projects. Money that defendants paid to settle federal lawsuits is now helping to remake the nation&#39;s capital. That includes $300 million from TikTok. The Trump administration has funneled those settlement dollars into the president&#39;s pet projects in Washington, according to a new report.
+
+The arrangement is unusual because of where the money comes from. These are payments made to resolve federal legal claims. They have been steered toward a beautification and building agenda the president has championed in the capital. The report singles out TikTok&#39;s $300 million as the largest example.
+
+This follows the news we reported late last month about a federal planning board rushing to approve some of the president&#39;s Washington construction projects before Democrats take control of Congress in January. That timing matters. Once the new Congress is sworn in, Democrats will have more power to ask how the money is being spent.
+
+The administration&#39;s supporters tend to see the projects as improvements to the capital. Critics tend to question whether settlement funds should be directed this way. The summary of the report doesn&#39;t say how the administration defends the practice, so we&#39;ll leave that open for now. The next thing to watch is whether lawmakers, once Democrats are in charge, ask for a fuller accounting of where the settlement money has gone." onclick="playStory(14)">
+<div class="kicker"><span class="num">15</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">TikTok&#39;s $300 Million Settlement Helped Pay for Trump&#39;s D.C. Projects</div>
+<div class="sbody">Money that defendants paid to settle federal lawsuits is now helping to remake the nation&#39;s capital. That includes $300 million from TikTok. The Trump administration has funneled those settlement dollars into the president&#39;s pet projects in Washington, according to a new report.
+
+The arrangement is unusual because of where the money comes from. These are payments made to resolve federal legal claims. They have been steered toward a beautification and building agenda the president has championed in the capital. The report singles out TikTok&#39;s $300 million as the largest example.
+
+This follows the news we reported late last month about a federal planning board rushing to approve some of the president&#39;s Washington construction projects before Democrats take control of Congress in January. That timing matters. Once the new Congress is sworn in, Democrats will have more power to ask how the money is being spent.
+
+The administration&#39;s supporters tend to see the projects as improvements to the capital. Critics tend to question whether settlement funds should be directed this way. The summary of the report doesn&#39;t say how the administration defends the practice, so we&#39;ll leave that open for now. The next thing to watch is whether lawmakers, once Democrats are in charge, ask for a fuller accounting of where the settlement money has gone.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="15" data-speech="US. Beshear and Pritzker Clash as the 2028 Democratic Fight Begins. The 2028 presidential race is still years away, but two Democrats who could run have already started trading shots. Beshear and Pritzker clashed at a meeting of Democratic governors. The exchange put an intensifying rivalry between them on display.
+
+The clash also underscored how differently the two men see the party&#39;s path. Their political views contrast, and that contrast is now out in the open in front of their peers. A gathering like this one is normally a place for Democrats to show unity. Instead, it gave a preview of the argument the party may have when its next nominee is chosen.
+
+That argument is coming after a bruising midterm cycle. Both parties are sorting out what the elections mean for their next steps, and the Democratic field is already stirring. Senator Chuck Schumer&#39;s announcement that he will retire in 2028 has also set off its own round of speculation about who might step forward.
+
+Early skirmishes like this one rarely decide anything on their own. They do show who is positioning themselves and what themes they plan to lean on. Neither man has announced a campaign, and the sources we have don&#39;t say what either one said to provoke the other. But the rivalry is now public, and it&#39;s likely to keep showing up as the 2028 contest takes shape." onclick="playStory(15)">
+<div class="kicker"><span class="num">16</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">Beshear and Pritzker Clash as the 2028 Democratic Fight Begins</div>
+<div class="sbody">The 2028 presidential race is still years away, but two Democrats who could run have already started trading shots. Beshear and Pritzker clashed at a meeting of Democratic governors. The exchange put an intensifying rivalry between them on display.
+
+The clash also underscored how differently the two men see the party&#39;s path. Their political views contrast, and that contrast is now out in the open in front of their peers. A gathering like this one is normally a place for Democrats to show unity. Instead, it gave a preview of the argument the party may have when its next nominee is chosen.
+
+That argument is coming after a bruising midterm cycle. Both parties are sorting out what the elections mean for their next steps, and the Democratic field is already stirring. Senator Chuck Schumer&#39;s announcement that he will retire in 2028 has also set off its own round of speculation about who might step forward.
+
+Early skirmishes like this one rarely decide anything on their own. They do show who is positioning themselves and what themes they plan to lean on. Neither man has announced a campaign, and the sources we have don&#39;t say what either one said to provoke the other. But the rivalry is now public, and it&#39;s likely to keep showing up as the 2028 contest takes shape.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#8a4a1a">SPORTS</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="16" data-speech="SPORTS. Bochy and Baker Unanimously Voted Into Baseball&#39;s Hall of Fame. Two of the game&#39;s best-known managers are headed to Cooperstown, and not one voter held out. Bruce Bochy and Dusty Baker were elected to the Baseball Hall of Fame on Sunday by the contemporary era committee. Both votes were unanimous. That&#39;s a rare outcome for any Hall of Fame ballot, since there&#39;s usually at least one dissenter. The committee looked at the managers&#39; careers and came to the same conclusion about both men.
+
+Both are former managers, and the election recognizes their work in the dugout rather than on the field as players. The headline doesn&#39;t spell out the details of their résumés, and I won&#39;t guess at them. What it does make clear is that the committee saw no real debate about either candidate. The news comes as baseball is in the middle of a lockout, so it&#39;s a welcome piece of good news for the sport. Details on the induction ceremony weren&#39;t part of the announcement we have." onclick="playStory(16)">
+<div class="kicker"><span class="num">17</span><span class="stag" style="background:#8a4a1a">SPORTS</span></div>
+<div class="stitle">Bochy and Baker Unanimously Voted Into Baseball&#39;s Hall of Fame</div>
+<div class="sbody">Two of the game&#39;s best-known managers are headed to Cooperstown, and not one voter held out. Bruce Bochy and Dusty Baker were elected to the Baseball Hall of Fame on Sunday by the contemporary era committee. Both votes were unanimous. That&#39;s a rare outcome for any Hall of Fame ballot, since there&#39;s usually at least one dissenter. The committee looked at the managers&#39; careers and came to the same conclusion about both men.
+
+Both are former managers, and the election recognizes their work in the dugout rather than on the field as players. The headline doesn&#39;t spell out the details of their résumés, and I won&#39;t guess at them. What it does make clear is that the committee saw no real debate about either candidate. The news comes as baseball is in the middle of a lockout, so it&#39;s a welcome piece of good news for the sport. Details on the induction ceremony weren&#39;t part of the announcement we have.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="17" data-speech="SPORTS. Premier League Releases 958-Page Man City Report, and Roberto Mancini Wants No Part of It. The Premier League has now put its full case against Manchester City on the record, all 958 pages of it. On Sunday, the league released the complete report on the case that ended with City being found guilty of hundreds of financial charges. Anyone looking for the inner workings of the proceedings now has a very long document to read. Analysts are already picking through it, asking what it tells us and what it still leaves unexplained.
+
+One name drawing attention is Roberto Mancini. The unredacted findings name him repeatedly, and he&#39;s responded by distancing himself from City&#39;s rule-breaches. His words were blunt: &quot;not my problem.&quot; The report&#39;s release also puts a spotlight back on the club, because the findings are now public in full rather than described in summaries.
+
+We don&#39;t have details here on how Mancini is named or what the report says about him, so there&#39;s no way to characterize his role from this material. We also don&#39;t have the specifics of the individual charges beyond the fact that there were hundreds. What&#39;s clear is that Sunday&#39;s publication turns a long-running case into a fully documented one. The reaction from the people named in it is likely to keep coming as more readers get through those pages." onclick="playStory(17)">
+<div class="kicker"><span class="num">18</span><span class="stag" style="background:#8a4a1a">SPORTS</span></div>
+<div class="stitle">Premier League Releases 958-Page Man City Report, and Roberto Mancini Wants No Part of It</div>
+<div class="sbody">The Premier League has now put its full case against Manchester City on the record, all 958 pages of it. On Sunday, the league released the complete report on the case that ended with City being found guilty of hundreds of financial charges. Anyone looking for the inner workings of the proceedings now has a very long document to read. Analysts are already picking through it, asking what it tells us and what it still leaves unexplained.
+
+One name drawing attention is Roberto Mancini. The unredacted findings name him repeatedly, and he&#39;s responded by distancing himself from City&#39;s rule-breaches. His words were blunt: &quot;not my problem.&quot; The report&#39;s release also puts a spotlight back on the club, because the findings are now public in full rather than described in summaries.
+
+We don&#39;t have details here on how Mancini is named or what the report says about him, so there&#39;s no way to characterize his role from this material. We also don&#39;t have the specifics of the individual charges beyond the fact that there were hundreds. What&#39;s clear is that Sunday&#39;s publication turns a long-running case into a fully documented one. The reaction from the people named in it is likely to keep coming as more readers get through those pages.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#6a2a8a">BBALL</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="18" data-speech="BBALL. Jontay Porter Says He Wagered $500 Million and the NBA Knew. Former NBA player Jontay Porter says he bet roughly $500 million over three years. That&#39;s the figure he gave &quot;60 Minutes&quot; in an interview that aired Sunday. He also made a claim that points straight at the league office: that the NBA knew about his prolific gambling before he signed with the Raptors during the 2023-24 season. If true, that would mean the league was aware of the habit before he ever joined a roster.
+
+The half-billion-dollar number is the kind that stops a listener cold, and it&#39;s his own account, not an independently verified total. The claim about the league&#39;s knowledge is also his statement, and the summary we have doesn&#39;t include a response from the NBA or the Raptors. Both questions are now open: how much he bet, and what the league knew and when. For a sport that has built business partnerships around legal betting, any suggestion that a player&#39;s gambling was known and he still got a roster spot invites scrutiny. Watch for the league to answer, since that&#39;s the next piece that matters. Until then, treat the headline numbers and the claim about the NBA as Porter&#39;s version of events." onclick="playStory(18)">
+<div class="kicker"><span class="num">19</span><span class="stag" style="background:#6a2a8a">BBALL</span></div>
+<div class="stitle">Jontay Porter Says He Wagered $500 Million and the NBA Knew</div>
+<div class="sbody">Former NBA player Jontay Porter says he bet roughly $500 million over three years. That&#39;s the figure he gave &quot;60 Minutes&quot; in an interview that aired Sunday. He also made a claim that points straight at the league office: that the NBA knew about his prolific gambling before he signed with the Raptors during the 2023-24 season. If true, that would mean the league was aware of the habit before he ever joined a roster.
+
+The half-billion-dollar number is the kind that stops a listener cold, and it&#39;s his own account, not an independently verified total. The claim about the league&#39;s knowledge is also his statement, and the summary we have doesn&#39;t include a response from the NBA or the Raptors. Both questions are now open: how much he bet, and what the league knew and when. For a sport that has built business partnerships around legal betting, any suggestion that a player&#39;s gambling was known and he still got a roster spot invites scrutiny. Watch for the league to answer, since that&#39;s the next piece that matters. Until then, treat the headline numbers and the claim about the NBA as Porter&#39;s version of events.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="19" data-speech="BBALL. Doncic Plays Through a Calf Contusion and Steers the Lakers Past the Thunder. Luka Doncic limped through the finish, but he still had the ball in his hands when it counted. Playing through a right calf contusion on Sunday, he scored 27 points and made a key defensive stop. The Lakers beat the Oklahoma City Thunder 117-113 on the road. By the final buzzer, Doncic had a heavy wrap on his right calf.
+
+The details of the injury matter here, because Doncic has been central to the Lakers&#39; season. Earlier this month he put up a 45-point triple-double, with at least 10 rebounds, 10 assists and five steals, and the Lakers rallied to win. Lakers coach JJ Redick has also called Doncic an MVP candidate while complaining about how he&#39;s being officiated. The summary doesn&#39;t say how serious the contusion is or whether he&#39;s expected to miss any time. The next thing to watch is how the Lakers handle his workload in the coming days. A four-point road win is a good result, but for Los Angeles the bigger question is how much that calf slows him down." onclick="playStory(19)">
+<div class="kicker"><span class="num">20</span><span class="stag" style="background:#6a2a8a">BBALL</span></div>
+<div class="stitle">Doncic Plays Through a Calf Contusion and Steers the Lakers Past the Thunder</div>
+<div class="sbody">Luka Doncic limped through the finish, but he still had the ball in his hands when it counted. Playing through a right calf contusion on Sunday, he scored 27 points and made a key defensive stop. The Lakers beat the Oklahoma City Thunder 117-113 on the road. By the final buzzer, Doncic had a heavy wrap on his right calf.
+
+The details of the injury matter here, because Doncic has been central to the Lakers&#39; season. Earlier this month he put up a 45-point triple-double, with at least 10 rebounds, 10 assists and five steals, and the Lakers rallied to win. Lakers coach JJ Redick has also called Doncic an MVP candidate while complaining about how he&#39;s being officiated. The summary doesn&#39;t say how serious the contusion is or whether he&#39;s expected to miss any time. The next thing to watch is how the Lakers handle his workload in the coming days. A four-point road win is a good result, but for Los Angeles the bigger question is how much that calf slows him down.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#d4660a">AI</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="20" data-speech="AI. Claude Code&#39;s Self-Written Bug Reports: Audit Your Headless Token Overhead Before It Bills You. Notebookcheck reports that Claude Code spends your tokens writing bug reports about itself, and that it&#39;s on by default. The headline doesn&#39;t give the setting name or the size of the spend, so check the current release notes and settings docs for the opt-out instead of trusting anyone&#39;s guess, including mine. For you, the useful part isn&#39;t the toggle. It&#39;s that a default-on behavior can quietly add to the cost of every unattended run, and a headless Mac mini is the setup least likely to notice.
+
+You&#39;ve got about twelve scheduled tasks firing around the clock, and nobody is watching a terminal when they run. Any overhead that isn&#39;t part of the job gets multiplied by every run, every day.
+
+So build a baseline before you change anything. Pick one task, say the Buildium rent-roll audit, and run it twice on identical input. Run it once with your current config and once with the self-reporting behavior switched off, once you&#39;ve found the right setting. Then compare total tokens per run. If the gap is noise, you&#39;ve lost nothing. If it&#39;s meaningful, you&#39;ve found a cost you can cut across the whole fleet.
+
+The power move is making that comparison permanent. Put a Stop hook on each scheduled task that appends one line to a local log, with the task name, timestamp, and token usage for the run. Then have a small weekly task read that log and flag any job whose usage drifts more than a set margin from its own trailing average. That&#39;s observability for headless agents on the cheap. It also catches the next default-on surprise, which will land in some future release.
+
+Keep one caveat in mind. Your prompt-caching setup is tuned around stable, repeated prompts, so any extra traffic that changes what&#39;s sent per run could interact with it. Measure with caching on, because that&#39;s how your tasks actually run.
+
+For the property side, the jobs that benefit most are the high-frequency ones: violation tracking checks, inbox triage on Gmail, and vendor bill review. They run often and each run is small, so fixed overhead is a bigger share of the total. A bulk lease-summarization job is large per run, so it barely notices.
+
+The takeaway is to stop assuming your defaults are neutral. Spend ten minutes this week logging per-run token usage, and let the numbers tell you which settings are worth touching." onclick="playStory(20)">
+<div class="kicker"><span class="num">21</span><span class="stag" style="background:#d4660a">AI</span></div>
+<div class="stitle">Claude Code&#39;s Self-Written Bug Reports: Audit Your Headless Token Overhead Before It Bills You</div>
+<div class="sbody">Notebookcheck reports that Claude Code spends your tokens writing bug reports about itself, and that it&#39;s on by default. The headline doesn&#39;t give the setting name or the size of the spend, so check the current release notes and settings docs for the opt-out instead of trusting anyone&#39;s guess, including mine. For you, the useful part isn&#39;t the toggle. It&#39;s that a default-on behavior can quietly add to the cost of every unattended run, and a headless Mac mini is the setup least likely to notice.
+
+You&#39;ve got about twelve scheduled tasks firing around the clock, and nobody is watching a terminal when they run. Any overhead that isn&#39;t part of the job gets multiplied by every run, every day.
+
+So build a baseline before you change anything. Pick one task, say the Buildium rent-roll audit, and run it twice on identical input. Run it once with your current config and once with the self-reporting behavior switched off, once you&#39;ve found the right setting. Then compare total tokens per run. If the gap is noise, you&#39;ve lost nothing. If it&#39;s meaningful, you&#39;ve found a cost you can cut across the whole fleet.
+
+The power move is making that comparison permanent. Put a Stop hook on each scheduled task that appends one line to a local log, with the task name, timestamp, and token usage for the run. Then have a small weekly task read that log and flag any job whose usage drifts more than a set margin from its own trailing average. That&#39;s observability for headless agents on the cheap. It also catches the next default-on surprise, which will land in some future release.
+
+Keep one caveat in mind. Your prompt-caching setup is tuned around stable, repeated prompts, so any extra traffic that changes what&#39;s sent per run could interact with it. Measure with caching on, because that&#39;s how your tasks actually run.
+
+For the property side, the jobs that benefit most are the high-frequency ones: violation tracking checks, inbox triage on Gmail, and vendor bill review. They run often and each run is small, so fixed overhead is a bigger share of the total. A bulk lease-summarization job is large per run, so it barely notices.
+
+The takeaway is to stop assuming your defaults are neutral. Spend ten minutes this week logging per-run token usage, and let the numbers tell you which settings are worth touching.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div>
+<div class="footer">
+    Generated by Claude AI &middot; Reuters &middot; NYT &middot; BBC &middot; FT &middot; MarketWatch &middot; ESPN &middot; The Real Deal &middot; HousingWire<br>
+    Monday, December 7, 2026 &middot; Your Daily Brief
+</div>
+<div class="player">
+  <div class="pnow"><span>Now Playing</span><span class="pnow-t" id="nt">Tap Play All to begin</span></div>
+  <div class="pctrl">
+    <button class="pbtn" onclick="togglePlay()"><svg id="pi" width="20" height="20" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+    <button class="pskip" onclick="skipNext()"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg></button>
+    <div class="pw">
+      <div class="pt" onclick="seek(event)"><div class="pf" id="pf"></div></div>
+      <div class="tr"><span id="tc">0:00</span><span id="tt">0:00</span></div>
+    </div>
+    <button class="spd" id="sb" onclick="cycleSPd()">1.1x</button>
+  </div>
+</div>
+<script>
+const cards=Array.from(document.querySelectorAll('.card'));
+const stories=cards.map(c=>({title:c.querySelector('.stitle').textContent,speech:c.dataset.speech}));
+let cur=-1,going=false,paused=false,allMode=false,si=2,utt=null,dur=0,el=0,ts=null,tid=null;
+    const spds=[0.85,1,1.1,1.2,1.5,1.75],slab=['0.85x','1x','1.1x','1.2x','1.5x','1.75x'];
+const syn=window.speechSynthesis;
+function gv(){
+  const v=syn.getVoices();
+  const preferred=['Samantha','Karen','Daniel','Google US English','Google UK English Female','Microsoft Zira','Microsoft Mark','Moira','Tessa'];
+  for(const name of preferred){const f=v.find(x=>x.name.includes(name)&&x.lang.startsWith('en'));if(f)return f;}
+  return v.find(x=>x.lang==='en-US')||v.find(x=>x.lang.startsWith('en'))||v[0];
+}
+function fmt(s){if(!s||isNaN(s))return'0:00';return Math.floor(s/60)+':'+(Math.floor(s%60)+'').padStart(2,'0');}
+function tick(){if(!ts)return;el=(Date.now()-ts)/1000;document.getElementById('pf').style.width=Math.min(el/dur*100,100)+'%';document.getElementById('tc').textContent=fmt(el);}
+function setActive(i){cards.forEach(c=>c.classList.remove('active'));if(i>=0){cards[i].classList.add('active');cards[i].scrollIntoView({behavior:'smooth',block:'center'});}}
+function playStory(i,auto=false){
+  if(!auto)allMode=false;
+  syn.cancel();clearInterval(tid);going=false;paused=false;
+  cur=i;const s=stories[i];
+  document.getElementById('nt').textContent=s.title;
+  setActive(i);
+  utt=new SpeechSynthesisUtterance(s.speech);
+  utt.rate=spds[si];utt.pitch=1.05;utt.volume=1;
+  const v=gv();if(v)utt.voice=v;
+  dur=s.speech.split(' ').length/(150*spds[si])*60;
+  document.getElementById('tt').textContent=fmt(dur);
+  document.getElementById('tc').textContent='0:00';
+  document.getElementById('pf').style.width='0%';
+  utt.onstart=()=>{going=true;ts=Date.now();tid=setInterval(tick,600);document.getElementById('pi').innerHTML='<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';};
+  utt.onend=()=>{going=false;clearInterval(tid);document.getElementById('pf').style.width='100%';document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>';if(allMode&&cur<stories.length-1)setTimeout(()=>playStory(cur+1,true),700);else if(allMode){document.getElementById('nt').textContent='  All stories complete!';setActive(-1);allMode=false;}};
+  utt.onerror=()=>{going=false;clearInterval(tid);document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>'};
+  syn.speak(utt);
+}
+function togglePlay(){
+  if(!going&&!paused){if(cur===-1&&stories.length){allMode=true;playStory(0,true);}else if(cur>=0)playStory(cur,allMode);return;}
+  if(going){syn.pause();going=false;paused=true;clearInterval(tid);document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>';}
+  else{syn.resume();going=true;paused=false;ts=Date.now()-(el*1000);tid=setInterval(tick,600);document.getElementById('pi').innerHTML='<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';}
+}
+function skipNext(){if(cur<stories.length-1)playStory(cur+1,allMode);}
+function startAll(){allMode=true;playStory(0,true);}
+function cycleSpd(){si=(si+1)%spds.length;document.getElementById('sb').textContent=slab[si];if(going||paused){const i=cur;syn.cancel();clearInterval(tid);going=false;paused=false;playStory(i,allMode);}}
+function seek(e){el=(e.offsetX/e.currentTarget.offsetWidth)*dur;if(cur>=0){const i=cur;syn.cancel();clearInterval(tid);going=false;paused=false;playStory(i,allMode);}}
+if(syn.onvoiceschanged!==undefined)syn.onvoiceschanged=()=>{};
+</script>
+</body>
+</html>
