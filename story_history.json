@@ -1,71 +1,4 @@
 {
-  "2026-11-27": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Fed Hikes Rates as Mortgage Markets Hold Above 7%",
-      "facts": "The Federal Reserve raised interest rates for the first time since 2023, and it's landing right in the middle of an already tight financing environment for multifamily owners. The 30-year mortgage rate sits at 7.21%, while the 10-year Treasury yield has pulled back slightly to 4.85%\u2014that's the benchmark you're watching if you've got a refi coming up or you're trying to pencil out an acquisition."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Mamdani Administration Expands Rent Freeze to $75K Income Threshold",
-      "facts": "Mayor Mamdani just widened the city's rent freeze program, raising the income eligibility cap to $75,000\u2014a significant expansion that could affect tens of thousands more tenants across the five boroughs. The move comes right on the heels of a court victory for the administration, with a judge dismissing a landlord challenge to the freeze and backing the mayor's handling of the Rent Guidelines Board process."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Walker & Dunlop Closes $203.5M Construction Loan for Manhattan Mixed-Use Project",
-      "facts": "Walker & Dunlop just arranged a $203.5 million construction loan for a mixed-use development in Manhattan, one of the larger construction financings to close in recent weeks as lenders remain cautious on ground-up deals. Details on the specific project, borrower, and location weren't disclosed, but the size of the facility signals that there's still appetite for well-sponsored developments in strong submarkets despite elevated rates and tighter underwriting."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Berkadia Places $219M Fannie Mae Loan for Harlem Affordable Housing Rehab",
-      "facts": "Berkadia closed a $219 million Fannie Mae loan to finance the rehabilitation of an affordable housing project in Harlem, one of the larger agency deals tied to preservation and rehab in recent months. The financing underscores Fannie Mae's continued role as the dominant capital source for affordable and rent-stabilized properties, especially as bank lenders have scaled back on multifamily exposure."
-    },
-    {
-      "section": "Economy",
-      "title": "Medicare Advantage Drops Drug Coverage for Hundreds of Thousands",
-      "facts": "Nearly 640,000 Americans are about to lose prescription drug coverage through their Medicare Advantage plans, and it's a sign that the all-in-one model that made these plans popular is starting to crack. Starting next year, some insurers are stripping out drug benefits entirely, forcing seniors to cobble together coverage from separate plans\u2014exactly the kind of hassle Medicare Advantage was supposed to eliminate."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Wall Street Wraps Best Thanksgiving Week in Nearly Two Decades",
-      "facts": "Wall Street just delivered its strongest Thanksgiving week since 2007, capping a roller coaster five days with a bang. The S&P 500 surged 5.6 percent for the week, its largest weekly gain of the year, while the Dow notched its biggest weekly jump since October 2022."
-    },
-    {
-      "section": "World News",
-      "title": "Venezuela Repeals Ban on Opposition Leaders",
-      "facts": "Venezuela's government says it'll repeal a law that's kept opposition figures out of office, a stunning reversal that comes just a month after opposition leader Maria Corina Machado returned to the country. The law had barred certain politicians from holding public positions, effectively sidelining critics of the government and tilting the playing field in elections."
-    },
-    {
-      "section": "World News",
-      "title": "Taiwan Mayoral Race Could Bring China Critic to Power",
-      "facts": "Puma Shen might be Taiwan's next political star\u2014and Beijing isn't happy about it. Shen's running to become mayor of Taipei, and he's been sanctioned by China for his work preparing Taiwanese civilians for a potential invasion."
-    },
-    {
-      "section": "US News",
-      "title": "New York Senate Leader Andrea Stewart-Cousins Dies at 76",
-      "facts": "Andrea Stewart-Cousins, who made history as New York's first female Senate majority leader, has died at 76. She spent two decades in the state senate, rising to become one of the most powerful voices in Albany."
-    },
-    {
-      "section": "US News",
-      "title": "California's Pacifica Pier Crumbles Into the Pacific",
-      "facts": "A chunk of the historic Pacifica Pier just collapsed into the ocean, and now the entire structure's future is in doubt. Fierce waves this week finally did what years of erosion had threatened\u2014a section of the century-old pier gave way and toppled into the sea."
-    },
-    {
-      "section": "Sports",
-      "title": "Blue Jays Land Jazz Chisholm in $34.5 Million Deal",
-      "facts": "The Toronto Blue Jays just locked down one of baseball's most dynamic players. Jazz Chisholm Jr."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Lakers Land Walker Kessler in Doncic's Star Power Play",
-      "facts": "Luka Doncic wanted an A-list center the moment he arrived in Los Angeles, and after a year of waiting, he's finally got one. The Lakers have acquired Walker Kessler, fulfilling Doncic's first request when he joined the franchise."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Claude's Memory Feature Just Got Counterintuitive\u2014And Way More Powerful",
-      "facts": "Anthropic just published internal tests that flip conventional wisdom on its head: when it comes to Claude's memory feature, less is dramatically more. The company's engineers found that tiny, hyper-focused memory notes\u2014think one or two sentences per topic\u2014outperform massive archives of context by a wide margin."
-    }
-  ],
   "2026-11-28": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -984,6 +917,113 @@
       "section": "Claude & AI",
       "title": "Claude Code's Self-Written Bug Reports: Audit Your Headless Token Overhead Before It Bills You",
       "facts": "Notebookcheck reports that Claude Code spends your tokens writing bug reports about itself, and that it's on by default. The headline doesn't give the setting name or the size of the spend, so check the current release notes and settings docs for the opt-out instead of trusting anyone's guess, including mine."
+    }
+  ],
+  "2026-12-08": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Multifamily Distress Hits 13-Year Highs as a Bank Failure Puts the $1.8 Trillion Apartment Debt Market in Focus",
+      "facts": "Bank-held multifamily loans are now showing their worst distress in 13 years, according to Scotsman Guide. That lands on top of the United Fidelity Bank collapse, which citybiz says highlights growing risks in the $1.8 trillion apartment debt market."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Rent-Stabilized Landlords Boost Lobbying Spending by 45%",
+      "facts": "Landlords of rent-stabilized housing are spending a lot more money trying to be heard in government. The Real Deal reports their lobbying spending is up 45%."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Brooklyn and Bronx Multifamily Trades Keep Moving, Led by a $30 Million CBRE Sale",
+      "facts": "Brokers are still clearing multifamily trades across the outer boroughs. CBRE brokered a $30 million sale of a Brooklyn apartment building, according to REBusinessOnline."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "SL Green and Mori Secure a Second Madison Avenue Site for a 1,300-Foot Office Supertall",
+      "facts": "SL Green and Mori Building Co. have bought 350 Madison Avenue from Aby Rosen's RFR Holdings."
+    },
+    {
+      "section": "Economy",
+      "title": "Even With a Degree, More Workers Are Slipping Behind",
+      "facts": "A college diploma was supposed to be the ticket to a comfortable life, and for a growing number of graduates, that promise is wearing thin. An analysis of census data shows that the good life has become harder to reach for more college-educated Americans."
+    },
+    {
+      "section": "Economy",
+      "title": "Budget Cuts Force Housing Finance Regulator to Drop 150 Mortgage Fraud Probes",
+      "facts": "The agency that oversees much of the American mortgage system has stopped about 150 fraud investigations because of money. According to the inspector general of the Federal Housing Finance Agency, budget cuts ordered by the agency's director, Bill Pulte, have caused a pullback in mortgage fraud investigations."
+    },
+    {
+      "section": "Economy",
+      "title": "India to Release Bulk Whisky Stuck in Tariff Dispute",
+      "facts": "Shipments of bulk whisky that have been held up in a trade dispute are about to start moving in India. The government is set to release the whisky, which had been caught in a row over how it should be taxed."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Wall Street Opens Its Overnight Session as December Starts Rough",
+      "facts": "U.S. stocks fell again on Monday, extending a tough start to December for investors."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Apple Earns a \"Super\" Staple Label by Skipping the AI Spending Race",
+      "facts": "While much of Big Tech pours money into artificial intelligence, one analyst says Apple has become something different: a \"super\" staple in your portfolio. A staple is a stock investors lean on for steadiness, the kind of holding that's supposed to be there when other parts of the market get jumpy."
+    },
+    {
+      "section": "World News",
+      "title": "Pentagon Readies Troop Withdrawals From Europe and an Aid Halt for Ukraine if Government Shuts Down",
+      "facts": "A budget deadline in Washington is now tied to the security of Europe. The Pentagon is preparing to pull U.S."
+    },
+    {
+      "section": "World News",
+      "title": "Germany's AfD Comes One Vote Short in Saxony-Anhalt, and a Second Ballot Follows",
+      "facts": "A single vote separated Germany's far-right Alternative for Germany from the premiership of an entire state. In the first ballot in Saxony-Anhalt, in the east, the party's candidate, 36-year-old Ulrich Siegmund, won 41 votes."
+    },
+    {
+      "section": "World News",
+      "title": "Australian Man, 40, Arrested in Sydney Over Alleged Dossiers for China's Spy Agency",
+      "facts": "Police in Sydney say a 40-year-old man spent time building files on people China might want to watch. He has been arrested on suspicion of collecting information for China."
+    },
+    {
+      "section": "World News",
+      "title": "Two Years After Assad, Syrians Weigh a More Stable Country Against a Harder Life",
+      "facts": "Two years after the fall of the Assads, hope in Syria has given way to something more sober. The country may be more stable and more secure than it was."
+    },
+    {
+      "section": "US News",
+      "title": "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year",
+      "facts": "Fourteen sailors on Navy aircraft carriers have died by suicide this year, and another 124 have attempted it. Those numbers come from the acting Navy secretary, in a disclosure to a Democratic senator."
+    },
+    {
+      "section": "US News",
+      "title": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
+      "facts": "The Supreme Court has agreed to decide how far a state can go in policing its own voter rolls. The case comes from Arizona."
+    },
+    {
+      "section": "US News",
+      "title": "ICE Seeks Custody of Man Arrested in Minnesota Police Chief's Death",
+      "facts": "Federal immigration officials want custody of the man arrested in the death of a Minnesota police chief. ICE says he is from Mexico and is in the United States illegally."
+    },
+    {
+      "section": "Sports",
+      "title": "Jury Finds Guardians Closer Emmanuel Clase Guilty of Rigging Pitches",
+      "facts": "A federal jury has convicted one of baseball's most prominent relievers of fixing pitches for gamblers. On Monday, the jury found Cleveland Guardians closer Emmanuel Clase guilty of conspiring with bettors to rig pitches."
+    },
+    {
+      "section": "Sports",
+      "title": "Seahawks Rout Cowboys 36-10, and Jerry Jones Says the Coach Stays",
+      "facts": "Dallas got dismantled on Monday Night Football, and its owner says nothing changes. The Seattle Seahawks beat the Cowboys 36-10."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Buss Family Set to Sell Remaining Lakers Stake, With Kushner Taking Control",
+      "facts": "The Buss family's long run at the top of the Lakers is about to end. The family is expected to agree to sell its remaining 17.8% stake in the team to Josh Kushner and Bob Iger, sources told ESPN."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Curry Returns From Nine-Game Absence With 47 Points as Warriors Edge Pelicans",
+      "facts": "Stephen Curry waited nine games to come back, and he made it count. Returning Monday night from a torn right oblique muscle, he scored 47 points."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Anthropic's Auto Router Is in Private Beta: Build Your Own Escalation Ladder Now",
+      "facts": "Anthropic is testing an Auto router for Claude Enterprise in private beta, according to TestingCatalog. The headline doesn't say how it picks a model, so I won't guess at the mechanics."
     }
   ]
 }
