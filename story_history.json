@@ -1,91 +1,4 @@
 {
-  "2026-11-28": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "10-Year Treasury Dips to 4.85% as Mortgage Rates Hold Above 7%",
-      "facts": "The 10-year Treasury yield slipped to 4.85% this week as bond buyers stepped in to chase duration, pulling the benchmark rate down from recent highs. That's the number you're watching if you've got a refi or acquisition in the pipeline\u2014agency lenders and banks still price off that yield, and every basis point matters when you're trying to make a deal pencil."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Skylight Lands $305 Million for Tribeca Development",
-      "facts": "Skylight Real Estate Partners and its joint venture just locked down $305 million in financing for a Tribeca development, one of the larger construction loans to close in Manhattan in recent months. The borrower, lender, and exact property details weren't disclosed, but the size of the facility signals that well-capitalized sponsors can still access significant construction debt in the current market."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "City Council Pushes Albany on Plug-In Solar Panels",
-      "facts": "The City Council is urging Governor Hochul to sign legislation that would allow New Yorkers to install plug-in solar panels on balconies and in windows without jumping through the usual permitting hoops. The bill, which passed the state legislature earlier this year, would legalize so-called \"balcony solar\" systems that plug directly into standard outlets and feed power back into an apartment or condo unit."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "More Than 16,000 NYC Storefronts Sit Empty",
-      "facts": "More than 16,000 storefronts across New York City are sitting vacant, a stark reminder that the retail recovery is stalling out in its final stretch. The citywide vacancy rate underscores the two-speed market that brokers have been talking about for months\u2014prime corridors in Manhattan and parts of Brooklyn are tight, while outer-borough neighborhood strips and second-tier locations are bleeding tenants."
-    },
-    {
-      "section": "Economy",
-      "title": "Trump's New Tariff Strategy Loses Its Sting as Global Trade Routes Shift",
-      "facts": "President Trump's promised tariff blitz on major trading partners might not pack the punch it did the first time around, and other countries are already preparing for it. The White House is set to announce fresh levies targeting China and the European Union, among others, in what would reshape trade relationships across multiple continents."
-    },
-    {
-      "section": "Economy",
-      "title": "Britain Braces for Participation Fee to Secure EU Trade Deals",
-      "facts": "The U.K. government will pay the European Union a \"participation fee\" to gain access to certain trade agreements, according to newly released legal documents that spell out the cost of Britain's post-Brexit relationship with the bloc."
-    },
-    {
-      "section": "Economy",
-      "title": "Rogue Trader Networks Running Industrial-Scale Scams Across Britain",
-      "facts": "Plumbers and electricians across Britain are operating in organized networks to scam homeowners on a massive scale, turning what should be routine repair jobs into financial disasters. A BBC investigation uncovered how these rogue traders collaborate to fleece customers, with jobs advertised at a few hundred pounds ballooning into bills of nine thousand pounds or more once workers are inside people's homes."
-    },
-    {
-      "section": "US Stocks",
-      "title": "S&P 500 Posts Best Week in Over a Year as AI Stocks Roar Back",
-      "facts": "Wall Street just delivered its strongest week since late 2023, powered by a massive comeback in artificial intelligence stocks that pulled the market out of correction territory. The S&P 500 surged Friday to cap off its best weekly performance in over a year, while the Nasdaq notched its largest five-day gain in even longer."
-    },
-    {
-      "section": "World News",
-      "title": "Military Helicopter Crashes in Peru's Drug Country, Killing Eight",
-      "facts": "A Peruvian military helicopter went down during a rescue mission in a remote area known for drug trafficking, killing eight people on board. The pilot was the only survivor of the crash."
-    },
-    {
-      "section": "World News",
-      "title": "Afghan School Blast Kills at Least Ten Students",
-      "facts": "At least ten students are dead and more than a hundred injured after an explosion tore through a middle school in Asadabad, Afghanistan. A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot located near the school."
-    },
-    {
-      "section": "US News",
-      "title": "Two Million Children Lose Food Stamps in Republican Push to Cut Fraud",
-      "facts": "Two million children have been dropped from food stamp programs after Republicans pushed through cuts they said would root out fraud and get adults back to work. The restrictions were part of a sweeping domestic policy bill that tightened eligibility rules across the board."
-    },
-    {
-      "section": "US News",
-      "title": "Trump Wins Last-Minute D.C. Construction Approvals Before Democrats Take Congress",
-      "facts": "A federal planning board is holding an eleventh-hour meeting to greenlight some of President Trump's signature Washington construction projects before Democrats take control of Congress in January. Trump will lose his influence over the National Capital Planning Commission once the new Congress is sworn in, so the board is rushing to give final approval to developments the president has championed."
-    },
-    {
-      "section": "Sports",
-      "title": "Columbus Stuns Messi and Miami, Ending Dream Season in Playoffs",
-      "facts": "Lionel Messi's first full season with Inter Miami just ended in heartbreak. The Columbus Crew knocked out the defending MLS champions Friday night with a 1-0 extra-time win, completing a best-of-three series upset and sending Miami home from the playoffs."
-    },
-    {
-      "section": "Sports",
-      "title": "Pirates Trade Former Top Pick Davis to Arizona",
-      "facts": "The Pittsburgh Pirates are sending Henry Davis to Arizona in a deal that closes the book on one of their most disappointing draft picks in recent memory. Davis, the number one overall selection in the 2021 draft, is heading to the Diamondbacks in exchange for utility player Tim Tawa."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Curry Sidelined for Three More Games as Warriors Navigate Injury Crisis",
-      "facts": "Golden State's Steph Curry will miss at least three more games as he continues recovering from a torn oblique, the Warriors announced Friday. The team says Curry's making progress, but they're being cautious with their franchise cornerstone as the injury stretches into its second week."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Wizards Rookie Throws Punch in G League Brawl",
-      "facts": "A Friday night G League game turned into a full-blown melee when Washington Wizards two-way player Felix Okpara threw a punch at Rob Dillingham during a matchup between affiliate teams. Okpara's punch landed on Dillingham, who plays for the Westchester Knicks, sparking a brief fight that pulled in players from both benches."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Claude Ship Can Now Approve Your Pull Requests By Policy",
-      "facts": "Anthropic just shipped something that changes the game for engineering teams running autonomous code workflows: Claude Ship can now review, fix, and approve pull requests based on policy rules you define upfront. This isn't Claude suggesting changes you then manually merge\u2014it's Claude executing the full review-approve-merge cycle on its own, following guardrails you set."
-    }
-  ],
   "2026-11-29": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1024,6 +937,113 @@
       "section": "Claude & AI",
       "title": "Anthropic's Auto Router Is in Private Beta: Build Your Own Escalation Ladder Now",
       "facts": "Anthropic is testing an Auto router for Claude Enterprise in private beta, according to TestingCatalog. The headline doesn't say how it picks a model, so I won't guess at the mechanics."
+    }
+  ],
+  "2026-12-09": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Yields Slip Into the Fed Decision With a Hike Expected",
+      "facts": "Treasury yields are edging lower this morning, even though the Federal Reserve is widely expected to raise rates. CNBC and the Wall Street Journal both report the dip ahead of the Fed's decision."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Good Cause Eviction Changes Are Coming, and Hilton Shows Where the Pressure Is",
+      "facts": "The Real Deal's Policy Pro column is telling readers to expect changes to Good Cause Eviction. The headline doesn't list the changes, so what they are, who they'd cover, and when they'd take effect isn't clear yet."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Marcus & Millichap Clears Two Outer-Borough Multifamily Trades",
+      "facts": "Marcus & Millichap brokered two more multifamily sales in the outer boroughs. The first is a Brooklyn Heights multifamily property that sold for $3.69 million, according to NYREJ."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "REBNY Projects Rent-Stabilized Costs Rising at Twice the Pace of Rents",
+      "facts": "Costs at rent-stabilized buildings are projected to climb at twice the pace of rents, according to REBNY, as reported by Crain's New York Business. The headline gives no percentages, no time frame, and no breakdown of the cost categories."
+    },
+    {
+      "section": "Economy",
+      "title": "Trade Deficit Climbs Again as A.I. Chip Imports Pour In",
+      "facts": "The U.S. trade deficit spiked in October, and the reason is sitting in data centers across the country."
+    },
+    {
+      "section": "Economy",
+      "title": "Inherited $850,000 and a 5.5% Mortgage: Pay It Off or Keep It?",
+      "facts": "Here's a question a lot of households would love to have: what do you do with an inheritance bigger than your mortgage? One 55-year-old reader inherited an $850,000 IRA and still owes $300,000 on a house at 5.5%."
+    },
+    {
+      "section": "Economy",
+      "title": "Executive Tied to Megaspeed Charged Over Billions in Nvidia Chips Sent to China",
+      "facts": "The Nvidia scandal now has criminal charges attached. An executive linked to Megaspeed has been charged with diverting Nvidia chips worth billions of dollars to China."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Michael Burry Bets Against Two of Cybersecurity's Biggest Winners",
+      "facts": "Michael Burry is betting against two of the biggest winners in a cybersecurity rally that's made this a banner year for the group. That's the new twist since cybersecurity stocks jumped last week on warnings about encryption."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Nvidia's Delayed Filing Comes Due Today",
+      "facts": "Nvidia's deadline is today. The chipmaker has to file its delayed quarterly report, the 10-Q, by Wednesday."
+    },
+    {
+      "section": "World News",
+      "title": "Far Right Takes Power in a German State for the First Time Since World War Two",
+      "facts": "The one-vote gap we told you about is closed. Ulrich Siegmund of the Alternative for Germany has become leader of Saxony-Anhalt, and it's the first time since World War Two that the far right has taken power in a German state."
+    },
+    {
+      "section": "World News",
+      "title": "Houthi Strike Hits Riyadh's Kingdom Tower, Injuring at Least 13",
+      "facts": "A landmark skyscraper in the Saudi capital has been hit from the air. Saudi officials say a Houthi projectile struck Riyadh's Kingdom Tower on Tuesday night and injured at least 13 people."
+    },
+    {
+      "section": "World News",
+      "title": "Cyberattack Knocks Australia's Biggest Supermarket Offline",
+      "facts": "Imagine trying to order your weekly shop and finding the biggest grocer in the country simply switched off. That's the situation in Australia, where Woolworths has been forced to shut down its online operations for two days after what's being described as a major cyberattack."
+    },
+    {
+      "section": "World News",
+      "title": "Hamas, Badly Weakened, Tries to Reassert Control in Gaza Through Shakedowns and Threats",
+      "facts": "Hamas took a beating in the war with Israel, but it's moving to show who's boss in Gaza. Residents and officials say the group is reasserting its rule, and that it's using heavy-handed tactics to get money."
+    },
+    {
+      "section": "US News",
+      "title": "Supreme Court Takes Up Third-Country Deportations",
+      "facts": "The Supreme Court is taking on a question that sits at the center of the Trump administration's mass deportation campaign. What happens to people who are sent not to their home countries, but to places where they have no ties at all?"
+    },
+    {
+      "section": "US News",
+      "title": "Ocasio-Cortez Chooses the Senate, Leaving the Left Without a Clear 2028 Standard-Bearer",
+      "facts": "Alexandria Ocasio-Cortez has made her choice, and it isn't the White House. The congresswoman is running for the Senate, and she won't run for president in 2028."
+    },
+    {
+      "section": "US News",
+      "title": "A Times Analysis Finds Key Documents Missing From the Epstein Files",
+      "facts": "Whole categories of material appear to be absent from the Epstein files. That's the finding of a New York Times analysis, which identified many missing documents."
+    },
+    {
+      "section": "Sports",
+      "title": "Rodri Runs the Show Against Man City as Barcelona Make a Statement",
+      "facts": "Rodri just beat the club that let him go, and by the account of the match coverage, he ran the game while he did it. Barcelona earned what's being called a statement win in the Champions League, a hard-fought result against Manchester City."
+    },
+    {
+      "section": "Sports",
+      "title": "Baseball's Owners and Players Return to the Table Thursday",
+      "facts": "After a week of silence, baseball's two sides are finally going to talk. Major League Baseball and the players' union plan to resume bargaining on Thursday at the commissioner's office."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Walmart Heiress Emerges as Favorite for NBA's Las Vegas Expansion Team",
+      "facts": "Nancy Walton Laurie and Bill Laurie are now the front-runners to own the NBA's newest franchise. Sources told ESPN on Tuesday that the couple has emerged as the leaders in the bid for the league's Las Vegas expansion team."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Spurs and Celtics Set for NBA Cup Final at Hinkle Fieldhouse",
+      "facts": "The NBA Cup final is set, and it's Spurs against Celtics in Indianapolis. Both teams won their semifinals on Tuesday night."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Batch Anomaly Hunting: Run Your Rent Roll Like a Telescope Survey",
+      "facts": "An astronomer just used Claude to turn up a dwarf planet candidate in public telescope data, and the useful word in that story is \"candidate.\" The headlines don't say how the search was run, so I won't guess at the method. The pattern is still worth stealing: a model screens a huge pile of ordinary data, and a human confirms whatever it surfaces."
     }
   ]
 }
