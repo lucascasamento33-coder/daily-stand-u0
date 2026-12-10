@@ -1,66 +1,4 @@
 {
-  "2026-11-29": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "10-Year Treasury Holds Near 4.85% as Refi Window Tightens for NYC Owners",
-      "facts": "The 10-year Treasury is sitting at 4.85% this week, and that's the number driving every conversation about multifamily financing right now. Agency lenders and banks still price their loans off that benchmark, so if you've got a refi coming due or you're trying to close an acquisition, you're looking at spreads that make deals pencil a lot tighter than they did two years ago."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "NYC Rent Freeze Survives Second Legal Challenge as Judge Backs Mamdani Process",
-      "facts": "Mayor Mamdani's rent freeze just cleared another court hurdle, and this time the judge didn't mince words in backing the administration's handling of the Rent Guidelines Board. Judge Lantry dismissed the landlord coalition's challenge and upheld the freeze, ruling that Mamdani didn't predetermine the outcome\u2014despite his very public campaign promise to freeze rents."
-    },
-    {
-      "section": "World News",
-      "title": "Illegal Gold Mines Become Disease Incubators Across Latin America",
-      "facts": "Gold just hit record prices, and that's setting off a deadly chain reaction across Latin America's rainforests. Illegal mining operations have exploded to meet the unprecedented demand for the precious metal, but these makeshift mines are turning into breeding grounds for some of the world's most dangerous diseases."
-    },
-    {
-      "section": "World News",
-      "title": "Spain's Prime Minister Faces Tight Election After Housing Defeat",
-      "facts": "Spaniards are heading to the polls today after Prime Minister Pedro S\u00e1nchez called a snap election following a stunning parliamentary defeat. Lawmakers rejected his proposed changes to the country's housing laws, forcing S\u00e1nchez to roll the dice on an early vote he wasn't planning to hold."
-    },
-    {
-      "section": "World News",
-      "title": "Google Halts Belgian Data Center After Illegal Construction Ruling",
-      "facts": "Google's been forced to stop construction on an artificial intelligence data center in Belgium after authorities ruled the work illegal. The tech giant had been building the facility to support its growing AI operations, but it ran into a legal wall over permits and environmental compliance."
-    },
-    {
-      "section": "World News",
-      "title": "Pakistan Deploys Troops to Saudi Arabia as Houthi Threat Grows",
-      "facts": "Pakistan's sending troops to Saudi Arabia to help bolster the kingdom's defenses against attacks from Yemen's Houthi forces. The deployment was announced just as Houthi media reported a Saudi attack on the Ras Isa port in Yemen, underscoring how tense the region remains."
-    },
-    {
-      "section": "US News",
-      "title": "Republicans Fracture Over Trump Movement After Election Losses",
-      "facts": "The Republican Party is tearing itself apart over what comes next for the MAGA movement President Trump launched. The fight's escalating inside the GOP after what party insiders are calling a midterm wipeout, with factions battling over whether to double down on Trump's brand of politics or chart a new course."
-    },
-    {
-      "section": "US News",
-      "title": "More Than 50,000 Still Without Power After Thanksgiving Storm",
-      "facts": "Thanksgiving weekend turned dark for tens of thousands of families on the East Coast, and it's still not over. More than 50,000 customers were sitting without electricity Saturday night, days after a powerful storm ripped through the region toppling trees and snapping power lines."
-    },
-    {
-      "section": "Sports",
-      "title": "Toronto Spends Record $115 Million on a Reliever as Rotation Gamble Continues",
-      "facts": "The Toronto Blue Jays just handed a relief pitcher the richest contract a reliever has ever received in baseball history. Adrian Morejon, a left-hander, agreed to a five-year, $115 million deal that shatters previous records for bullpen arms and signals Toronto's all-in approach to competing in the American League East."
-    },
-    {
-      "section": "Sports",
-      "title": "Manchester United Faces Genuine Threat of Relegation Under Pochettino",
-      "facts": "Manchester United is in a relegation fight, and the new manager isn't sugarcoating it. Mauricio Pochettino told reporters this week that the club's storied history won't keep them in the Premier League, warning bluntly that \"you cannot win only with the badge and with the history.\" United's in serious trouble\u2014the kind of trouble that has Pochettino mapping out a survival plan rather than talking about Champions League football."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Wizards Fire Coach Keefe After Four Dismal Seasons",
-      "facts": "The Washington Wizards have fired head coach Brian Keefe following another blowout loss, this time to the Magic. Keefe's tenure ends with a 50-173 record across four seasons\u2014one of the worst coaching runs in recent NBA history."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Karpathy Builds Civilization-Style Map of America Using Claude Code and 31 Federal Data Sets",
-      "facts": "Andrej Karpathy just released something that shows where Claude Code is heading\u2014and it's not another chatbot demo. The Anthropic researcher set Claude loose on 31 different federal data sets and had it build a playable, Civilization-style map of the entire United States, complete with terrain, resources, population centers, and infrastructure layers."
-    }
-  ],
   "2026-11-30": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1044,6 +982,113 @@
       "section": "Claude & AI",
       "title": "Batch Anomaly Hunting: Run Your Rent Roll Like a Telescope Survey",
       "facts": "An astronomer just used Claude to turn up a dwarf planet candidate in public telescope data, and the useful word in that story is \"candidate.\" The headlines don't say how the search was run, so I won't guess at the method. The pattern is still worth stealing: a model screens a huge pile of ordinary data, and a human confirms whatever it surfaces."
+    }
+  ],
+  "2026-12-10": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "The Fed Hikes Again and Signals More to Come",
+      "facts": "The Federal Reserve raised its key interest rate today and signaled more hikes ahead, and it did so despite public pressure from Donald Trump to cut. AP and NPR both led with that combination."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Mamdani Says He'll Push for Higher Taxes on Millionaires and Corporations",
+      "facts": "Mayor Zohran Mamdani says he'll push next year for a significant tax hike on millionaires and corporations. The Washington Post reports the money would fund free child care, pay raises for city workers, and no-cost bus rides."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Axim Pays $25 Million to Greystone for 271 Lenox Road",
+      "facts": "Axim Real Estate Partners has bought a 16-story mixed-use building at 271 Lenox Road in Prospect Lefferts Gardens from Greystone for $25 million, according to Cushman & Wakefield, which arranged the deal. The property has 55 two- and three-bedroom residences, plus additional space the summary cuts off."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "State Environmental Review Reforms Are Already Moving Housing",
+      "facts": "Reforms to the state's environmental review law, passed in May, are already showing results for 4,400 new units in New York City. That's the finding in a piece headlined \"The Speed-Up-New-Housing Reforms Have, in Fact, Sped Up New Housing.\" The headline material doesn't say which projects are covered, how much time was saved, or how many of the units are affordable or market-rate."
+    },
+    {
+      "section": "Economy",
+      "title": "November Home Sales Sink to Their Lowest Level Since 2010",
+      "facts": "Home sales in November fell to their lowest point since 2010. That's a drop to a level not seen in roughly a decade and a half."
+    },
+    {
+      "section": "Economy",
+      "title": "The Economy's Scorecard Is Getting a Long-Overdue Upgrade",
+      "facts": "Most of the economic data that moves markets and shapes policy is still produced with methods developed decades ago. Now there's a push to change that."
+    },
+    {
+      "section": "Economy",
+      "title": "Nvidia Cuts Jensen Huang's Pay to $1 and Warns of Possible Fines",
+      "facts": "Nvidia has cut Jensen Huang's pay to just one dollar. The company has also warned it could face fines."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Broadcom Rises on a Forecast That Calls for Revenue to Double",
+      "facts": "Broadcom's AI chip revenue grew 245% in its latest quarter, and the company is now telling investors the best may still be ahead. The chip maker issued an upbeat forecast, and the stock is rising on it."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Adobe Tumbles as a Weak 2027 Outlook Raises AI Fears",
+      "facts": "Adobe is sliding because of what it said about next year, not what it reported for the past one. The software maker's revenue projections for 2027 and its growth rate struck investors as red flags, and the stock is tumbling."
+    },
+    {
+      "section": "World News",
+      "title": "Gunmen Kill a Teacher and Abduct 25 Students in Nigerian School Raid",
+      "facts": "Twenty-five students are missing in Nigeria tonight after gunmen stormed their school. The attackers killed a teacher and took the children away."
+    },
+    {
+      "section": "World News",
+      "title": "Drone Strikes in the Black Sea Put Civilian Ships in the Line of Fire and Test NATO",
+      "facts": "At least 40 civilians have now been killed as the war in Ukraine spills further into European waters. The danger is landing on merchant seafarers, the crews who keep commercial shipping moving through the Black Sea."
+    },
+    {
+      "section": "World News",
+      "title": "Putin Holds a Marathon Annual News Conference as the Ukraine War Weighs on Russians",
+      "facts": "Vladimir Putin is once again facing the cameras for what turns into a very long news conference. His annual session is a centerpiece of the Kremlin's domestic public relations effort."
+    },
+    {
+      "section": "World News",
+      "title": "Israel's Parliament Set to Vote on an Eisenkot Government to Replace Netanyahu",
+      "facts": "Israel's parliament is expected on Thursday to approve a new government with Gadi Eisenkot as prime minister, ending the tenure of Benjamin Netanyahu. That's the new development since we last reported that Eisenkot had formed what he calls an \"emergency government.\" Then, the open question was whether it would survive a confidence vote."
+    },
+    {
+      "section": "US News",
+      "title": "Lawmaker Says Hack of the FBI Exposed Data on at Least 100,000 People",
+      "facts": "At least 100,000 people's data was compromised when hackers breached the FBI, according to a leading congressional Democrat. Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, made the claim about a hack attributed to a group called ShinyHunters."
+    },
+    {
+      "section": "US News",
+      "title": "Attorney General Tells New York's Mayor a Federal Surge Is the \"Only Path Forward\" on Subway Crime",
+      "facts": "The U.S. attorney general has put a demand in writing to New York City's mayor."
+    },
+    {
+      "section": "US News",
+      "title": "Two Louisiana Runoffs Could Test Republican Strength in Districts Trump Won by 30 Points",
+      "facts": "The last two House races of the year are on Saturday in Louisiana, and they come with an unusual question attached: could Republicans actually lose? Both districts are runoffs, and both are ones that Donald Trump won by 30 points."
+    },
+    {
+      "section": "Sports",
+      "title": "Mbapp\u00e9 Tears Arsenal Apart as Real Madrid Win 4-2 in London",
+      "facts": "Kylian Mbapp\u00e9's second goal against Arsenal on Wednesday left even Jos\u00e9 Mourinho nearly speechless. The Real Madrid coach called it \"crazy.\" Madrid won the Champions League match 4-2, and Mbapp\u00e9's strike silenced the home crowd."
+    },
+    {
+      "section": "Sports",
+      "title": "NFL Suspends Free Agent Tyreek Hill for the Rest of 2026",
+      "facts": "Tyreek Hill won't play another snap this season. The NFL has suspended the free agent wide receiver for the remainder of 2026, covering all regular-season and postseason games."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Malik Beasley Pleads Guilty to Altering His Play to Help Gamblers",
+      "facts": "Former NBA player Malik Beasley has admitted he manipulated his own performance to help gamblers. He pleaded guilty to conspiracy to commit wire fraud."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Lakers Rule Out Luka Doncic Against the Jazz With a Calf Contusion",
+      "facts": "Luka Doncic won't play Thursday night. The Lakers say their star will sit out the home game against the Jazz because of a right calf contusion."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Claude Explore: Claim Your Username and Treat Artifacts Like a Team Tool Library",
+      "facts": "Claude just launched Explore, a page where you can find artifacts your colleagues have built, and 9to5Mac says you can claim your username now. The non-obvious move is to treat that username as a namespace for your tools, not just a profile handle."
     }
   ]
 }
