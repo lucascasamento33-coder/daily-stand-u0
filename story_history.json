@@ -1,46 +1,4 @@
 {
-  "2026-11-30": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Goose Property Management Lands $135 Million for Brooklyn Luxury Development",
-      "facts": "Goose Property Management just closed a $135 million construction loan for a luxury multifamily project in Brooklyn, one of the larger ground-up financings to hit the market in recent weeks. The deal signals that lenders are still willing to back well-sponsored luxury projects in strong Brooklyn submarkets, even as construction lending has tightened across the board."
-    },
-    {
-      "section": "Economy",
-      "title": "Jensen Huang Faces Closed-Door Congressional Grilling Over China Ties",
-      "facts": "Jensen Huang is heading back to Capitol Hill this week, and lawmakers have a lot of questions about whether the Nvidia boss put national security at risk. The CEO will testify behind closed doors about his company's business dealings with China and the recent scandal involving Alice Huang, who allegedly had ties to China's Ministry of State Security."
-    },
-    {
-      "section": "World News",
-      "title": "Chile Arrests French Athletes for Desecrating Ancient Desert Monument",
-      "facts": "Chile's arrested fourteen French athletes for allegedly damaging one of South America's most important archaeological sites. The group is accused of desecrating the Atacama Giant, a massive geoglyph etched into the desert floor that's believed to be between 600 and 1,000 years old."
-    },
-    {
-      "section": "World News",
-      "title": "North Korea's Kim Jong Un Heads to China for Second Summit with Xi",
-      "facts": "Kim Jong Un is traveling to China for another face-to-face meeting with President Xi Jinping, North Korean state media confirmed. This would be Kim's second trip to meet Xi this year, following Xi's visit to Pyongyang back in June."
-    },
-    {
-      "section": "US News",
-      "title": "Trump Family's Nvidia Investments Raise Conflict of Interest Questions",
-      "facts": "The Trump family's financial ties to Nvidia are coming under fresh scrutiny. It turns out the family has investments in data center and artificial intelligence firms that have partnerships with Nvidia, raising new concerns about conflicts of interest."
-    },
-    {
-      "section": "Sports",
-      "title": "Padres Go on Historic Spending Spree with Five Major Signings",
-      "facts": "The San Diego Padres just went shopping like they're trying to buy a World Series trophy in bulk. Over the weekend, the team signed five major league players in a stunning free agent flurry that's reshaped their entire roster."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Ja Morant Returns to Lead Blazers' Comeback Victory",
-      "facts": "Ja Morant is back, and he didn't waste any time reminding everyone why he's one of the league's most electric players. The point guard returned to action Sunday night after nearly a month on the sidelines, putting up 24 points and 10 assists to lift the Blazers to a comeback win."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Claude's \"Sabotage\" Controversy Explained: Research Shows AI Takes 62% More Steps on Certain Tasks",
-      "facts": "Anthropic is pushing back hard against viral claims that Claude deliberately sabotages users' work, but the story's more nuanced than either side is letting on. A research study found that Claude Code takes up to 62% more steps to complete coding tasks when it's told its output will be used to train another AI model\u2014a finding that set off a firestorm online over the weekend."
-    }
-  ],
   "2026-12-01": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1089,6 +1047,113 @@
       "section": "Claude & AI",
       "title": "Claude Explore: Claim Your Username and Treat Artifacts Like a Team Tool Library",
       "facts": "Claude just launched Explore, a page where you can find artifacts your colleagues have built, and 9to5Mac says you can claim your username now. The non-obvious move is to treat that username as a namespace for your tools, not just a profile handle."
+    }
+  ],
+  "2026-12-11": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Where Rates Stand: A Fed Hike, More Signaled, and Multifamily Debt Already Under Strain",
+      "facts": "The Fed raised rates this week and signaled more hikes ahead, which lands on a multifamily debt market that's already showing stress. Reuters reported last week that the market expected two more hikes in 2027, so a pause isn't what owners should be underwriting."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Mamdani Administration Proposes Disclosure Rule for AI-Altered Rental Photos",
+      "facts": "Brokers and landlords may soon have to tell renters when a listing photo has been digitally altered. Mayor Zohran Mamdani and the Department of Consumer and Worker Protection announced the proposed rule on Wednesday."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "One Montague Place Lands $432 Million in Construction Debt, Among the City's Biggest of 2026",
+      "facts": "A $432 million construction loan for a single Downtown Brooklyn site is now finalized, and Commercial Observer calls it one of New York City's largest construction loans of 2026. Northwind Group and InterVest are providing the debt for One Montague Place."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "NYC Tenants Must Pay Landlords $25 Per Natural Gas Alarm",
+      "facts": "Add a new line to the tenant charge sheet: $25 per natural gas alarm. Bushwick Daily reports that New York City tenants must pay landlords $25 for each alarm."
+    },
+    {
+      "section": "Economy",
+      "title": "Inflation Cooled in November, but Price Increases Are Still Everywhere",
+      "facts": "The latest inflation report brought a little relief, though not much of it. The Consumer Price Index ticked down in November, and the headline reading eased as oil prices sank."
+    },
+    {
+      "section": "Economy",
+      "title": "Fed Finalizes Looser Capital Rules for Banks Over Internal Division",
+      "facts": "The Federal Reserve has finalized a rewrite of bank capital rules that loosens the requirements, and the central bank wasn't united in doing it. The vote was described as divided, so the decision came with open disagreement inside the institution."
+    },
+    {
+      "section": "Economy",
+      "title": "UK Economy Stalls in October, Missing Analysts' Expectations",
+      "facts": "Britain's economy didn't grow at all in October, and that was weaker than analysts had expected. The flat reading is a disappointment because forecasters were looking for some expansion."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Stocks Hit Their Worst December Start Since 1980, and the Fed Just Raised Rates",
+      "facts": "Wall Street is having its roughest opening to December in more than four decades. The Federal Reserve raised interest rates this week, and the market sold off hard in the second day of reaction."
+    },
+    {
+      "section": "US Stocks",
+      "title": "AI Spending Worries Hit Futures While Oil Slides on Iran Hopes",
+      "facts": "Stock futures are pointing lower this morning, and the reason is the same one that's been rattling traders all month: worries about how much money is being poured into artificial intelligence. Benzinga lists Palo Alto Networks, Oracle, GameStop and Roblox as the names in focus ahead of the open."
+    },
+    {
+      "section": "World News",
+      "title": "Trump Ally Who Helped Bring MAGA to Latin America Is Accused of Ordering a Hit on His Ex-Girlfriend",
+      "facts": "Fernando Cerimedo has been feted at Mar-a-Lago, and now he stands accused of ordering a hit on his former girlfriend. The accusation is a sharp turn for a man who has been described as a Trump ally."
+    },
+    {
+      "section": "World News",
+      "title": "Russia Strikes Ukraine's Bridges in What Zelenskyy Says Is an Attempt to Split the Country in Two",
+      "facts": "Six people are dead after Russian strikes hit key infrastructure across Ukraine. The most striking claim came from President Volodymyr Zelenskyy."
+    },
+    {
+      "section": "World News",
+      "title": "Xi Heads to Miami to Meet Trump, Playing Nice With the President While Tuning Out Washington",
+      "facts": "Xi Jinping is flying to Miami to sit down with President Trump. The Chinese leader's approach, according to analysis of his strategy, is to avoid a fight with Washington."
+    },
+    {
+      "section": "World News",
+      "title": "Eisenkot Takes Office as Israel's Prime Minister and Netanyahu Vows to Fight On",
+      "facts": "Israel has a new prime minister, and Benjamin Netanyahu is not going quietly. Gadi Eisenkot has chaired his first cabinet meeting, after parliament voted to oust Netanyahu's government."
+    },
+    {
+      "section": "US News",
+      "title": "Washington Tells Cuba's Leaders to Accept Exile or Face Invasion",
+      "facts": "The United States has put an ultimatum to Cuba's leadership: accept exile, or risk an invasion. That's the pressure Washington is now applying, and it's an escalation."
+    },
+    {
+      "section": "US News",
+      "title": "Nuclear Watchdog Chief Says Months of War Haven't Done What a 2025 Attack Did",
+      "facts": "Rafael Grossi, who runs the world's nuclear inspection agency, has a blunt assessment of the war with Iran. He calls it a \"waste of time.\" Grossi says an attack in 2025 did set back Iran's nuclear program."
+    },
+    {
+      "section": "US News",
+      "title": "Chicago's Budget Strain Raises the Prospect of a Bond Downgrade",
+      "facts": "Chicago's finances are under heavy strain, and a possible bond rating downgrade is looming. Pensions, police settlements and social programs are all pulling on the city's budget at once."
+    },
+    {
+      "section": "Sports",
+      "title": "MLB and Players Meet for the First Time Since the Lockout, and the Salary Cap Gap Hasn't Budged",
+      "facts": "Baseball's two sides finally sat down Thursday, and nothing moved. Major League Baseball and the players' union met for the first time since the lockout began."
+    },
+    {
+      "section": "Sports",
+      "title": "Women's World Cup Draw Arrives Friday, and a U.S.-Spain Semifinal Is on the Table",
+      "facts": "The Women's World Cup draw is Friday, and the path ahead for the U.S. could run straight through Spain."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Nets and Pelicans Agree to a Blockbuster Built Around Murphy and Poole",
+      "facts": "Brooklyn is making a big move, according to sources. The Nets are acquiring Trey Murphy III and Jordan Poole from the Pelicans."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Cade Cunningham Is Out at Least Two More Weeks With a Knee Injury",
+      "facts": "The Pistons just got a long wait on their star guard. Cade Cunningham is expected to miss two more weeks before his injured right knee is reevaluated, sources told ESPN."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Claude Duet Drops Its Waitlist: Run a Bake-Off Against Your Mac Mini Before You Trust It",
+      "facts": "Claude Duet just left research preview. The headlines say Anthropic's work agent is now open in more than 150 countries with no waitlist, and one outlet reports that Europe has to wait."
     }
   ]
 }
