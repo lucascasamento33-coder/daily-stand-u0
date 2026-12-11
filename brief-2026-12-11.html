@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Daily Brief &middot; Friday, December 11, 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Mono:wght@300;400;500&display=swap');
+:root{--bg:#f5f0e8;--ink:#1a1410;--muted:#7a7060;--dim:#c8c0b0;--rule:#d8d0c0;--accent:#c8390a;--card:#ede8e0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'Lora',Georgia,serif;padding-bottom:130px}
+.mast{border-bottom:3px double var(--ink);padding:16px 20px 12px;text-align:center}
+.mast-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.meta,.badge{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.meta{color:var(--muted)}.badge{color:#2a7a3a;border:1px solid #2a7a3a;padding:2px 8px}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:clamp(42px,12vw,72px);letter-spacing:.04em;line-height:1}
+.logo span{color:var(--accent)}
+.hrule{height:1px;background:var(--ink);margin:8px 0 6px}
+.tagline{font-family:'Lora',serif;font-style:italic;font-size:11px;color:var(--muted)}
+.stats{display:flex;border-bottom:1px solid var(--rule);font-family:'DM Mono',monospace;font-size:10px;color:var(--muted)}
+.stat{flex:1;padding:8px 12px;border-right:1px solid var(--rule);text-align:center}
+.stat:last-child{border-right:none}
+.sv{font-size:18px;color:var(--ink);display:block;font-weight:500}
+.pa-wrap{padding:14px 20px;border-bottom:1px solid var(--rule)}
+.pa{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:var(--bg);border:none;padding:14px;font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.12em;cursor:pointer;transition:background .15s}
+.pa:hover{background:var(--accent)}
+.sh{display:flex;align-items:center;padding:0 20px;margin-top:24px}
+.sl{font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:.25em;color:#fff;padding:3px 10px}
+.sln{flex:1;height:2px;background:var(--rule);margin-left:10px}
+.sl-list{padding:0 20px}
+.card{border-bottom:1px solid var(--rule);padding:14px 0;cursor:pointer;position:relative;transition:background .15s}
+.card:hover,.card.active{background:var(--card);margin:0 -20px;padding:14px 20px}
+.card.active::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent)}
+.kicker{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.num{font-family:'DM Mono',monospace;font-size:9px;color:var(--dim)}
+.stag{font-family:'DM Mono',monospace;font-size:8px;letter-spacing:.15em;text-transform:uppercase;padding:1px 6px;color:#fff;border-radius:1px}
+.stitle{font-family:'Lora',serif;font-size:15px;font-weight:600;line-height:1.35;color:var(--ink);margin-bottom:5px}
+.sbody{font-size:13px;line-height:1.65;color:var(--muted)}
+.bars{display:none;align-items:flex-end;gap:2px;height:14px;margin-top:8px}
+.card.active .bars{display:flex}
+.bars span{display:block;width:3px;border-radius:1px;background:var(--accent);animation:bw .8s ease-in-out infinite}
+.bars span:nth-child(1){height:6px}.bars span:nth-child(2){height:12px;animation-delay:.1s}
+.bars span:nth-child(3){height:8px;animation-delay:.2s}.bars span:nth-child(4){height:14px;animation-delay:.05s}
+.bars span:nth-child(5){height:5px;animation-delay:.15s}
+@keyframes bw{0%,100%{transform:scaleY(.4);opacity:.5}50%{transform:scaleY(1);opacity:1}}
+.footer{padding:20px;font-family:'DM Mono',monospace;font-size:9px;color:var(--dim);border-top:1px solid var(--rule);margin-top:20px;text-align:center;line-height:1.8}
+.player{position:fixed;bottom:0;left:0;right:0;background:var(--ink);border-top:3px solid var(--accent);padding:10px 16px 20px;z-index:100}
+.pnow{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.pnow-t{color:#f5f0e8;font-size:10px;flex:1;margin-left:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pctrl{display:flex;align-items:center;gap:10px}
+.pbtn{width:42px;height:42px;border-radius:50%;background:var(--accent);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .15s}
+.pbtn:hover{background:#e04010}.pbtn:active{transform:scale(.95)}.pbtn svg{fill:white}
+.pskip{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.pskip svg{fill:rgba(255,255,255,.6)}
+.pw{flex:1}
+.pt{width:100%;height:3px;background:rgba(255,255,255,.12);border-radius:2px;cursor:pointer;margin-bottom:4px}
+.pf{height:100%;background:var(--accent);border-radius:2px;width:0%;transition:width .5s linear}
+.tr{display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:rgba(255,255,255,.35)}
+.spd{font-family:'DM Mono',monospace;font-size:10px;color:rgba(255,255,255,.5);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:5px 8px;cursor:pointer;border-radius:2px}
+</style>
+</head>
+<body>
+<div class="mast">
+  <div class="mast-top">
+    <span class="meta">FRIDAY, DECEMBER 11, 2026</span>
+    <span class="badge">  AI GENERATED</span>
+  </div>
+  <div class="logo">Daily <span>Brief</span></div>
+  <div class="hrule"></div>
+    <div class="tagline">Friday, December 11, 2026 &middot; 21 stories &middot; ~48 min</div>
+</div>
+<div class="stats">
+  <div class="stat"><span class="sv">21</span>Stories</div>
+    <div class="stat"><span class="sv">8</span>Sections</div>
+  <div class="stat"><span class="sv">~48m</span>Duration</div>
+</div>
+<div class="pa-wrap">
+  <button class="pa" onclick="startAll()">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+    PLAY ALL STORIES
+  </button>
+</div>
+<div class="sh"><span class="sl" style="background:#2a7a3a">RE   NYC</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="0" data-speech="RE   NYC. Where Rates Stand: A Fed Hike, More Signaled, and Multifamily Debt Already Under Strain. The Fed raised rates this week and signaled more hikes ahead, which lands on a multifamily debt market that&#39;s already showing stress. Reuters reported last week that the market expected two more hikes in 2027, so a pause isn&#39;t what owners should be underwriting. The headline material doesn&#39;t give us rate levels or basis-point moves, so I won&#39;t put numbers on the 10-year or agency pricing here. Treasury yields did edge lower going into the decision, according to CNBC and the Wall Street Journal. Even so, a falling 10-year doesn&#39;t offset a Fed that&#39;s still tightening. For a Brooklyn or Bronx owner with a loan coming due, the direction of travel is still higher floating-rate costs and a tougher DSCR test at refinance. The credit picture matches that. Scotsman Guide says bank-held multifamily loans are showing their worst distress in 13 years, and the United Fidelity Bank collapse has put the $1.8 trillion apartment debt market in focus. Multifamily Executive sizes the national refinancing test at nearly $250 billion, though we don&#39;t know how much of that sits in New York. There is a counterpoint: Multifamily Dive reports bank multifamily books look healthy despite United Fidelity. Put together, expect lenders to be selective and expect stabilized, well-covered assets to clear while rent-stabilized buildings with thin NOI get squeezed hardest." onclick="playStory(0)">
+<div class="kicker"><span class="num">01</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">Where Rates Stand: A Fed Hike, More Signaled, and Multifamily Debt Already Under Strain</div>
+<div class="sbody">The Fed raised rates this week and signaled more hikes ahead, which lands on a multifamily debt market that&#39;s already showing stress. Reuters reported last week that the market expected two more hikes in 2027, so a pause isn&#39;t what owners should be underwriting. The headline material doesn&#39;t give us rate levels or basis-point moves, so I won&#39;t put numbers on the 10-year or agency pricing here. Treasury yields did edge lower going into the decision, according to CNBC and the Wall Street Journal. Even so, a falling 10-year doesn&#39;t offset a Fed that&#39;s still tightening. For a Brooklyn or Bronx owner with a loan coming due, the direction of travel is still higher floating-rate costs and a tougher DSCR test at refinance. The credit picture matches that. Scotsman Guide says bank-held multifamily loans are showing their worst distress in 13 years, and the United Fidelity Bank collapse has put the $1.8 trillion apartment debt market in focus. Multifamily Executive sizes the national refinancing test at nearly $250 billion, though we don&#39;t know how much of that sits in New York. There is a counterpoint: Multifamily Dive reports bank multifamily books look healthy despite United Fidelity. Put together, expect lenders to be selective and expect stabilized, well-covered assets to clear while rent-stabilized buildings with thin NOI get squeezed hardest.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="1" data-speech="RE   NYC. Mamdani Administration Proposes Disclosure Rule for AI-Altered Rental Photos. Brokers and landlords may soon have to tell renters when a listing photo has been digitally altered. Mayor Zohran Mamdani and the Department of Consumer and Worker Protection announced the proposed rule on Wednesday. The city is calling the practice &quot;housefishing&quot; and framing the rule as a crackdown on fake apartment photos. Under the proposal, residential rental listings that use digitally altered photos would have to carry a clear disclosure. The summary we have cuts off before the exact wording of that disclosure. It also doesn&#39;t list penalties, an effective date, or how the rule defines &quot;altered,&quot; so virtual staging versus heavier editing is an open question. The rule applies to both landlords and brokers, so if your leasing team or outside brokerages post listings for your buildings, the compliance exposure sits on both sides of the listing. It&#39;s a proposal, not a final rule, which means a comment period and possible changes before anything takes effect. Practically, it&#39;s worth auditing how your marketing photos are produced now, especially anything staged or retouched, so you&#39;re ready if the rule is adopted as drafted." onclick="playStory(1)">
+<div class="kicker"><span class="num">02</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">Mamdani Administration Proposes Disclosure Rule for AI-Altered Rental Photos</div>
+<div class="sbody">Brokers and landlords may soon have to tell renters when a listing photo has been digitally altered. Mayor Zohran Mamdani and the Department of Consumer and Worker Protection announced the proposed rule on Wednesday. The city is calling the practice &quot;housefishing&quot; and framing the rule as a crackdown on fake apartment photos. Under the proposal, residential rental listings that use digitally altered photos would have to carry a clear disclosure. The summary we have cuts off before the exact wording of that disclosure. It also doesn&#39;t list penalties, an effective date, or how the rule defines &quot;altered,&quot; so virtual staging versus heavier editing is an open question. The rule applies to both landlords and brokers, so if your leasing team or outside brokerages post listings for your buildings, the compliance exposure sits on both sides of the listing. It&#39;s a proposal, not a final rule, which means a comment period and possible changes before anything takes effect. Practically, it&#39;s worth auditing how your marketing photos are produced now, especially anything staged or retouched, so you&#39;re ready if the rule is adopted as drafted.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="2" data-speech="RE   NYC. One Montague Place Lands $432 Million in Construction Debt, Among the City&#39;s Biggest of 2026. A $432 million construction loan for a single Downtown Brooklyn site is now finalized, and Commercial Observer calls it one of New York City&#39;s largest construction loans of 2026. Northwind Group and InterVest are providing the debt for One Montague Place. The borrower is a joint venture of Landau Properties, Third Millennium Group and Midtown Equities. The project is a tower with 46 luxury condominium units, 90 rental units and roughly 40,000 square feet of retail. Across the 136 residential units, that&#39;s more than $3 million of debt per unit before you count the retail, though the loan covers the whole program and the headline doesn&#39;t break out the capital stack. It follows the $360 million Sky Equity Group loan for 356 Fulton Street, which we reported earlier this week. Together, the two show that Downtown Brooklyn construction financing is still getting done despite the tightening backdrop. The lenders here are Northwind and InterVest, so the capital is coming from outside the traditional banks. For owners of existing buildings, the read-through is that new supply is being financed, so lease-up competition in the neighborhood is a longer-term consideration. What it doesn&#39;t tell you is pricing or terms, and the material we have doesn&#39;t include rate, term or leverage." onclick="playStory(2)">
+<div class="kicker"><span class="num">03</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">One Montague Place Lands $432 Million in Construction Debt, Among the City&#39;s Biggest of 2026</div>
+<div class="sbody">A $432 million construction loan for a single Downtown Brooklyn site is now finalized, and Commercial Observer calls it one of New York City&#39;s largest construction loans of 2026. Northwind Group and InterVest are providing the debt for One Montague Place. The borrower is a joint venture of Landau Properties, Third Millennium Group and Midtown Equities. The project is a tower with 46 luxury condominium units, 90 rental units and roughly 40,000 square feet of retail. Across the 136 residential units, that&#39;s more than $3 million of debt per unit before you count the retail, though the loan covers the whole program and the headline doesn&#39;t break out the capital stack. It follows the $360 million Sky Equity Group loan for 356 Fulton Street, which we reported earlier this week. Together, the two show that Downtown Brooklyn construction financing is still getting done despite the tightening backdrop. The lenders here are Northwind and InterVest, so the capital is coming from outside the traditional banks. For owners of existing buildings, the read-through is that new supply is being financed, so lease-up competition in the neighborhood is a longer-term consideration. What it doesn&#39;t tell you is pricing or terms, and the material we have doesn&#39;t include rate, term or leverage.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="3" data-speech="RE   NYC. NYC Tenants Must Pay Landlords $25 Per Natural Gas Alarm. Add a new line to the tenant charge sheet: $25 per natural gas alarm. Bushwick Daily reports that New York City tenants must pay landlords $25 for each alarm. That&#39;s the full extent of what the headline gives us. It doesn&#39;t say which law or rule is behind the charge, when it takes effect, or whether it&#39;s a one-time fee or recurring. It also doesn&#39;t say whether the charge applies equally to rent-stabilized and free-market units or how landlords should bill it. Those details decide the operational impact, so this is a story to run down before anyone changes a lease or a billing system. If the charge turns out to be pass-through, the per-unit cost is small, but it scales across a multi-building portfolio and adds a line to your compliance tracking. Installation and inspection timing matter too, especially if HPD or DOB enforcement is attached to it. The prudent step now is to ask your counsel or your trade group, such as RSA or CHIP, for the source rule and the deadline. We&#39;ll flag the specifics once they&#39;re clear." onclick="playStory(3)">
+<div class="kicker"><span class="num">04</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">NYC Tenants Must Pay Landlords $25 Per Natural Gas Alarm</div>
+<div class="sbody">Add a new line to the tenant charge sheet: $25 per natural gas alarm. Bushwick Daily reports that New York City tenants must pay landlords $25 for each alarm. That&#39;s the full extent of what the headline gives us. It doesn&#39;t say which law or rule is behind the charge, when it takes effect, or whether it&#39;s a one-time fee or recurring. It also doesn&#39;t say whether the charge applies equally to rent-stabilized and free-market units or how landlords should bill it. Those details decide the operational impact, so this is a story to run down before anyone changes a lease or a billing system. If the charge turns out to be pass-through, the per-unit cost is small, but it scales across a multi-building portfolio and adds a line to your compliance tracking. Installation and inspection timing matter too, especially if HPD or DOB enforcement is attached to it. The prudent step now is to ask your counsel or your trade group, such as RSA or CHIP, for the source rule and the deadline. We&#39;ll flag the specifics once they&#39;re clear.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a6a5a">ECONOMY</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="4" data-speech="ECONOMY. Inflation Cooled in November, but Price Increases Are Still Everywhere. The latest inflation report brought a little relief, though not much of it. The Consumer Price Index ticked down in November, and the headline reading eased as oil prices sank. But price increases remain widespread across the economy, so the cooling hasn&#39;t reached most of what people buy. Energy costs also weighed on other areas, which means the pressure didn&#39;t stay confined to one corner of the budget.
+
+Consumers kept spending through all of it. That&#39;s a notable detail, because it suggests households are still willing to absorb higher prices rather than pull back. Strong spending can make it harder for inflation to cool further.
+
+The report arrives right after the Federal Reserve raised interest rates this week and signaled more hikes ahead. A softer reading gives the central bank some room to argue its approach is working, while the breadth of the increases gives it reason to stay cautious. Related analysis this week asks whether high interest rates actually bring prices down, and it notes that the Fed&#39;s main tool isn&#39;t always as effective as the central bank would like. For ordinary households, the takeaway is that a slower pace of price increases isn&#39;t the same as falling prices. Groceries, rent, and everyday bills are still climbing, and borrowing costs are heading the wrong way for anyone with a loan to take out." onclick="playStory(4)">
+<div class="kicker"><span class="num">05</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">Inflation Cooled in November, but Price Increases Are Still Everywhere</div>
+<div class="sbody">The latest inflation report brought a little relief, though not much of it. The Consumer Price Index ticked down in November, and the headline reading eased as oil prices sank. But price increases remain widespread across the economy, so the cooling hasn&#39;t reached most of what people buy. Energy costs also weighed on other areas, which means the pressure didn&#39;t stay confined to one corner of the budget.
+
+Consumers kept spending through all of it. That&#39;s a notable detail, because it suggests households are still willing to absorb higher prices rather than pull back. Strong spending can make it harder for inflation to cool further.
+
+The report arrives right after the Federal Reserve raised interest rates this week and signaled more hikes ahead. A softer reading gives the central bank some room to argue its approach is working, while the breadth of the increases gives it reason to stay cautious. Related analysis this week asks whether high interest rates actually bring prices down, and it notes that the Fed&#39;s main tool isn&#39;t always as effective as the central bank would like. For ordinary households, the takeaway is that a slower pace of price increases isn&#39;t the same as falling prices. Groceries, rent, and everyday bills are still climbing, and borrowing costs are heading the wrong way for anyone with a loan to take out.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="5" data-speech="ECONOMY. Fed Finalizes Looser Capital Rules for Banks Over Internal Division. The Federal Reserve has finalized a rewrite of bank capital rules that loosens the requirements, and the central bank wasn&#39;t united in doing it. The vote was described as divided, so the decision came with open disagreement inside the institution.
+
+Capital rules set how much of a bank&#39;s own money has to stand behind its loans and investments. Banks say the changes will spur more lending, which would mean more credit available to households and businesses. Critics see the same change differently. They fear that smaller buffers will heighten systemic risks, leaving the financial system less able to absorb losses in a downturn.
+
+Each side is describing a trade-off. More lending can help the broader economy, while thinner cushions raise the stakes if something goes wrong. The timing stands out too. The Fed just raised interest rates and signaled more increases, so borrowing is getting more expensive even as the rules governing banks get looser. The summary doesn&#39;t spell out how large the changes are or when they take effect. Those details will determine how quickly any extra lending shows up for ordinary borrowers, and how much protection is given up in exchange." onclick="playStory(5)">
+<div class="kicker"><span class="num">06</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">Fed Finalizes Looser Capital Rules for Banks Over Internal Division</div>
+<div class="sbody">The Federal Reserve has finalized a rewrite of bank capital rules that loosens the requirements, and the central bank wasn&#39;t united in doing it. The vote was described as divided, so the decision came with open disagreement inside the institution.
+
+Capital rules set how much of a bank&#39;s own money has to stand behind its loans and investments. Banks say the changes will spur more lending, which would mean more credit available to households and businesses. Critics see the same change differently. They fear that smaller buffers will heighten systemic risks, leaving the financial system less able to absorb losses in a downturn.
+
+Each side is describing a trade-off. More lending can help the broader economy, while thinner cushions raise the stakes if something goes wrong. The timing stands out too. The Fed just raised interest rates and signaled more increases, so borrowing is getting more expensive even as the rules governing banks get looser. The summary doesn&#39;t spell out how large the changes are or when they take effect. Those details will determine how quickly any extra lending shows up for ordinary borrowers, and how much protection is given up in exchange.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="6" data-speech="ECONOMY. UK Economy Stalls in October, Missing Analysts&#39; Expectations. Britain&#39;s economy didn&#39;t grow at all in October, and that was weaker than analysts had expected. The flat reading is a disappointment because forecasters were looking for some expansion.
+
+It&#39;s one month of data, and the broader picture is better. Overall growth is described as robust, so October reads more as a pause than a collapse. Monthly figures like this can be choppy, and one soft reading doesn&#39;t make a trend.
+
+Still, it complicates the mood around the UK outlook. Earlier this month the OECD upgraded its growth forecast for Britain but warned that inflation risks linger. A stalled October is a reminder of how uneven that recovery can be. When an economy stops growing, even briefly, it tends to show up later in hiring, wages, and business confidence, though it&#39;s too early to say whether that will happen here.
+
+The next monthly figures will show whether October was a blip or the start of a slowdown. Until then, the data points to an economy that has been growing solidly overall but hit a wall at the end of the autumn." onclick="playStory(6)">
+<div class="kicker"><span class="num">07</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">UK Economy Stalls in October, Missing Analysts&#39; Expectations</div>
+<div class="sbody">Britain&#39;s economy didn&#39;t grow at all in October, and that was weaker than analysts had expected. The flat reading is a disappointment because forecasters were looking for some expansion.
+
+It&#39;s one month of data, and the broader picture is better. Overall growth is described as robust, so October reads more as a pause than a collapse. Monthly figures like this can be choppy, and one soft reading doesn&#39;t make a trend.
+
+Still, it complicates the mood around the UK outlook. Earlier this month the OECD upgraded its growth forecast for Britain but warned that inflation risks linger. A stalled October is a reminder of how uneven that recovery can be. When an economy stops growing, even briefly, it tends to show up later in hiring, wages, and business confidence, though it&#39;s too early to say whether that will happen here.
+
+The next monthly figures will show whether October was a blip or the start of a slowdown. Until then, the data points to an economy that has been growing solidly overall but hit a wall at the end of the autumn.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a4a8a">STOCKS</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="7" data-speech="STOCKS. Stocks Hit Their Worst December Start Since 1980, and the Fed Just Raised Rates. Wall Street is having its roughest opening to December in more than four decades. The Federal Reserve raised interest rates this week, and the market sold off hard in the second day of reaction. Investors&#39; Business Daily says the market &quot;dived,&quot; flashing bearish signals. Barron&#39;s-style chart watchers are pointing to one stat: this is stocks&#39; worst December start since 1980. The Fed hike also landed with signals that more could follow. That&#39;s a lot to digest for anyone with a retirement account.
+
+There is a more reassuring piece of history here. According to the Chart of the Day, the last three times the Fed hiked in December after a rough start to the month, stocks still ended December lower but finished the year higher. In other words, a bad few weeks didn&#39;t erase the year&#39;s gains in those cases. It&#39;s a small sample, and past patterns don&#39;t guarantee anything.
+
+Meanwhile, Nvidia neared its lows, and the recent buys investors had been leaning on faltered. Oil prices dove, and Dow futures were rising after the sell-off. For ordinary investors, the takeaway is that the damage this month has been sharp but is still, for now, a December problem. The year as a whole hasn&#39;t been wiped out by it." onclick="playStory(7)">
+<div class="kicker"><span class="num">08</span><span class="stag" style="background:#1a4a8a">STOCKS</span></div>
+<div class="stitle">Stocks Hit Their Worst December Start Since 1980, and the Fed Just Raised Rates</div>
+<div class="sbody">Wall Street is having its roughest opening to December in more than four decades. The Federal Reserve raised interest rates this week, and the market sold off hard in the second day of reaction. Investors&#39; Business Daily says the market &quot;dived,&quot; flashing bearish signals. Barron&#39;s-style chart watchers are pointing to one stat: this is stocks&#39; worst December start since 1980. The Fed hike also landed with signals that more could follow. That&#39;s a lot to digest for anyone with a retirement account.
+
+There is a more reassuring piece of history here. According to the Chart of the Day, the last three times the Fed hiked in December after a rough start to the month, stocks still ended December lower but finished the year higher. In other words, a bad few weeks didn&#39;t erase the year&#39;s gains in those cases. It&#39;s a small sample, and past patterns don&#39;t guarantee anything.
+
+Meanwhile, Nvidia neared its lows, and the recent buys investors had been leaning on faltered. Oil prices dove, and Dow futures were rising after the sell-off. For ordinary investors, the takeaway is that the damage this month has been sharp but is still, for now, a December problem. The year as a whole hasn&#39;t been wiped out by it.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="8" data-speech="STOCKS. AI Spending Worries Hit Futures While Oil Slides on Iran Hopes. Stock futures are pointing lower this morning, and the reason is the same one that&#39;s been rattling traders all month: worries about how much money is being poured into artificial intelligence. Benzinga lists Palo Alto Networks, Oracle, GameStop and Roblox as the names in focus ahead of the open. That&#39;s an unusual mix, spanning cybersecurity, cloud software, a video game retailer and a gaming platform. It tells you the day&#39;s action isn&#39;t confined to one corner of the market.
+
+The AI spending jitters have been a drag because so much of the market&#39;s recent strength has rested on that theme. When investors start questioning whether the payoff will match the outlay, the pressure can spread well beyond chipmakers.
+
+Oil is moving the other way. Oil futures tumbled on hopes that tensions in the Iran conflict might ease, which cut worries about supply disruptions. Cheaper crude can help ease pressure on costs for businesses and households, though it doesn&#39;t offset a rattled tech sector on its own.
+
+For anyone watching a 401(k), the picture today is a tug-of-war. Fear about AI spending is weighing on stocks, while easing geopolitical worries are pulling energy prices down. Which force wins out will shape how the session closes." onclick="playStory(8)">
+<div class="kicker"><span class="num">09</span><span class="stag" style="background:#1a4a8a">STOCKS</span></div>
+<div class="stitle">AI Spending Worries Hit Futures While Oil Slides on Iran Hopes</div>
+<div class="sbody">Stock futures are pointing lower this morning, and the reason is the same one that&#39;s been rattling traders all month: worries about how much money is being poured into artificial intelligence. Benzinga lists Palo Alto Networks, Oracle, GameStop and Roblox as the names in focus ahead of the open. That&#39;s an unusual mix, spanning cybersecurity, cloud software, a video game retailer and a gaming platform. It tells you the day&#39;s action isn&#39;t confined to one corner of the market.
+
+The AI spending jitters have been a drag because so much of the market&#39;s recent strength has rested on that theme. When investors start questioning whether the payoff will match the outlay, the pressure can spread well beyond chipmakers.
+
+Oil is moving the other way. Oil futures tumbled on hopes that tensions in the Iran conflict might ease, which cut worries about supply disruptions. Cheaper crude can help ease pressure on costs for businesses and households, though it doesn&#39;t offset a rattled tech sector on its own.
+
+For anyone watching a 401(k), the picture today is a tug-of-war. Fear about AI spending is weighing on stocks, while easing geopolitical worries are pulling energy prices down. Which force wins out will shape how the session closes.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#c8390a">WORLD</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="9" data-speech="WORLD. Trump Ally Who Helped Bring MAGA to Latin America Is Accused of Ordering a Hit on His Ex-Girlfriend. Fernando Cerimedo has been feted at Mar-a-Lago, and now he stands accused of ordering a hit on his former girlfriend. The accusation is a sharp turn for a man who has been described as a Trump ally. Reporting credits him with helping to bring the MAGA movement to Latin America and with helping fuel a rightward shift across the region. The summary of the story doesn&#39;t spell out the details of the allegation. It doesn&#39;t say who made the accusation, what evidence exists, or whether any formal charges have been filed. Those are the questions to watch as the case develops. Cerimedo is accused, not convicted, and nothing in the material provided says how he responds. What&#39;s clear is the contrast in his story. On one side is a political operator who got a welcome at Donald Trump&#39;s Florida club and a role in the region&#39;s political realignment. On the other is an accusation of violence against someone he once dated. The next signs to look for are any formal legal steps, and whether the political figures who have embraced him say anything about the allegation." onclick="playStory(9)">
+<div class="kicker"><span class="num">10</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Trump Ally Who Helped Bring MAGA to Latin America Is Accused of Ordering a Hit on His Ex-Girlfriend</div>
+<div class="sbody">Fernando Cerimedo has been feted at Mar-a-Lago, and now he stands accused of ordering a hit on his former girlfriend. The accusation is a sharp turn for a man who has been described as a Trump ally. Reporting credits him with helping to bring the MAGA movement to Latin America and with helping fuel a rightward shift across the region. The summary of the story doesn&#39;t spell out the details of the allegation. It doesn&#39;t say who made the accusation, what evidence exists, or whether any formal charges have been filed. Those are the questions to watch as the case develops. Cerimedo is accused, not convicted, and nothing in the material provided says how he responds. What&#39;s clear is the contrast in his story. On one side is a political operator who got a welcome at Donald Trump&#39;s Florida club and a role in the region&#39;s political realignment. On the other is an accusation of violence against someone he once dated. The next signs to look for are any formal legal steps, and whether the political figures who have embraced him say anything about the allegation.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="10" data-speech="WORLD. Russia Strikes Ukraine&#39;s Bridges in What Zelenskyy Says Is an Attempt to Split the Country in Two. Six people are dead after Russian strikes hit key infrastructure across Ukraine. The most striking claim came from President Volodymyr Zelenskyy. He said Russia is trying to split Ukraine in two by hitting the key bridges that connect the country&#39;s divided halves. If that&#39;s right, the targets are chosen for more than the damage they do. Bridges are how people, supplies and equipment cross the country, so cutting them would make it harder to move anything from one side to the other. The reporting we have doesn&#39;t list which bridges were hit or how badly each was damaged. It also doesn&#39;t break down where the six deaths occurred. This is Zelenskyy&#39;s own characterization of Russian intent, and the available material doesn&#39;t include a Russian response to it. The strikes add to a pattern of attacks on infrastructure that has been a feature of this war. Watch for whether Ukraine can restore crossings quickly, and whether more bridges become targets in the days ahead." onclick="playStory(10)">
+<div class="kicker"><span class="num">11</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Russia Strikes Ukraine&#39;s Bridges in What Zelenskyy Says Is an Attempt to Split the Country in Two</div>
+<div class="sbody">Six people are dead after Russian strikes hit key infrastructure across Ukraine. The most striking claim came from President Volodymyr Zelenskyy. He said Russia is trying to split Ukraine in two by hitting the key bridges that connect the country&#39;s divided halves. If that&#39;s right, the targets are chosen for more than the damage they do. Bridges are how people, supplies and equipment cross the country, so cutting them would make it harder to move anything from one side to the other. The reporting we have doesn&#39;t list which bridges were hit or how badly each was damaged. It also doesn&#39;t break down where the six deaths occurred. This is Zelenskyy&#39;s own characterization of Russian intent, and the available material doesn&#39;t include a Russian response to it. The strikes add to a pattern of attacks on infrastructure that has been a feature of this war. Watch for whether Ukraine can restore crossings quickly, and whether more bridges become targets in the days ahead.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="11" data-speech="WORLD. Xi Heads to Miami to Meet Trump, Playing Nice With the President While Tuning Out Washington. Xi Jinping is flying to Miami to sit down with President Trump. The Chinese leader&#39;s approach, according to analysis of his strategy, is to avoid a fight with Washington. Beijing&#39;s calculation seems to be a two-track one. Be cordial with the president personally, and at the same time tune out the broader noise of Washington politics. The thinking is that this keeps the relationship calm while China strengthens its hand for the future. That&#39;s an interpretation of Beijing&#39;s motives, not something the Chinese government has laid out in those terms. The summary doesn&#39;t say what&#39;s on the agenda in Miami or what either side wants from the meeting. It also doesn&#39;t say whether any agreements are expected. Even so, a face-to-face between the leaders of the world&#39;s two largest economies carries weight on its own. Expect both sides to be judged on what, if anything, comes out of the room, and on whether the calm Beijing is aiming for holds." onclick="playStory(11)">
+<div class="kicker"><span class="num">12</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Xi Heads to Miami to Meet Trump, Playing Nice With the President While Tuning Out Washington</div>
+<div class="sbody">Xi Jinping is flying to Miami to sit down with President Trump. The Chinese leader&#39;s approach, according to analysis of his strategy, is to avoid a fight with Washington. Beijing&#39;s calculation seems to be a two-track one. Be cordial with the president personally, and at the same time tune out the broader noise of Washington politics. The thinking is that this keeps the relationship calm while China strengthens its hand for the future. That&#39;s an interpretation of Beijing&#39;s motives, not something the Chinese government has laid out in those terms. The summary doesn&#39;t say what&#39;s on the agenda in Miami or what either side wants from the meeting. It also doesn&#39;t say whether any agreements are expected. Even so, a face-to-face between the leaders of the world&#39;s two largest economies carries weight on its own. Expect both sides to be judged on what, if anything, comes out of the room, and on whether the calm Beijing is aiming for holds.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="12" data-speech="WORLD. Eisenkot Takes Office as Israel&#39;s Prime Minister and Netanyahu Vows to Fight On. Israel has a new prime minister, and Benjamin Netanyahu is not going quietly. Gadi Eisenkot has chaired his first cabinet meeting, after parliament voted to oust Netanyahu&#39;s government. Eisenkot, a former military chief, led the coalition that removed him, and the BBC describes it as the most diverse coalition in Israel&#39;s history. President Trump has already congratulated him and invited him to visit the White House. Netanyahu, for his part, has said he&#39;ll keep fighting. That sets up an opposition leader with a point to prove. The New York Times reports that Eisenkot plans a sharp change of course and will need to move fast. Pressure is building for him to change policy toward Palestinians and to repair Israel&#39;s image abroad. But his coalition could prove fragile, and a government built from such different parts has to hold together while it does all that. The first weeks will show whether Eisenkot can turn a coalition united against Netanyahu into one that can govern." onclick="playStory(12)">
+<div class="kicker"><span class="num">13</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Eisenkot Takes Office as Israel&#39;s Prime Minister and Netanyahu Vows to Fight On</div>
+<div class="sbody">Israel has a new prime minister, and Benjamin Netanyahu is not going quietly. Gadi Eisenkot has chaired his first cabinet meeting, after parliament voted to oust Netanyahu&#39;s government. Eisenkot, a former military chief, led the coalition that removed him, and the BBC describes it as the most diverse coalition in Israel&#39;s history. President Trump has already congratulated him and invited him to visit the White House. Netanyahu, for his part, has said he&#39;ll keep fighting. That sets up an opposition leader with a point to prove. The New York Times reports that Eisenkot plans a sharp change of course and will need to move fast. Pressure is building for him to change policy toward Palestinians and to repair Israel&#39;s image abroad. But his coalition could prove fragile, and a government built from such different parts has to hold together while it does all that. The first weeks will show whether Eisenkot can turn a coalition united against Netanyahu into one that can govern.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a5c8a">US</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="13" data-speech="US. Washington Tells Cuba&#39;s Leaders to Accept Exile or Face Invasion. The United States has put an ultimatum to Cuba&#39;s leadership: accept exile, or risk an invasion. That&#39;s the pressure Washington is now applying, and it&#39;s an escalation. But the plan appears to be running into obstacles. Cuban leaders are said to doubt that the United States will actually carry out the threat. That doubt matters, because a threat only works if the other side believes it. If Havana thinks Washington is bluffing, it has little reason to take the exile offer.
+
+The reporting describes a standoff in which each side is testing the other&#39;s resolve. The summary doesn&#39;t say who delivered the message, what timeline came with it, or what the U.S. would do next if Cuba refuses. Those are the questions to watch. An invasion would be a dramatic step with consequences far beyond the island, so how seriously each government takes the other is the whole story here. For now, the pressure campaign is in place and the Cuban side isn&#39;t blinking. We&#39;ll follow any sign that either one changes course." onclick="playStory(13)">
+<div class="kicker"><span class="num">14</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">Washington Tells Cuba&#39;s Leaders to Accept Exile or Face Invasion</div>
+<div class="sbody">The United States has put an ultimatum to Cuba&#39;s leadership: accept exile, or risk an invasion. That&#39;s the pressure Washington is now applying, and it&#39;s an escalation. But the plan appears to be running into obstacles. Cuban leaders are said to doubt that the United States will actually carry out the threat. That doubt matters, because a threat only works if the other side believes it. If Havana thinks Washington is bluffing, it has little reason to take the exile offer.
+
+The reporting describes a standoff in which each side is testing the other&#39;s resolve. The summary doesn&#39;t say who delivered the message, what timeline came with it, or what the U.S. would do next if Cuba refuses. Those are the questions to watch. An invasion would be a dramatic step with consequences far beyond the island, so how seriously each government takes the other is the whole story here. For now, the pressure campaign is in place and the Cuban side isn&#39;t blinking. We&#39;ll follow any sign that either one changes course.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="14" data-speech="US. Nuclear Watchdog Chief Says Months of War Haven&#39;t Done What a 2025 Attack Did. Rafael Grossi, who runs the world&#39;s nuclear inspection agency, has a blunt assessment of the war with Iran. He calls it a &quot;waste of time.&quot; Grossi says an attack in 2025 did set back Iran&#39;s nuclear program. But in his view, the months of war since then have not. That&#39;s a pointed distinction from the person whose agency inspects nuclear sites around the world.
+
+Grossi also has a personal stake in the larger diplomatic picture. He wants to become U.N. secretary general, so his comments carry weight both as a technical judgment and as part of his own pitch for the job. Supporters of continued military action and those who favor other approaches will likely read his words differently. His claim is specific: the earlier strike achieved something that the prolonged fighting hasn&#39;t added to. The summary doesn&#39;t spell out what he would do instead, or how far Iran&#39;s program has actually been set back. Still, when the head of the inspection agency says more war isn&#39;t moving the nuclear needle, it puts a measuring stick next to the conflict." onclick="playStory(14)">
+<div class="kicker"><span class="num">15</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">Nuclear Watchdog Chief Says Months of War Haven&#39;t Done What a 2025 Attack Did</div>
+<div class="sbody">Rafael Grossi, who runs the world&#39;s nuclear inspection agency, has a blunt assessment of the war with Iran. He calls it a &quot;waste of time.&quot; Grossi says an attack in 2025 did set back Iran&#39;s nuclear program. But in his view, the months of war since then have not. That&#39;s a pointed distinction from the person whose agency inspects nuclear sites around the world.
+
+Grossi also has a personal stake in the larger diplomatic picture. He wants to become U.N. secretary general, so his comments carry weight both as a technical judgment and as part of his own pitch for the job. Supporters of continued military action and those who favor other approaches will likely read his words differently. His claim is specific: the earlier strike achieved something that the prolonged fighting hasn&#39;t added to. The summary doesn&#39;t spell out what he would do instead, or how far Iran&#39;s program has actually been set back. Still, when the head of the inspection agency says more war isn&#39;t moving the nuclear needle, it puts a measuring stick next to the conflict.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="15" data-speech="US. Chicago&#39;s Budget Strain Raises the Prospect of a Bond Downgrade. Chicago&#39;s finances are under heavy strain, and a possible bond rating downgrade is looming. Pensions, police settlements and social programs are all pulling on the city&#39;s budget at once. City leaders remain at odds over how to deal with it. And the concern is that taxpayers could be the ones left to pay.
+
+A credit rating downgrade matters because it generally makes it more expensive for a city to borrow, and that cost can eventually land on residents. The pressures here are a mix of long-term obligations and more immediate bills. Pensions are a promise to retirees that has to be funded year after year. Police settlements are payouts the city owes. Social programs are services residents rely on. Each is hard to cut, and together they make the math difficult.
+
+The summary doesn&#39;t give dollar figures or say which officials back which approach. What it does make clear is that there&#39;s no agreement at City Hall while the clock runs toward a possible downgrade. If the rating agencies act, the question of who pays gets a lot more concrete for Chicago&#39;s taxpayers." onclick="playStory(15)">
+<div class="kicker"><span class="num">16</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">Chicago&#39;s Budget Strain Raises the Prospect of a Bond Downgrade</div>
+<div class="sbody">Chicago&#39;s finances are under heavy strain, and a possible bond rating downgrade is looming. Pensions, police settlements and social programs are all pulling on the city&#39;s budget at once. City leaders remain at odds over how to deal with it. And the concern is that taxpayers could be the ones left to pay.
+
+A credit rating downgrade matters because it generally makes it more expensive for a city to borrow, and that cost can eventually land on residents. The pressures here are a mix of long-term obligations and more immediate bills. Pensions are a promise to retirees that has to be funded year after year. Police settlements are payouts the city owes. Social programs are services residents rely on. Each is hard to cut, and together they make the math difficult.
+
+The summary doesn&#39;t give dollar figures or say which officials back which approach. What it does make clear is that there&#39;s no agreement at City Hall while the clock runs toward a possible downgrade. If the rating agencies act, the question of who pays gets a lot more concrete for Chicago&#39;s taxpayers.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#8a4a1a">SPORTS</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="16" data-speech="SPORTS. MLB and Players Meet for the First Time Since the Lockout, and the Salary Cap Gap Hasn&#39;t Budged. Baseball&#39;s two sides finally sat down Thursday, and nothing moved. Major League Baseball and the players&#39; union met for the first time since the lockout began. There was no progress on the owners&#39; salary cap demand, and none on their push to reduce the number of regular-season games. That&#39;s the new development since we told you the talks were scheduled. The sit-down happened, and the sides remain far apart.
+
+The pressure is building around the table. Twelve Democratic members of the U.S. House of Representatives sent a letter to commissioner Rob Manfred on Thursday, urging the league to &quot;bargain in good faith.&quot; Arizona is also weighing in. The Cactus League and Governor Katie Hobbs wrote to Manfred, warning that a disruption of spring training would severely damage the state&#39;s tourism economy.
+
+Meanwhile, attention is turning to the man leading the players&#39; side, Bruce Meyer. He&#39;s a longtime labor attorney, and the salary cap demand reportedly offends his sense of justice. He&#39;s expected to put up a fight. The union has already shown it&#39;s preparing for a long stretch, with a stipend program it says could last through 2028.
+
+For fans, the calendar is the concern. Spring training is the next big date, and with the sides this far apart, the clock is working against everyone involved." onclick="playStory(16)">
+<div class="kicker"><span class="num">17</span><span class="stag" style="background:#8a4a1a">SPORTS</span></div>
+<div class="stitle">MLB and Players Meet for the First Time Since the Lockout, and the Salary Cap Gap Hasn&#39;t Budged</div>
+<div class="sbody">Baseball&#39;s two sides finally sat down Thursday, and nothing moved. Major League Baseball and the players&#39; union met for the first time since the lockout began. There was no progress on the owners&#39; salary cap demand, and none on their push to reduce the number of regular-season games. That&#39;s the new development since we told you the talks were scheduled. The sit-down happened, and the sides remain far apart.
+
+The pressure is building around the table. Twelve Democratic members of the U.S. House of Representatives sent a letter to commissioner Rob Manfred on Thursday, urging the league to &quot;bargain in good faith.&quot; Arizona is also weighing in. The Cactus League and Governor Katie Hobbs wrote to Manfred, warning that a disruption of spring training would severely damage the state&#39;s tourism economy.
+
+Meanwhile, attention is turning to the man leading the players&#39; side, Bruce Meyer. He&#39;s a longtime labor attorney, and the salary cap demand reportedly offends his sense of justice. He&#39;s expected to put up a fight. The union has already shown it&#39;s preparing for a long stretch, with a stipend program it says could last through 2028.
+
+For fans, the calendar is the concern. Spring training is the next big date, and with the sides this far apart, the clock is working against everyone involved.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="17" data-speech="SPORTS. Women&#39;s World Cup Draw Arrives Friday, and a U.S.-Spain Semifinal Is on the Table. The Women&#39;s World Cup draw is Friday, and the path ahead for the U.S. could run straight through Spain. According to a preview of the draw, the two could meet as early as the semifinals, depending on how the seedings and the draw itself shake out.
+
+The field is almost set. Twenty-nine of the tournament&#39;s 32 teams have now qualified, so three spots are still open when the balls are drawn. The draw decides which opponents each team will face and how the bracket takes shape. That&#39;s why the seedings matter so much. They are designed to keep the strongest teams apart early, which is what makes a semifinal matchup between the U.S. and Spain possible.
+
+For American fans, the preview points to specific things to watch. Who lands in the U.S. group is one. Which side of the bracket the Americans fall on is the other, since that decides who they could meet late in the tournament.
+
+The draw also kicks off the tactical conversation. Coaches and analysts will begin studying each nation&#39;s style the moment the groups are set. Friday&#39;s draw is the first real look at what the road to the final might be." onclick="playStory(17)">
+<div class="kicker"><span class="num">18</span><span class="stag" style="background:#8a4a1a">SPORTS</span></div>
+<div class="stitle">Women&#39;s World Cup Draw Arrives Friday, and a U.S.-Spain Semifinal Is on the Table</div>
+<div class="sbody">The Women&#39;s World Cup draw is Friday, and the path ahead for the U.S. could run straight through Spain. According to a preview of the draw, the two could meet as early as the semifinals, depending on how the seedings and the draw itself shake out.
+
+The field is almost set. Twenty-nine of the tournament&#39;s 32 teams have now qualified, so three spots are still open when the balls are drawn. The draw decides which opponents each team will face and how the bracket takes shape. That&#39;s why the seedings matter so much. They are designed to keep the strongest teams apart early, which is what makes a semifinal matchup between the U.S. and Spain possible.
+
+For American fans, the preview points to specific things to watch. Who lands in the U.S. group is one. Which side of the bracket the Americans fall on is the other, since that decides who they could meet late in the tournament.
+
+The draw also kicks off the tactical conversation. Coaches and analysts will begin studying each nation&#39;s style the moment the groups are set. Friday&#39;s draw is the first real look at what the road to the final might be.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#6a2a8a">BBALL</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="18" data-speech="BBALL. Nets and Pelicans Agree to a Blockbuster Built Around Murphy and Poole. Brooklyn is making a big move, according to sources. The Nets are acquiring Trey Murphy III and Jordan Poole from the Pelicans. In return, the Nets are sending out Michael Porter Jr. and Terance Mann, plus two first-round picks and two second-round picks. That&#39;s four players changing teams and four draft picks along with them.
+
+Sources are the only confirmation so far, and neither team has put out details beyond what&#39;s been reported. Draft capital is the part that stands out. Two firsts and two seconds is a significant package going to New Orleans on top of the two players.
+
+For Brooklyn, the deal brings in two players in exchange for two, but it costs them the picks. For New Orleans, it&#39;s a different bet. The Pelicans get Porter and Mann and a haul of picks, and they give up Murphy and Poole.
+
+The reports haven&#39;t said how the new pairings will fit, or when the deal becomes official. Trades like this usually need to clear a physical review and league approval first. Until then, expect more details on protections and pick years to surface." onclick="playStory(18)">
+<div class="kicker"><span class="num">19</span><span class="stag" style="background:#6a2a8a">BBALL</span></div>
+<div class="stitle">Nets and Pelicans Agree to a Blockbuster Built Around Murphy and Poole</div>
+<div class="sbody">Brooklyn is making a big move, according to sources. The Nets are acquiring Trey Murphy III and Jordan Poole from the Pelicans. In return, the Nets are sending out Michael Porter Jr. and Terance Mann, plus two first-round picks and two second-round picks. That&#39;s four players changing teams and four draft picks along with them.
+
+Sources are the only confirmation so far, and neither team has put out details beyond what&#39;s been reported. Draft capital is the part that stands out. Two firsts and two seconds is a significant package going to New Orleans on top of the two players.
+
+For Brooklyn, the deal brings in two players in exchange for two, but it costs them the picks. For New Orleans, it&#39;s a different bet. The Pelicans get Porter and Mann and a haul of picks, and they give up Murphy and Poole.
+
+The reports haven&#39;t said how the new pairings will fit, or when the deal becomes official. Trades like this usually need to clear a physical review and league approval first. Until then, expect more details on protections and pick years to surface.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="19" data-speech="BBALL. Cade Cunningham Is Out at Least Two More Weeks With a Knee Injury. The Pistons just got a long wait on their star guard. Cade Cunningham is expected to miss two more weeks before his injured right knee is reevaluated, sources told ESPN. That timeline matters because it&#39;s a checkpoint, not a return date. Two weeks from now, doctors will take another look, and only then will there be a clearer picture of when he can play again.
+
+The reporting doesn&#39;t say how Cunningham got hurt or how many games he&#39;s already missed. It also doesn&#39;t say what the reevaluation will involve. Those are the questions the Pistons will face as the stretch plays out.
+
+What the sources do make clear is that his absence isn&#39;t ending soon. Detroit has to plan around that. Every game without him puts more weight on the rest of the roster.
+
+For fans and for anyone tracking the standings, the next update is two weeks away. That&#39;s when the Pistons should learn whether Cunningham is on a path to returning or whether his time away stretches further. Until then, he&#39;s sidelined." onclick="playStory(19)">
+<div class="kicker"><span class="num">20</span><span class="stag" style="background:#6a2a8a">BBALL</span></div>
+<div class="stitle">Cade Cunningham Is Out at Least Two More Weeks With a Knee Injury</div>
+<div class="sbody">The Pistons just got a long wait on their star guard. Cade Cunningham is expected to miss two more weeks before his injured right knee is reevaluated, sources told ESPN. That timeline matters because it&#39;s a checkpoint, not a return date. Two weeks from now, doctors will take another look, and only then will there be a clearer picture of when he can play again.
+
+The reporting doesn&#39;t say how Cunningham got hurt or how many games he&#39;s already missed. It also doesn&#39;t say what the reevaluation will involve. Those are the questions the Pistons will face as the stretch plays out.
+
+What the sources do make clear is that his absence isn&#39;t ending soon. Detroit has to plan around that. Every game without him puts more weight on the rest of the roster.
+
+For fans and for anyone tracking the standings, the next update is two weeks away. That&#39;s when the Pistons should learn whether Cunningham is on a path to returning or whether his time away stretches further. Until then, he&#39;s sidelined.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#d4660a">AI</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="20" data-speech="AI. Claude Duet Drops Its Waitlist: Run a Bake-Off Against Your Mac Mini Before You Trust It. Claude Duet just left research preview. The headlines say Anthropic&#39;s work agent is now open in more than 150 countries with no waitlist, and one outlet reports that Europe has to wait. The coverage doesn&#39;t say what Duet connects to, how it handles permissions, or how it&#39;s priced, so check the launch docs for those before you build anything on it. What I can give you is a way to test it that doesn&#39;t depend on any of that.
+
+The power move is a bake-off against your own production tasks. Don&#39;t poke at Duet with toy prompts. Pick one scheduled job you already trust on the Mac mini and run the same input through both.
+
+Here&#39;s a concrete version. Take your monthly rent-roll audit, the one that flags lease-end dates, mismatched rents, and missing renewals. Freeze last month&#39;s Buildium export as a fixed input. Then write down, before you run anything, the twenty discrepancies you already know are in it. That list is your answer key.
+
+Run the export through your Claude Code pipeline and through Duet with the same instructions. Score each on three things: how many of the twenty it catches, how many false flags it raises, and how many minutes of your attention it needs. The third number is the one that decides whether you move a task over, because your headless setup already runs without you.
+
+Keep the test fair by giving both runs identical context. If Duet can&#39;t take the same file and instructions, that tells you something about where it fits. It may suit interactive, human-in-the-loop work better than your unattended jobs.
+
+There&#39;s also a companion headline from InfoQ. Anthropic is urging developers to strip outdated structure from their agent harnesses. The headline doesn&#39;t say which structure counts as outdated, so I won&#39;t guess, but the instinct is worth acting on.
+
+Open your most heavily scaffolded scheduled task and delete one layer of hand-holding, such as a step-by-step checklist or a retry wrapper. Rerun it against your answer key. If the score holds, that layer was dead weight, and you&#39;ve cut tokens and maintenance in one move.
+
+Do that once a month with each model upgrade, and your harness stays as thin as the model allows." onclick="playStory(20)">
+<div class="kicker"><span class="num">21</span><span class="stag" style="background:#d4660a">AI</span></div>
+<div class="stitle">Claude Duet Drops Its Waitlist: Run a Bake-Off Against Your Mac Mini Before You Trust It</div>
+<div class="sbody">Claude Duet just left research preview. The headlines say Anthropic&#39;s work agent is now open in more than 150 countries with no waitlist, and one outlet reports that Europe has to wait. The coverage doesn&#39;t say what Duet connects to, how it handles permissions, or how it&#39;s priced, so check the launch docs for those before you build anything on it. What I can give you is a way to test it that doesn&#39;t depend on any of that.
+
+The power move is a bake-off against your own production tasks. Don&#39;t poke at Duet with toy prompts. Pick one scheduled job you already trust on the Mac mini and run the same input through both.
+
+Here&#39;s a concrete version. Take your monthly rent-roll audit, the one that flags lease-end dates, mismatched rents, and missing renewals. Freeze last month&#39;s Buildium export as a fixed input. Then write down, before you run anything, the twenty discrepancies you already know are in it. That list is your answer key.
+
+Run the export through your Claude Code pipeline and through Duet with the same instructions. Score each on three things: how many of the twenty it catches, how many false flags it raises, and how many minutes of your attention it needs. The third number is the one that decides whether you move a task over, because your headless setup already runs without you.
+
+Keep the test fair by giving both runs identical context. If Duet can&#39;t take the same file and instructions, that tells you something about where it fits. It may suit interactive, human-in-the-loop work better than your unattended jobs.
+
+There&#39;s also a companion headline from InfoQ. Anthropic is urging developers to strip outdated structure from their agent harnesses. The headline doesn&#39;t say which structure counts as outdated, so I won&#39;t guess, but the instinct is worth acting on.
+
+Open your most heavily scaffolded scheduled task and delete one layer of hand-holding, such as a step-by-step checklist or a retry wrapper. Rerun it against your answer key. If the score holds, that layer was dead weight, and you&#39;ve cut tokens and maintenance in one move.
+
+Do that once a month with each model upgrade, and your harness stays as thin as the model allows.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div>
+<div class="footer">
+    Generated by Claude AI &middot; Reuters &middot; NYT &middot; BBC &middot; FT &middot; MarketWatch &middot; ESPN &middot; The Real Deal &middot; HousingWire<br>
+    Friday, December 11, 2026 &middot; Your Daily Brief
+</div>
+<div class="player">
+  <div class="pnow"><span>Now Playing</span><span class="pnow-t" id="nt">Tap Play All to begin</span></div>
+  <div class="pctrl">
+    <button class="pbtn" onclick="togglePlay()"><svg id="pi" width="20" height="20" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+    <button class="pskip" onclick="skipNext()"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg></button>
+    <div class="pw">
+      <div class="pt" onclick="seek(event)"><div class="pf" id="pf"></div></div>
+      <div class="tr"><span id="tc">0:00</span><span id="tt">0:00</span></div>
+    </div>
+    <button class="spd" id="sb" onclick="cycleSPd()">1.1x</button>
+  </div>
+</div>
+<script>
+const cards=Array.from(document.querySelectorAll('.card'));
+const stories=cards.map(c=>({title:c.querySelector('.stitle').textContent,speech:c.dataset.speech}));
+let cur=-1,going=false,paused=false,allMode=false,si=2,utt=null,dur=0,el=0,ts=null,tid=null;
+    const spds=[0.85,1,1.1,1.2,1.5,1.75],slab=['0.85x','1x','1.1x','1.2x','1.5x','1.75x'];
+const syn=window.speechSynthesis;
+function gv(){
+  const v=syn.getVoices();
+  const preferred=['Samantha','Karen','Daniel','Google US English','Google UK English Female','Microsoft Zira','Microsoft Mark','Moira','Tessa'];
+  for(const name of preferred){const f=v.find(x=>x.name.includes(name)&&x.lang.startsWith('en'));if(f)return f;}
+  return v.find(x=>x.lang==='en-US')||v.find(x=>x.lang.startsWith('en'))||v[0];
+}
+function fmt(s){if(!s||isNaN(s))return'0:00';return Math.floor(s/60)+':'+(Math.floor(s%60)+'').padStart(2,'0');}
+function tick(){if(!ts)return;el=(Date.now()-ts)/1000;document.getElementById('pf').style.width=Math.min(el/dur*100,100)+'%';document.getElementById('tc').textContent=fmt(el);}
+function setActive(i){cards.forEach(c=>c.classList.remove('active'));if(i>=0){cards[i].classList.add('active');cards[i].scrollIntoView({behavior:'smooth',block:'center'});}}
+function playStory(i,auto=false){
+  if(!auto)allMode=false;
+  syn.cancel();clearInterval(tid);going=false;paused=false;
+  cur=i;const s=stories[i];
+  document.getElementById('nt').textContent=s.title;
+  setActive(i);
+  utt=new SpeechSynthesisUtterance(s.speech);
+  utt.rate=spds[si];utt.pitch=1.05;utt.volume=1;
+  const v=gv();if(v)utt.voice=v;
+  dur=s.speech.split(' ').length/(150*spds[si])*60;
+  document.getElementById('tt').textContent=fmt(dur);
+  document.getElementById('tc').textContent='0:00';
+  document.getElementById('pf').style.width='0%';
+  utt.onstart=()=>{going=true;ts=Date.now();tid=setInterval(tick,600);document.getElementById('pi').innerHTML='<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';};
+  utt.onend=()=>{going=false;clearInterval(tid);document.getElementById('pf').style.width='100%';document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>';if(allMode&&cur<stories.length-1)setTimeout(()=>playStory(cur+1,true),700);else if(allMode){document.getElementById('nt').textContent='  All stories complete!';setActive(-1);allMode=false;}};
+  utt.onerror=()=>{going=false;clearInterval(tid);document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>'};
+  syn.speak(utt);
+}
+function togglePlay(){
+  if(!going&&!paused){if(cur===-1&&stories.length){allMode=true;playStory(0,true);}else if(cur>=0)playStory(cur,allMode);return;}
+  if(going){syn.pause();going=false;paused=true;clearInterval(tid);document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>';}
+  else{syn.resume();going=true;paused=false;ts=Date.now()-(el*1000);tid=setInterval(tick,600);document.getElementById('pi').innerHTML='<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';}
+}
+function skipNext(){if(cur<stories.length-1)playStory(cur+1,allMode);}
+function startAll(){allMode=true;playStory(0,true);}
+function cycleSpd(){si=(si+1)%spds.length;document.getElementById('sb').textContent=slab[si];if(going||paused){const i=cur;syn.cancel();clearInterval(tid);going=false;paused=false;playStory(i,allMode);}}
+function seek(e){el=(e.offsetX/e.currentTarget.offsetWidth)*dur;if(cur>=0){const i=cur;syn.cancel();clearInterval(tid);going=false;paused=false;playStory(i,allMode);}}
+if(syn.onvoiceschanged!==undefined)syn.onvoiceschanged=()=>{};
+</script>
+</body>
+</html>
