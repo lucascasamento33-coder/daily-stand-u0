@@ -1,106 +1,4 @@
 {
-  "2026-12-01": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Ten-Year Treasury Punches Back Above 5%",
-      "facts": "The ten-year Treasury yield is back above 5%, and that's a long way from the 4.85% we were tracking earlier this week. Both CNBC and Mortgage Professional America flagged the move today."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Landmarks Commission Clears Way to Demolish West-Park Presbyterian",
-      "facts": "The Landmarks Preservation Commission voted Tuesday to approve a hardship application for West-Park Presbyterian Church at 165 West 86th Street on the Upper West Side. That vote strips the building of its landmark status and clears the path for demolition."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Slate Provides $166 Million Construction Loan for Astoria Multifamily Project",
-      "facts": "Slate Property Group has deployed a $166 million construction loan for a multifamily project in Astoria, Queens. REBusinessOnline, Law360, and citybiz all reported the financing."
-    },
-    {
-      "section": "Economy",
-      "title": "Amazon Taps a Dot-Com-Era Playbook to Pay for AI",
-      "facts": "Amazon is looking to borrow as much as $15 billion, and the tool it's reaching for dates back to the dot-com years. The company plans to raise the money by issuing convertible notes."
-    },
-    {
-      "section": "Economy",
-      "title": "Unions Tell Their Congressional Allies: Fix Health Care Costs",
-      "facts": "Labor leaders have a message for the lawmakers they helped elect: health care is the priority. Unions are putting health care at the top of their wish list for Democrats in Congress."
-    },
-    {
-      "section": "Economy",
-      "title": "Ford Ends Car Production in Cologne After More Than a Century",
-      "facts": "Ford is ending car production in Germany after more than 100 years. The carmaker says it will stop making cars at its factory in Cologne because it can't see a way to make the site profitable."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Micron Jumps 6.7% on a Chip-Stock Rally With No Company News",
-      "facts": "Micron Technology shares rose 6.7% on Monday, nearly ten times the 0.7% gain in the S&P 500. The company put out no earnings report and no SEC filing around the move."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Salesforce Reports Wednesday, With the Stock Priced Below the Market",
-      "facts": "Salesforce shares closed Monday at $193.56, and the company reports earnings on Wednesday, December 2. The stock is down about 14% over the past year with dividends counted, while the S&P 500 gained about 9%."
-    },
-    {
-      "section": "World News",
-      "title": "Xi Pledges \"Firm Support\" to Kim as North Korean Leader Arrives in Beijing",
-      "facts": "Kim Jong Un is now in China, and he's already heard what he came for. On the first day of his state visit, Chinese President Xi Jinping vowed \"firm support\" to the North Korean leader."
-    },
-    {
-      "section": "World News",
-      "title": "Spain's Conservatives Win, But Vox Holds the Key",
-      "facts": "Spain's conservatives won Sunday's election, but winning isn't the same as governing. They can't form a majority without the support of Vox, the anti-immigration party."
-    },
-    {
-      "section": "World News",
-      "title": "India's Plan to Redraw Parliament Clears Its First Hurdle",
-      "facts": "India's government has taken the first step toward the biggest overhaul of its parliament in half a century. Bills introduced by Prime Minister Narendra Modi's government passed the lower house this week."
-    },
-    {
-      "section": "World News",
-      "title": "Eisenkot Says He Has the Deals to Replace Netanyahu",
-      "facts": "Israeli opposition leader Gadi Eisenkot says he's done it. He has struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu."
-    },
-    {
-      "section": "US News",
-      "title": "Supreme Court Review of AR-15 Ban Rattles Sandy Hook Families",
-      "facts": "For the Sandy Hook families, a law they fought for is about to face the nation's highest court. The Supreme Court is reviewing Connecticut's ban on AR-15-style weapons."
-    },
-    {
-      "section": "US News",
-      "title": "How Trump Made More Than a Billion Dollars in Crypto",
-      "facts": "President Trump made more than a billion dollars from crypto in just one year. That figure comes from a New York Times investigation that took more than a year to put together."
-    },
-    {
-      "section": "US News",
-      "title": "Schumer Holds Off Challenge to Return as Majority Leader",
-      "facts": "Chuck Schumer has his job back, and he got it the old-fashioned way: by working the inside game. The veteran of almost 50 years in Congress held off a challenge to return as majority leader."
-    },
-    {
-      "section": "Sports",
-      "title": "Baseball Braces for a Lockout, and Few Expect a Quick Fix",
-      "facts": "The clock is running down to 11:59 p.m. Eastern, and when it hits, baseball's labor fight moves from the negotiating table to a lockout."
-    },
-    {
-      "section": "Sports",
-      "title": "Padres Lock Up Closer Mason Miller With $83 Million Extension",
-      "facts": "The San Diego Padres have paid a closer like an ace. Sources told ESPN the Padres and Mason Miller have agreed to a six-year, $83 million contract extension."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Redick Wants Answers From the League on How Luka Doncic Is Being Officiated",
-      "facts": "Lakers coach JJ Redick says Luka Doncic is being officiated by \"football rules,\" and he plans to take that complaint straight to the league office. Redick said he intends to reach out to the NBA to discuss how Doncic, an MVP candidate, is being called."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Adam Silver \"Open-Minded\" About Shorter NBA Games to Protect Stars",
-      "facts": "NBA commissioner Adam Silver says he's willing to consider shortening games, and the reason is injuries to the league's biggest names. Silver told ESPN on Monday that he's \"open-minded\" about the idea."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Prompt-Injection Defense: Split the Reader From the Actor",
-      "facts": "Your Gmail-facing scheduled tasks are your biggest attack surface, and the fix isn't a better system prompt. It's architecture."
-    }
-  ],
   "2026-12-02": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1154,6 +1052,113 @@
       "section": "Claude & AI",
       "title": "Claude Duet Drops Its Waitlist: Run a Bake-Off Against Your Mac Mini Before You Trust It",
       "facts": "Claude Duet just left research preview. The headlines say Anthropic's work agent is now open in more than 150 countries with no waitlist, and one outlet reports that Europe has to wait."
+    }
+  ],
+  "2026-12-12": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Rent Guidelines Board Holds Its First Vote, and PIX11 Says the Freeze's Future Is Clear",
+      "facts": "The Rent Guidelines Board has taken its first vote, and PIX11 reports that the future of the rent freeze is now clear. That's the new development since the court coverage we've been tracking."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "PGIM Refinances Eight Greystar Multifamily Properties for $465 Million",
+      "facts": "PGIM has provided a $465 million refinancing of an eight-property Greystar multifamily portfolio, according to Yield PRO. That's a big institutional takeout, and it's happening in a market where the financing picture is mixed."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Healthcare Realty Sells Bedford-Stuyvesant Medical Condos for $42 Million to a Housing Nonprofit-Linked Buyer",
+      "facts": "Healthcare Realty Trust has sold its medical office condominiums at 233 Nostrand Avenue in Bedford-Stuyvesant for $42 million, according to city records filed Friday. The two-condominium property went to an entity called Nostrand Corner Dekalb."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "1,006 Bushwick Apartments Could Lose Rent Stabilization Within Five Years as Tax Breaks Expire",
+      "facts": "Bushwick Daily reports that 1,006 apartments in Bushwick could lose rent stabilization within five years as landlords' tax breaks run out. That's a hard number on a long-running exposure for stabilized housing in the neighborhood."
+    },
+    {
+      "section": "Economy",
+      "title": "Cyberattack Hits Unemployment Systems in at Least 25 States, and Maryland Declares an Emergency",
+      "facts": "Maryland has declared a state of emergency after a cyberattack on its unemployment benefits system. It's one of at least 25 states now affected, and the number has grown as the attacks have come to light."
+    },
+    {
+      "section": "Economy",
+      "title": "Netflix Pays at Least $3.5 Billion for World Cup Rights, and Analysts Wonder About the Payoff",
+      "facts": "Netflix is reportedly writing a check for at least $3.5 billion, and what it's buying is the World Cup. According to reports, the streaming giant will pay that much for U.S."
+    },
+    {
+      "section": "Economy",
+      "title": "Regulator Finds Drivers Pay Up to 12p More Per Litre in Petrol \"Blackspots\"",
+      "facts": "Fill up in the wrong place and you could be paying as much as 12 pence more per litre. That's the finding from the competition regulator, which looked at petrol prices and found garages charging drivers more in what it calls \"blackspots.\" The pattern is straightforward."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Principal Financial Tumbles as a Cyber Incident Locks Workers Out of Their 401(k)s",
+      "facts": "Nine days. That's how long customers of Principal Financial have been locked out of their 401(k) accounts, as of Friday."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Nvidia Moves to Crack Down on Chip Diversion, and One Analyst Sees a \"Modest\" Revenue Hit",
+      "facts": "Nvidia is changing how it supplies its newest chips, and the goal is to stop chip diversion. The term generally refers to chips ending up somewhere other than where they were meant to go."
+    },
+    {
+      "section": "World News",
+      "title": "Billionaire Who Helped Topple Maduro Gets a Giant Oil Deal, and the U.S. Gets Access to Venezuela's Riches",
+      "facts": "Alejandro Betancourt made his fortune working with Venezuela's government. Then, according to The New York Times, he conspired against it."
+    },
+    {
+      "section": "World News",
+      "title": "Putin and Zelensky Signal Support for Trump-Backed Christmas and New Year Ceasefires",
+      "facts": "Both sides in the war in Ukraine are now saying yes, at least in principle, to a pause over the holidays. Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky each held a separate call with President Trump."
+    },
+    {
+      "section": "World News",
+      "title": "U.S. Chip Curbs and Tariffs Squeeze Southeast Asia, and Mexico Sees an Opening",
+      "facts": "Washington's push to limit China's reach is landing hard on Southeast Asia, and Mexico is watching closely. New U.S."
+    },
+    {
+      "section": "World News",
+      "title": "Five Killed in Israeli Attacks on Gaza as New Prime Minister Eisenkot Begins His Second Day",
+      "facts": "Gaza's violence did not pause for Israel's change of government. Five people were killed in Israeli attacks on the enclave, including a pregnant woman and her husband."
+    },
+    {
+      "section": "US News",
+      "title": "One Dead in Targeted Shooting at a Milwaukee Mosque",
+      "facts": "A shooting at a Wisconsin Islamic center on Friday left one person dead, and police say the attack targeted Muslims. Another person was injured."
+    },
+    {
+      "section": "US News",
+      "title": "Congress Hands the White House New Power Over the Copyright Office",
+      "facts": "Buried in what Congress has passed is a provision that puts the Copyright Office more firmly under the White House's influence. Republicans wrote it."
+    },
+    {
+      "section": "US News",
+      "title": "Abortion Rights Advocates Sense an Opening After Democratic Midterm Wins",
+      "facts": "Abortion rights supporters walked away from the midterms feeling emboldened. Democratic victories across the country have them looking at a list of goals they hope to pursue."
+    },
+    {
+      "section": "Sports",
+      "title": "USWNT Draws Sweden Again in Women's World Cup Group H",
+      "facts": "The United States and Sweden will meet at a Women's World Cup for a record seventh straight time. Friday's draw put them together in Group H for the 2027 tournament."
+    },
+    {
+      "section": "Sports",
+      "title": "Lions Lock Up Sam LaPorta With a $76 Million Extension",
+      "facts": "The Detroit Lions have ended the contract standoff with tight end Sam LaPorta. On Friday they signed him to a four-year extension worth $76 million."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Celtics Win the NBA Cup, and Tatum Wants No Banner for It",
+      "facts": "Jayson Tatum just helped win the Celtics an NBA Cup, and he doesn't want a banner hanging in the rafters to prove it. Tatum said the rafters at TD Garden are \"reserved for retired numbers and championships.\" He's opposed to raising a banner to commemorate the Cup title."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "NBA Expansion Vote Is Coming, and a Golden Knights Owner Is Out of the Race",
+      "facts": "The NBA's push to add teams just moved faster, and one bidder dropped out on the same day. Commissioner Adam Silver said Friday that the league's board of governors will meet next week to discuss the latest developments on possible expansion to Las Vegas and Seattle."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Idempotency Ledgers: Make Every Scheduled Task Safe to Run Twice",
+      "facts": "Sooner or later one of your scheduled tasks will run twice, and the only question is whether a tenant gets two late-notice emails when it does. The non-obvious fix is to stop relying on the agent to remember what it already did and move that memory into a ledger outside the model."
     }
   ]
 }
