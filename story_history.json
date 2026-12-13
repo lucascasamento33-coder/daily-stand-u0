@@ -1,111 +1,4 @@
 {
-  "2026-12-02": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Ten-Year Holds Above 5% While Refi Crunch Warnings Pile Up",
-      "facts": "A ten-year Treasury yield sitting above 5% is the number every multifamily owner with a maturity on the calendar is staring at. CNBC reports it's holding there as traders look ahead to jobs data."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Flatbush Collapse Fallout: DOB Halts Work at 36 Sites",
-      "facts": "Thirty-six construction sites are now stopped in the wake of the Flatbush collapse. The Department of Buildings investigated 167 projects tied to the fallout and temporarily shut down nearly a quarter of them."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Multi-Housing News Ranks October's Top Five NYC Multifamily Sales",
-      "facts": "Multi-Housing News has published its list of the top five NYC multifamily building sales for October 2026, the kind of monthly scorecard operators use to gauge where pricing really sits. The summary we have doesn't include the buyers, sellers, prices, or unit counts, so I'm not going to put numbers on any of it."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "421-a Tax Breaks Expire, Putting Rent Discounts at Risk",
-      "facts": "Bisnow is flagging a problem for owners of buildings that benefited from 421-a: as those tax breaks expire, the rent discounts attached to them are at risk. The headline doesn't give the building counts, timelines, or the specific mechanics, so treat this as an early flag."
-    },
-    {
-      "section": "Economy",
-      "title": "Warren Buffett Dies at 96",
-      "facts": "Warren Buffett has died at the age of 96, and the tributes started almost immediately. Former presidents Barack Obama and Bill Clinton were among those leading them."
-    },
-    {
-      "section": "Economy",
-      "title": "Nvidia's Huang Grilled for 12 Hours Over China Spy Scandal",
-      "facts": "Jensen Huang spent about twelve hours answering questions from lawmakers, and Republicans say they left unconvinced. They described the Nvidia CEO as evasive."
-    },
-    {
-      "section": "Economy",
-      "title": "White House Says Lutnick Will Testify Before Senate Banking Committee",
-      "facts": "The White House has reversed course. Commerce Secretary Howard Lutnick will appear before the Senate Banking Committee after all."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Executives Are Buying Their Own Stocks at a Three-Year High",
-      "facts": "Company insiders have been putting their own money on the line, and they did it more in November than at any point in three years. Executives bought shares in their own companies last month at the highest rate since 2023."
-    },
-    {
-      "section": "US Stocks",
-      "title": "The 2027 Risks Wall Street May Be Underpricing",
-      "facts": "One research firm thinks investors are getting too comfortable about 2027. Its warning is that markets are complacent about how much monetary tightening is coming, how sticky inflation could prove, and the potential for a sudden growth shock."
-    },
-    {
-      "section": "World News",
-      "title": "Pentagon Says China Tested a New Space-Based Weapon",
-      "facts": "The Pentagon says China has tested a new weapon in space. That's the claim, and it's the kind that gets attention in Washington, Beijing and well beyond."
-    },
-    {
-      "section": "World News",
-      "title": "Draft U.S. Arctic Strategy Would Push Allies to Spend More",
-      "facts": "A draft U.S. strategy for the Arctic would lean on America's allies to pay more for security in the far north."
-    },
-    {
-      "section": "World News",
-      "title": "Filipinos Watch Duterte's Trial With Sorrow, Anger and Cheer",
-      "facts": "In the Philippines, families who lost loved ones in Rodrigo Duterte's so-called war on drugs are watching a moment they've long waited for. The former president is now being tried in The Hague."
-    },
-    {
-      "section": "World News",
-      "title": "Winter Storm Exposes Gaza's Fragile Shelters",
-      "facts": "A winter storm has torn through Gaza's shelters, and at least 20,000 tents are flooded. Displaced Palestinians are facing a harsh winter with torn tarpaulins as their main protection against the rain and cold."
-    },
-    {
-      "section": "US News",
-      "title": "Emails Describe How a Corruption Probe of Tom Homan Was Shut Down",
-      "facts": "One of the emails cites \"resource limitations\" as the reason an investigation into a senior adviser to President Trump was stopped. That adviser is Tom Homan, the president's border czar."
-    },
-    {
-      "section": "US News",
-      "title": "U.S. Attorney Boutros Faces Misconduct Inquiry Over Failed 'Broadview Six' Case",
-      "facts": "U.S. Attorney Andrew Boutros is about to take the stand in front of a federal judge, and the subject is his own office's conduct."
-    },
-    {
-      "section": "US News",
-      "title": "Federal Election Commission Hasn't Met in 19 Months as 2028 Race Looms",
-      "facts": "The agency charged with policing federal campaign finance hasn't held a meeting in 19 months. That's the Federal Election Commission, and it now has a backlog of more than 300 cases."
-    },
-    {
-      "section": "Sports",
-      "title": "Baseball Locks Out Its Players as Salary Cap Fight Boils Over",
-      "facts": "The lockout is no longer a threat. It's here."
-    },
-    {
-      "section": "Sports",
-      "title": "USWNT Stunned by Jamaica in First-Ever Loss, Misses Concacaf W Final",
-      "facts": "Jamaica just did something no one had done before. The Jamaicans beat the United States women's national team 1-0 on Tuesday in Mansfield, Texas."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Haliburton Is Back, and the Pacers Notice Right Away",
-      "facts": "Tyrese Haliburton is back on the floor for the Pacers, and it clearly meant something to the whole building. He played for the first time since October 26 after sitting out with a strained hamstring."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Mavericks Reverse Course, Will Build New Arena in Downtown Dallas",
-      "facts": "The Mavericks have changed their minds about where they're going to play. The team reached a deal with the city of Dallas to build a new arena and entertainment complex in downtown Dallas, in an area near City Hall."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Claude on Your Wrist: Treat the Watch as a Voice Front Door to Your Mac Mini",
-      "facts": "Claude now has an Apple Watch app you can talk to, and the non-obvious play is to stop thinking of it as a tiny chatbot. Think of it as an intake valve for the 24/7 machine you already have running."
-    }
-  ],
   "2026-12-03": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1159,6 +1052,103 @@
       "section": "Claude & AI",
       "title": "Idempotency Ledgers: Make Every Scheduled Task Safe to Run Twice",
       "facts": "Sooner or later one of your scheduled tasks will run twice, and the only question is whether a tenant gets two late-notice emails when it does. The non-obvious fix is to stop relying on the agent to remember what it already did and move that memory into a ledger outside the model."
+    }
+  ],
+  "2026-12-13": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Apartment Loans Feel More Fed Pressure as Owners Test the Yield-to-Cap-Rate Link",
+      "facts": "The Fed's rate hike is now showing up in the apartment loan data. Multifamily Dive, citing CRED iQ, reports that the Fed is increasing pressure on more apartment loans."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Service-Disabled Veterans Win a 100% Property Tax Exemption in NYC",
+      "facts": "Staten Island elected officials say they've secured a 100% property tax exemption for service-disabled NYC veterans. The announcement came through the New York State Senate."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Luxury Towers Go Back to the Lender as Refinancing Costs Climb",
+      "facts": "A New York real estate dynasty has lost luxury towers to its lender, and Bloomberg says rising refinancing costs are the reason. The headline doesn't name the family, the lender, the properties, the price or the unit count, so I'll stay out of the specifics."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Mamdani's Fifth Avenue Redesign Adds a Protected Bike Lane and Keeps Two Bus Lanes",
+      "facts": "Mayor Zohran Mamdani on Thursday unveiled an updated plan for Fifth Avenue between Bryant Park and Central Park. The new version adds a protected bike lane and preserves two bus lanes."
+    },
+    {
+      "section": "Economy",
+      "title": "The Iran War's Price Tag: $2,340 per Household",
+      "facts": "That's $2,340 per family, the estimated cost of the Iran war to American households, according to a new analysis. The figure rests on inflation that people have felt at the gas pump, at the grocery store and just about everywhere else since the war began."
+    },
+    {
+      "section": "Economy",
+      "title": "Medicaid Work Rules Get a Grace Period in at Least 29 States",
+      "facts": "Millions of Americans on Medicaid get to keep their coverage for now, because many states are pressing pause on the new work requirements. At least 29 states and the District of Columbia will delay putting the requirements into effect."
+    },
+    {
+      "section": "Economy",
+      "title": "Ryanair and Jet2 Hit by Data Breach Affecting 575,000 Passengers",
+      "facts": "Roughly 575,000 airline passengers across Europe's budget carriers are now dealing with a data breach. Ryanair said about 500,000 passengers were affected."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Investors Who Rode Out a 30% Retirement Drop Offer a Lesson in Sell or Stay",
+      "facts": "A 30% drop in a retirement account is the kind of number that sends people straight for the sell button. A new MarketWatch piece looks at investors who didn't blink when their accounts fell that far."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Over 65? You Have Two Years Left to Use a Tax Break on a Roth Conversion",
+      "facts": "Two years. That's how long retirees over 65 have left on a tax break that bears on one of the biggest decisions in retirement planning: whether to convert to a Roth."
+    },
+    {
+      "section": "World News",
+      "title": "A Cuban Migrant Deported to Central Africa Says \"My World Fell Apart\"",
+      "facts": "A Cuban migrant says his world fell apart when the United States put him on a flight to the Central African Republic. That's a country he has no known ties to, on a continent far from the Caribbean island he came from."
+    },
+    {
+      "section": "World News",
+      "title": "Blasts at a Serbian Explosives Factory Kill 13 and Injure Nearly 1,800",
+      "facts": "Smoke is still rising from a TNT plant near Belgrade, where a series of huge explosions has killed 13 people. Nearly 1,800 others were hurt."
+    },
+    {
+      "section": "World News",
+      "title": "Canada and India Conclude a Trade Deal to Cut Tariffs on 95 Percent of Mutual Trade",
+      "facts": "Canada and India say they've finished negotiating a trade deal, and the numbers are big. Prime Minister Mark Carney of Canada called the agreement \"historic.\" He said it would cut or eliminate tariffs on 95 percent of trade between the two countries."
+    },
+    {
+      "section": "World News",
+      "title": "Thousands Rally Against Israel's New Government at Netanyahu's Call, as Others Rally in Support",
+      "facts": "Supporters of Benjamin Netanyahu clashed with police in Tel Aviv after he called on them to protest Israel's new government. Thousands turned out."
+    },
+    {
+      "section": "US News",
+      "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+      "facts": "A federal court has stepped into a fight over a public golf course in Washington. A judge has indefinitely blocked the Trump administration from closing the course."
+    },
+    {
+      "section": "Sports",
+      "title": "Man City and Chelsea Trade Blows in a 3-3 Draw, With VAR Back in the Spotlight",
+      "facts": "Five second-half goals, a disputed own goal and a late miss from Erling Haaland: Manchester City and Chelsea gave the Etihad everything in a 3-3 draw. Five of the six goals came after halftime, and both sides can take positives from a frenetic game."
+    },
+    {
+      "section": "Sports",
+      "title": "Oklahoma State's Drew Mestemaker Declares for the 2027 NFL Draft as the Favorite to Be QB1",
+      "facts": "The race for the top quarterback in the 2027 NFL draft just got a clear frontrunner. Oklahoma State quarterback Drew Mestemaker told ESPN he's declaring for the draft."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Kyrie Irving Has a Fractured Left Thumb, but the Mavericks Call Him Day-to-Day",
+      "facts": "Kyrie Irving has a fracture in his left thumb. Mavericks coach Dusty May announced the injury and said Irving is considered day-to-day."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Magic Rout the Sixers 118-100, but Franz Wagner Goes Down With an Ankle Sprain",
+      "facts": "Orlando got the win, but it may have come at a cost. Magic forward Franz Wagner sprained his left ankle in the third quarter of Saturday night's game against the Sixers and was ruled out for the rest of the night."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Chat and Code Are Reportedly Merging: Audit Which Parts of Your Mac Mini Setup Are Portable",
+      "facts": "TestingCatalog reports that Anthropic is preparing to merge Chat and Code in Claude. The headline doesn't say when, or what the merged surface looks like, so I won't guess at the details."
     }
   ]
 }
