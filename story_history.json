@@ -1,111 +1,4 @@
 {
-  "2026-12-03": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Fed Hikes Expected This Month and Again Early Next Year",
-      "facts": "Reuters reports the Federal Reserve is expected to raise interest rates this month and again early next year. For anyone holding floating-rate debt, that's a second leg of tightening already priced into the conversation."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Nearly 80,000 NYC Apartments Could Lose Rent Protections",
-      "facts": "The New York Post is reporting that nearly 80,000 New York City apartments could lose their rent protections, with tenants facing big rent hikes as a result. The headline doesn't spell out the mechanism, the timeline, or which buildings are affected, so treat the number as a flag, not a finished picture."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "JLL Arranges Long Island City Multifamily Refinancing",
-      "facts": "JLL has arranged a refinancing of about $19.3 million for a Long Island City multifamily property, according to Yield PRO and Multifamily & Affordable Housing Business. Yield PRO puts it at $19.25 million."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Citi Field Casino Clears Public Design Commission",
-      "facts": "The $8 billion casino complex that Mets owner Steve Cohen wants next to Citi Field just got a key approval. On Monday, the city's Public Design Commission voted 7-1 to approve the hotel and casino component of Metropolitan Park."
-    },
-    {
-      "section": "Economy",
-      "title": "Hiring Is Up and Immigration Is Down, and the Labor Market Is Feeling Both",
-      "facts": "Two forces are pulling on America's labor market at once, and they don't point in the same direction. More jobs are being created, while fewer immigrants are arriving to fill them."
-    },
-    {
-      "section": "Economy",
-      "title": "Lutnick Sets Dec. 17 Date for Closed-Door Senate Testimony on Nvidia",
-      "facts": "Here's what's new: Commerce Secretary Howard Lutnick now has a date. He's set to testify before a Senate committee on December 17, under oath but behind closed doors."
-    },
-    {
-      "section": "Economy",
-      "title": "UK Petrol Prices Post Biggest Monthly Drop on Record",
-      "facts": "Petrol prices in Britain fell by 16 pence in November, the largest monthly drop on record. For drivers, that's a welcome change at the pump after a rough stretch."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Salesforce Slides as Light Guidance Revives Growth Worries",
-      "facts": "Salesforce investors got the report they were bracing for, and they didn't like it. The stock is falling hard after the company's earnings, and the reason is the outlook rather than the past quarter."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Cybersecurity Stocks Jump and Bitcoin Slumps After Big Tech's Encryption Warning",
-      "facts": "A warning about encryption has split the market in two. Cybersecurity stocks jumped while bitcoin slumped, after Anthropic, Microsoft and OpenAI were among the companies saying organizations must strengthen their security now."
-    },
-    {
-      "section": "World News",
-      "title": "Russian Strikes Hit Kyiv's Opera House and a Shopping Centre as Air Defences Are Overwhelmed",
-      "facts": "Firefighters were nearly finished putting out the flames at Kyiv's drone-struck opera house when a second building nearby was gutted. The day wasn't over yet."
-    },
-    {
-      "section": "World News",
-      "title": "Record 15,754 Migrants Reach Spain's Canary Islands in a Single Month",
-      "facts": "Spain's interior ministry says 15,754 migrants reached the Canary Islands by boat from West Africa in November. That's a record."
-    },
-    {
-      "section": "World News",
-      "title": "Nepal Declares Thousands of Missing Dead After August Floods",
-      "facts": "Nepal has told thousands of families what many feared: their missing relatives are now officially dead. The government had previously listed more than 5,500 people as missing after the August floods."
-    },
-    {
-      "section": "World News",
-      "title": "Iran Looks to Regional Neighbours to Offset US Trade Restrictions",
-      "facts": "Iran is turning to its neighbours to cushion the blow of American economic pressure. Al Jazeera reports that Tehran is eyeing stronger economic ties through the ECO group, a regional bloc."
-    },
-    {
-      "section": "US News",
-      "title": "U.S. Manufacturing Shows Signs of a Rebound on the A.I. Build-Out",
-      "facts": "The artificial intelligence boom is doing something a lot of people didn't expect. It's pulling American factories out of a slump."
-    },
-    {
-      "section": "US News",
-      "title": "Tribal Leaders Say Permitting Bill Leaves Them Feeling Betrayed",
-      "facts": "\"We feel betrayed.\" That's how Native American leaders are describing their reaction to a bipartisan permitting bill in Congress. What stings most is who helped write it."
-    },
-    {
-      "section": "US News",
-      "title": "Telegram That Warned Washington of Pearl Harbor Attack Resurfaces After 85 Years",
-      "facts": "A piece of paper that carried the first warning of the Pearl Harbor attack to Washington has been found again, 85 years later. It's a telegram alerting Washington to the attack, and federal agents tracked it down."
-    },
-    {
-      "section": "Sports",
-      "title": "Baseball's Lockout Day One: Union Vows It Won't Be Bullied on a Salary Cap",
-      "facts": "Hours after MLB owners locked out the players, the head of the players' union came out swinging. The MLBPA leader said the union won't be bullied into accepting the owners' salary-cap proposal."
-    },
-    {
-      "section": "Sports",
-      "title": "Man United Lose a Third Straight League Game as Pochettino Posts Worst Start in 105 Years",
-      "facts": "Manchester United have now lost three league games in a row. That has given Mauricio Pochettino the worst start of any United manager in 105 years."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Suns Send Jalen Green to Pelicans for Dejounte Murray in Swap of Guards",
-      "facts": "Jalen Green is on the move, and so is Dejounte Murray. The Suns are trading Green to the Pelicans for Murray, according to sources who spoke to ESPN."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Doncic's 45-Point Triple-Double Writes a New Line in the NBA Record Book",
-      "facts": "Luka Doncic just did something no one in NBA history has done. He put up 45 points, with at least 10 rebounds, 10 assists and five steals, and the Lakers rallied to win."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Claude Agents on Bedrock: Use the Public Preview as a Second Runtime for Your Mac Mini Tasks",
-      "facts": "Your whole automation stack currently has one point of failure, and it's a Mac mini on a shelf. AWS just put Claude agents into Bedrock in public preview, and the non-obvious play is to treat that as a second runtime for your scheduled tasks, not a new toy."
-    }
-  ],
   "2026-12-04": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1149,6 +1042,113 @@
       "section": "Claude & AI",
       "title": "Chat and Code Are Reportedly Merging: Audit Which Parts of Your Mac Mini Setup Are Portable",
       "facts": "TestingCatalog reports that Anthropic is preparing to merge Chat and Code in Claude. The headline doesn't say when, or what the merged surface looks like, so I won't guess at the details."
+    }
+  ],
+  "2026-12-14": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "The 10-Year Is Brushing 4.90%, and the Curve Is the Flattest in Two Years",
+      "facts": "The 10-year Treasury yield is nearing 4.90%, and the gap between the 2-year and the 10-year has hit a two-year low, according to Hindustan Times. That's the rate picture sitting under every multifamily quote this week."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "REBNY's District-by-District Look at Housing Violations Puts Enforcement on the Map",
+      "facts": "City & State New York is asking which council districts carry the most housing violations, and it's pointing readers to REBNY for the answer. The headline doesn't say which districts top the list, how the violations were counted, or what period the data covers, so we'll hold off on specifics."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "TF Cornerstone and Brodsky Pay $190 Million to the Guttmans for Greenpoint Terminal's Second Phase",
+      "facts": "TF Cornerstone and the Brodsky Organization have paid the Guttman family's Pearl Realty Management $190 million for the land needed to build Phase 2 of Greenpoint Terminal in Brooklyn. The Real Deal's Sunday Summary flagged the deal."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "NYC Retail's Comeback Reaches Past Madison Avenue to the Mom-and-Pops",
+      "facts": "Upper Madison Avenue availability was 2.2 percent in the second quarter, the tightest in Manhattan, according to Cushman & Wakefield. JLL put availability across Manhattan's prime corridors at 11.4 percent in the third quarter, which the headline material describes as the lowest on record or near it, though the comparison is cut off, so we'll leave it there."
+    },
+    {
+      "section": "Economy",
+      "title": "Even the Triple-A Slice Gets Wiped Out in a Syracuse Mall Bond",
+      "facts": "On Wall Street, the triple-A slice of a bond is supposed to be the safest seat at the table. A struggling mall in Syracuse, New York, just showed that isn't guaranteed."
+    },
+    {
+      "section": "Economy",
+      "title": "Morgan Stanley's Wilson Sees Signs That Fed Hawkishness Has Peaked",
+      "facts": "Is the Federal Reserve's tough talk about to lose its edge? Morgan Stanley strategist Mike Wilson thinks he can already see signs that it is."
+    },
+    {
+      "section": "Economy",
+      "title": "BP Agrees a $3.6 Billion Deal to Leave the North Sea After 60 Years",
+      "facts": "BP is walking away from the North Sea after 60 years. The company has agreed a $3.6 billion deal to exit the region, ending a presence that dates back to the earliest days of oil and gas production in British waters."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Big Funds Step Back Ahead of a Record $7.7 Trillion Options Event",
+      "facts": "Large funds are backing away from U.S. stocks just as the market heads into a record $7.7 trillion options event."
+    },
+    {
+      "section": "US Stocks",
+      "title": "A Rare Nasdaq-100 Pattern Has Preceded a Sell-Off Every Time Since 1990",
+      "facts": "The Nasdaq-100 is flashing a pattern that has shown up in only four bear markets since 1990. According to the analysis, it has meant a sell-off 100% of the time."
+    },
+    {
+      "section": "World News",
+      "title": "Britain Sanctions a Russian Intelligence Cyber Unit Over a Summer Attack on Its Energy Sector",
+      "facts": "London has pointed the finger at Moscow for a cyberattack on Britain's energy sector, and it's backing the accusation with sanctions. The UK government says Russia carried out the attack this summer."
+    },
+    {
+      "section": "World News",
+      "title": "Israel's New Cabinet Approves a State Inquiry Into the October 7 Failures",
+      "facts": "Israel is finally going to investigate how its own authorities failed before the October 7, 2023 attack. The new cabinet has approved a state inquiry, and it's the first time the country will examine the failures that allowed the deadly Hamas-led assault to happen."
+    },
+    {
+      "section": "World News",
+      "title": "Quake in Northwest China's Gansu Province Kills More Than 60 as Rescuers Battle the Cold",
+      "facts": "The death toll from a earthquake in northwest China is above 60. Reports put it at 61 and at least 62."
+    },
+    {
+      "section": "World News",
+      "title": "More Than 50 Workers Feared Trapped After a Coal Mine Explosion in West Bengal",
+      "facts": "Rescuers in eastern India are racing the clock after an explosion at a coal mine in West Bengal. More than 50 workers are feared trapped underground."
+    },
+    {
+      "section": "US News",
+      "title": "World Leaders Converge on Doral for the G20 as Trump Enters His Lame-Duck Era",
+      "facts": "The world's major leaders arrive Monday for the annual Group of 20 meeting, and they're landing in the Miami area at a delicate moment for the host. President Trump is entering what's being described as his lame-duck era."
+    },
+    {
+      "section": "US News",
+      "title": "California's Supreme Court Weighs Newsom's Bid to Spare Hundreds on Death Row",
+      "facts": "Governor Gavin Newsom wants to make sure California never carries out the executions of 548 prisoners, and he can't do it alone. The state Supreme Court is now weighing his commutations."
+    },
+    {
+      "section": "US News",
+      "title": "Milwaukee Muslim Leaders Link Mosque Attack to Anti-Muslim Rhetoric",
+      "facts": "The man killed at a Milwaukee mosque on Friday was a volunteer guard. Now Muslim leaders in the city are using his death to call for a change in the country's political rhetoric."
+    },
+    {
+      "section": "Sports",
+      "title": "Man City Take Their Case to Appeal as Lord Pannick Says He's \"Confident\"",
+      "facts": "Manchester City's lawyer walked into court in London on Monday saying he was confident. Lord Pannick KC made the comment as the club's appeal began against the ruling that found them guilty of serious financial misconduct."
+    },
+    {
+      "section": "Sports",
+      "title": "Josh Allen Erases a 17-Point Hole in Green Bay as the Bills Steal One From the Packers",
+      "facts": "Josh Allen scored the winner with a one-yard run and 21 seconds left, capping one of the wildest comebacks of the NFL weekend. The Bills trailed the Packers by 17 points in the second half in Green Bay."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "De'Aaron Fox Joins the Spurs' Injury List With a Hamstring Strain",
+      "facts": "San Antonio just lost another guard to the trainer's room. De'Aaron Fox has a right hamstring strain, and according to sources he's expected to miss several weeks."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Luka Doncic Sits Out a Second Straight Game With a Calf Contusion",
+      "facts": "Luka Doncic won't play Monday night, and the Lakers are now without their star for a second game in a row. He'll miss the home game against the Pelicans with a right calf contusion."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Structured Outputs: Put the Reasoning Field Before the Verdict Field",
+      "facts": "A homeowner says he used Claude to cut his property tax bill by $1,400, according to Wccftech. The headline doesn't say how he did it, so I won't guess."
     }
   ]
 }
