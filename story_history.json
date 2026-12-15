@@ -1,111 +1,4 @@
 {
-  "2026-12-04": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Yields Ease Ahead of Jobs Data as Multifamily Delinquencies Climb",
-      "facts": "Treasury yields are moving lower this morning as investors wait on the jobs report, according to CNBC. The headline doesn't give levels."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Rent Freeze Expansion Gets a Number: About 5,000 More Households",
-      "facts": "The count on the rent freeze expansion is smaller than the early chatter. The Cool Down reports that about 5,000 more New York City households qualify now that the income cap has risen to $75,000."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Atlas Capital Pays $350 Million for Greenpoint's 16 Dupont Street",
-      "facts": "Atlas Capital has bought 16 Dupont Street in Brooklyn's Greenpoint from Rockefeller for $350 million, according to Commercial Observer. That's a big ticket for the neighborhood, and it puts Atlas Capital in the buyer's seat on one of the larger Brooklyn trades in the recent headlines."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Tech Tenants Drive Flatiron Leasing as The Team Expands Downtown",
-      "facts": "Tech companies made up 56% of leasing activity in the Madison Square and Union Square office submarket this year, according to a new Cushman & Wakefield report. The submarket takes in Midtown South's Flatiron District, NoMad and Union Square."
-    },
-    {
-      "section": "Economy",
-      "title": "Fed Poised for Second Hike of the Year Next Week as Trump Keeps Pushing for Lower Rates",
-      "facts": "The Federal Reserve meets next week for the last time in 2026, and it's expected to raise interest rates for the second time this year. The new detail is how comfortable the central bank looks doing it."
-    },
-    {
-      "section": "Economy",
-      "title": "OSHA Tells California to Skip a Quartz Countertop Ban",
-      "facts": "The Trump administration is weighing in on a product safety fight in California. OSHA, the federal workplace safety agency, has written to the state suggesting it not ban quartz countertops."
-    },
-    {
-      "section": "Economy",
-      "title": "OECD Lifts UK Growth Outlook but Warns Inflation Risks Linger",
-      "facts": "The OECD has upgraded its growth outlook for the United Kingdom, but the forecasters aren't popping champagne. The research organization says inflation risks remain."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Anthropic Gets a Fast Pass Into the Nasdaq-100",
-      "facts": "Anthropic has been public for only a few weeks, and it's already getting a spot in one of Wall Street's marquee indexes. The company is being fast-tracked into the Nasdaq-100."
-    },
-    {
-      "section": "US Stocks",
-      "title": "How Much of the S&P 500 Is Really One AI Bet?",
-      "facts": "Roughly four dollars out of every ten in the S&P 500 is riding directly on the artificial intelligence buildout. That's one estimate, and it's a sobering number for anyone with a 401(k)."
-    },
-    {
-      "section": "World News",
-      "title": "Edmundo Gonz\u00e1lez Returns to Venezuela",
-      "facts": "Edmundo Gonz\u00e1lez, the exiled opposition figure many see as the rightful winner of Venezuela's disputed 2024 presidential election, is back in the country. Nicol\u00e1s Maduro claimed that vote, and its result has been contested ever since."
-    },
-    {
-      "section": "World News",
-      "title": "Five Dead in Emergency at Russian Nuclear Research Centre",
-      "facts": "Five people are dead after what officials describe as a serious incident at a key research facility in the closed Russian town of Sarov. The facility is a nuclear centre."
-    },
-    {
-      "section": "World News",
-      "title": "Abby Choi's Ex-Husband and In-Laws Convicted of Her Murder",
-      "facts": "A court in Hong Kong has convicted the ex-husband and in-laws of influencer Abby Choi of her murder. The case shook the city, both because of how prominent Choi was and because of the violence of her death."
-    },
-    {
-      "section": "World News",
-      "title": "Iraq's Prime Minister Has Authority but Is Still Searching for Control",
-      "facts": "Iraq's prime minister, al-Zaidi, holds the formal powers of his office, but analysts say real control is another matter. Three forces are shaping his position: a fiscal crisis, backing from the judiciary, and pressure from the United States."
-    },
-    {
-      "section": "US News",
-      "title": "Trump's Super PAC Spends Nearly All of Its $471 Million and Has $3.5 Million Left",
-      "facts": "MAGA Inc., the super PAC backing President Trump, went into the midterms with a lot of money and came out with very little. New filings show the group spent $471 million on races that ended in losses."
-    },
-    {
-      "section": "US News",
-      "title": "Subpoena Points to Federal Scrutiny of Ilhan Omar's Husband and a Cannabis Venture",
-      "facts": "A federal subpoena has surfaced that suggests prosecutors are looking into the husband of Minnesota Democrat Ilhan Omar. The document shows investigators are scrutinizing a lawsuit involving her husband, Tim Mynett, and a cannabis venture."
-    },
-    {
-      "section": "US News",
-      "title": "A Childhood in a Car to the Chief Justice's Seat: Maggie Ellis Set to Lead Texas Supreme Court",
-      "facts": "Maggie Ellis lived out of a car as a child. Soon she'll lead the Texas Supreme Court."
-    },
-    {
-      "section": "Sports",
-      "title": "Chiefs Hold Off Rams 17-10 as Tucker Returns and Garrett's Hamstrings Raise Questions",
-      "facts": "Patrick Mahomes threw two interceptions on Thursday night, and the Kansas City Chiefs still beat the Rams 17-10. The defense and a fourth-quarter push got it done."
-    },
-    {
-      "section": "Sports",
-      "title": "Players' Union Launches Stipend Program It Says Can Last Through 2028",
-      "facts": "The MLB Players Association is putting money behind its lockout strategy. Sources say the union will pay players $225,000 if they opt in to a stipend program."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Kings Fire Doug Christie With the NBA's Worst Record at 2-19",
-      "facts": "Sacramento's season has fallen apart, and the coach is the first to go. Kings general manager Scott Perry fired head coach Doug Christie amid the team's NBA-worst start."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Klay Thompson Passes Ray Allen for Third on NBA's Career 3-Point List",
-      "facts": "Klay Thompson moved past a shooting legend Thursday night. The Heat's Thompson passed Ray Allen for third place on the NBA's all-time list of career 3-pointers made."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Honeytokens for Headless Agents: Plant Bait Your Mac Mini Should Never Touch",
-      "facts": "Anthropic just published a piece on containing AI agents with honeytokens. The pattern is worth stealing for your 12 scheduled tasks, because it works as a tripwire rather than a wall."
-    }
-  ],
   "2026-12-05": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1149,6 +1042,113 @@
       "section": "Claude & AI",
       "title": "Structured Outputs: Put the Reasoning Field Before the Verdict Field",
       "facts": "A homeowner says he used Claude to cut his property tax bill by $1,400, according to Wccftech. The headline doesn't say how he did it, so I won't guess."
+    }
+  ],
+  "2026-12-15": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "The 2027 Refinancing Gap Is Coming for Healthy Buildings, Too",
+      "facts": "Yahoo Finance has a warning for owners who figure a clean rent roll will carry them through: commercial real estate's 2027 refinancing gap is coming for healthy buildings too. The point is that the squeeze isn't limited to distressed paper."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Council Set to Vote on Three Bills Expanding Legionella Testing in Buildings",
+      "facts": "Three Legionella bills are headed for a City Council vote, and all three ramp up building testing requirements, according to The City Reporter. That's a compliance story every owner with building water systems should watch."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Milstein Hands Luxury Apartment Towers to UBS",
+      "facts": "We now have names for the luxury towers that went back to a lender. Bisnow reports that Milstein has transferred luxury apartment towers to UBS."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Rent-Stabilized Buildings Face a $55,000-Per-Unit Repair Gap",
+      "facts": "Yahoo Finance is putting a number on what stabilized owners already feel in the capital budget: a $55,000-per-unit repair gap. The headline doesn't say who produced the figure."
+    },
+    {
+      "section": "Economy",
+      "title": "Two Wall Street Giants Trim 2027 Targets as the Fed Clouds the Outlook",
+      "facts": "The year isn't over, and the 2027 forecasts are already getting marked down. JPMorgan and Jefferies have both cut their 2027 targets for the S&P 500."
+    },
+    {
+      "section": "Economy",
+      "title": "Buffett's Estate: 99% to Charity, $20 Million Apiece for His Children",
+      "facts": "Warren Buffett's three children will each inherit $20 million. That's less than 1% of his estimated wealth, and it's a good indication of how the rest is going."
+    },
+    {
+      "section": "Economy",
+      "title": "UK Paychecks Stop Beating Prices for the First Time in Over Three Years",
+      "facts": "For the first time in more than three years, pay growth in Britain has failed to outstrip rising prices. Growth in regular earnings slowed to 3.4% in the three months to October."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Tesla Gets a Premarket Lift After Europe Clears Its Assisted-Driving Software",
+      "facts": "Tesla shares got a boost in premarket trading Tuesday after the European Union voted to allow the company's assisted-driving software on the Continent. The vote is the reason for the move, and it opens a door that had been closed to Tesla in Europe."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Oracle's Earnings Beat Gives the AI Trade Something to Hold Onto",
+      "facts": "Oracle just gave nervous AI investors a reason to relax a little. Its second-quarter results beat expectations, and the part that stood out was how quickly the company is building data centers and bringing them online."
+    },
+    {
+      "section": "World News",
+      "title": "Venezuela Pardons More Than 1,000 People Detained Over Political Protests",
+      "facts": "A decree in Venezuela has pardoned more than 1,000 people who were detained over political protests. An advocacy group says the releases have already started."
+    },
+    {
+      "section": "World News",
+      "title": "Trump Says \"It Takes Two to Tango\" on Ukraine After Putin Addresses the G20",
+      "facts": "President Trump has a blunt message about ending the war in Ukraine: it takes two to tango. He said it at the G20 summit in Miami, after Russian President Vladimir Putin addressed the gathering."
+    },
+    {
+      "section": "World News",
+      "title": "U.S. Signs Trade Deals With Vietnam and India at the G20",
+      "facts": "The United States has signed trade agreements with both Vietnam and India on the sidelines of the G20 in Miami. President Trump says the deals will lower tariffs on American exports."
+    },
+    {
+      "section": "World News",
+      "title": "How Gadi Eisenkot Outmaneuvered Netanyahu to Become Israel's Prime Minister",
+      "facts": "Even Gadi Eisenkot thought the odds were against him. That was after a disappointing election result, when few expected the former military chief to end up leading Israel."
+    },
+    {
+      "section": "US News",
+      "title": "Data Centers Are Shaping Up as a Fault Line in the 2028 Democratic Primary",
+      "facts": "Opposition to data centers helped drive the conversation in this year's midterm elections, and the fight isn't over. Now the people who see the industry as an economic development boon are getting ready to answer back."
+    },
+    {
+      "section": "US News",
+      "title": "Trump's Research Funding Cuts Have Created Winners and Losers Among Universities",
+      "facts": "The Trump administration has slashed research funding at a wide set of universities. That's one half of the picture."
+    },
+    {
+      "section": "US News",
+      "title": "In St. Paul, Homeless Residents Go Into Hiding as the City's Last Large Encampment Is Swept",
+      "facts": "Officials in St. Paul, Minnesota, are sweeping the city's last large homeless encampment, and the people living there are asking a hard question: where do we go now?"
+    },
+    {
+      "section": "Sports",
+      "title": "Jaguars Beat Steelers and Near the AFC South Title, but Trevor Lawrence Is in the Concussion Protocol",
+      "facts": "Jacksonville won on Monday night, but the bigger question this morning is the health of its quarterback. Trevor Lawrence suffered a concussion in the win over the Steelers, and the Jaguars have placed him in the league's concussion protocol."
+    },
+    {
+      "section": "Sports",
+      "title": "Twelve House Democrats Press Manfred as the MLB Lockout Talks Stall",
+      "facts": "Members of Congress have now weighed in on baseball's lockout. Twelve Democratic members of the U.S."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Hawks Star Jalen Johnson Out at Least Two Weeks With a Sprained Left Ankle",
+      "facts": "Atlanta is about to find out how it plays without one of its stars. Hawks forward Jalen Johnson will miss at least the next 10 to 14 days with a left ankle sprain, the team announced Monday."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Spectrum SportsNet Says It Will Shut Down, Leaving the Lakers Without Their TV Partner",
+      "facts": "The Lakers' television home is going dark. Spectrum SportsNet told the franchise Monday that it will shut down its operation after this season, according to a network spokesperson who confirmed it to ESPN."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Claude's iPhone Widgets: Design the Glance Before You Build It",
+      "facts": "9to5Mac reports that Claude can now make custom iPhone Home Screen widgets. The headline doesn't say how a widget gets its data or how often it updates, so the first thing to do is test that, and everything else depends on the answer."
     }
   ]
 }
