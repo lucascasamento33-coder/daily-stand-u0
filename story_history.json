@@ -1,101 +1,4 @@
 {
-  "2026-12-06": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Nearly $250 Billion in Multifamily Loans Face a Refinancing Test",
-      "facts": "Nearly $250 billion in multifamily loans are heading into a refinancing test, according to Multifamily Executive. The headline doesn't break out loan vintages, maturity dates, or how much of that debt sits in New York City, so treat the figure as a sizing of the national problem rather than a local one."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Rent Freeze Court Tally: Two Wins in Three Challenges",
-      "facts": "The Real Deal's NY Dirt column is now scoring the legal fight over Mayor Mamdani's rent freeze, and the tally is two wins for the mayor out of three court challenges. The summary doesn't say what the third challenge was or how it came out, so that part is unresolved on our end."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Marcus & Millichap Sells Six-Building Brooklyn Multifamily Portfolio for $14.85 Million",
-      "facts": "Marcus & Millichap has closed a $14.85 million sale of a six-property multifamily portfolio in Brooklyn, according to Yield PRO. That works out to roughly $2.5 million per building on average."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "57,000 Rent-Stabilized Apartments Sit Empty Despite Heavy Demand",
-      "facts": "About 57,000 rent-stabilized apartments in New York City are sitting empty even though demand is described as sky-high, according to a Yahoo piece asking why. The summary we have doesn't lay out the explanation, so I won't guess at causes."
-    },
-    {
-      "section": "Economy",
-      "title": "Tax-Loss Harvesting: A $700,000 Question About a Popular Strategy",
-      "facts": "A reader with a $700,000 investment account has a decision to make. Their adviser wants them to sell their mutual funds and begin tax-loss harvesting."
-    },
-    {
-      "section": "Economy",
-      "title": "Anthropic Investor Warns of \"Human Extinction in the Next Few Years\" Without AI Controls",
-      "facts": "Billionaire Jaan Tallinn has issued a stark warning about artificial intelligence. He is an investor in Anthropic, and he told the BBC that if governments don't act, he expects \"human extinction in the next few years.\" His message was that AI has to be kept under human control."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Four \"Chokepoint\" Stocks for Investors Tired of AI Whiplash",
-      "facts": "If the swings in AI stocks have worn you out, one fund manager says there's another way to play the boom. The pitch is to buy the chokepoints."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Jensen Huang's Senate Appearance Left a Different Impression Than Expected",
-      "facts": "The most telling thing about Jensen Huang's trip to the Senate may not have been anything he said. A new column argues the answers weren't the revealing part."
-    },
-    {
-      "section": "World News",
-      "title": "Canada Crowned CONCACAF Women's Champions With 3-1 Win Over Jamaica",
-      "facts": "Canada's women are the new champions of CONCACAF, the governing body for soccer in North and Central America and the Caribbean. They beat Jamaica 3-1 in the final."
-    },
-    {
-      "section": "World News",
-      "title": "MI6 Chief Warns That Merging Conflicts Are Getting Harder to End",
-      "facts": "The head of Britain's foreign intelligence service says the world could be in for some difficult times. In a warning, the chief of MI6 said global conflicts are merging, and that this is making them harder to bring to a close."
-    },
-    {
-      "section": "World News",
-      "title": "Thousands Gather at Bondi Beach One Year After Hanukkah Mass Shooting",
-      "facts": "Thousands of people are gathering at Bondi Beach in Sydney to mark one year since a deadly mass shooting at a Hanukkah celebration. The crowds came to the same stretch of sand that became the scene of the attack."
-    },
-    {
-      "section": "World News",
-      "title": "Israel Says Strike Killed Hamas Military Chief Nafez Sabih",
-      "facts": "The Israeli military says it has killed the man who led Hamas's armed wing. In a statement, the IDF said an overnight strike in Gaza killed Nafez Sabih, the head of Hamas's military wing."
-    },
-    {
-      "section": "US News",
-      "title": "Chuck Schumer Says He'll Retire in 2028",
-      "facts": "Chuck Schumer has set an end date for a career that has run nearly half a century. The New York Democrat says he will retire in 2028."
-    },
-    {
-      "section": "US News",
-      "title": "CIA Director Confirms Alice Huang's Ties to Chinese Intelligence",
-      "facts": "The head of the CIA has now weighed in on a case that mixes spycraft with the race over artificial intelligence. Director John Ratcliffe broadly confirmed Alice Huang's ties to Chinese intelligence."
-    },
-    {
-      "section": "Sports",
-      "title": "Pochettino Gets His First United Win, but Fan Protests Overshadow the Day",
-      "facts": "Mauricio Pochettino finally has a win as Manchester United manager. It came with a lot of noise around it."
-    },
-    {
-      "section": "Sports",
-      "title": "Seiya Suzuki's Padres Contract Won't Be Fully Paid Until 2050",
-      "facts": "Seiya Suzuki will still be collecting checks from the San Diego Padres in December 2050, when he's 56 years old. That's one of the details in his new five-year, $110 million contract."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Warriors Expect Stephen Curry Back Monday After Nine-Game Absence",
-      "facts": "Stephen Curry's return now has a date. The Warriors expect their guard back on the floor Monday night against the Pelicans in New Orleans, sources told ESPN's Shams Charania."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Tatum Calls 27-Point Night a \"Big Step\" in Return From Achilles Tear",
-      "facts": "Jayson Tatum is still early in his recovery from an Achilles tear, and he just put up one of his most encouraging performances yet. He scored an efficient 27 points as Boston beat Detroit in the NBA Cup."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Prompt Caching Gaps: Schedule Your Mac Mini Tasks Around the Cache Clock",
-      "facts": "The New Stack reports that your coffee breaks could be driving up your Claude API bill, and Anthropic has explained why. The headline doesn't give the mechanics, so check the current caching docs for exact lifetimes."
-    }
-  ],
   "2026-12-07": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1154,6 +1057,113 @@
       "section": "Claude & AI",
       "title": "Claude Code Hooks: Use a Stop Hook as a Completion Gate for Headless Runs",
       "facts": "Most people use hooks as a fence, with a PreToolUse hook that blocks dangerous commands. The pattern worth stealing for your Mac mini is the Stop hook as a completion gate, with a PreToolUse hook as the safety rail."
+    }
+  ],
+  "2026-12-17": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Where Rates Stand: A Hiking Fed Meets a Call to Underwrite Wider",
+      "facts": "Start with the rate backdrop, because it's the context for every multifamily quote right now. The Fed raised rates this month and signaled more to come."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Landlords Take the Rent Freeze Fight to a Higher Court",
+      "facts": "Landlords aren't letting the rent freeze challenge die. The New York Times, The Real Deal and Crain's all report that landlords are moving to revive their lawsuit against Mayor Zohran Mamdani's freeze by taking it up on appeal."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "FedEx Pays $317 Million to Own Its Hell's Kitchen Distribution Center",
+      "facts": "FedEx just bought the building it operates from, paying $317.1 million for its distribution center on Manhattan's far West Side. City records made public Wednesday show Federal Express Corporation acquired Unit 1 at 660 12th Avenue from TF Cornerstone."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Mamdani Says Property Tax Reform Proposals Are Coming in 2027",
+      "facts": "For anyone who owns buildings in this city, property tax is the line item that doesn't go away, and Mayor Zohran Mamdani says proposals to reform it are on deck for 2027. That's according to Crain's New York Business."
+    },
+    {
+      "section": "Economy",
+      "title": "A $21 Billion Hedge Fund Founder Says Bond Buyers Aren't Being Paid for the Risk",
+      "facts": "Bond investors are taking on far more risk than they're being compensated for. That's the warning from the founder of a hedge fund managing $21 billion."
+    },
+    {
+      "section": "Economy",
+      "title": "JPMorgan: Markets Are Pricing Nearly Double the Recession Risk Economists See",
+      "facts": "Wall Street's economists and Wall Street's markets disagree about how likely a recession is, and the gap is wide. JPMorgan strategists led by Nikolaos Panigirtzoglou say markets are pricing in almost double the recession risk that economists see."
+    },
+    {
+      "section": "Economy",
+      "title": "Xi Brushes Off G20 Criticism of China's Cheap Exports and Casts Himself as a Free Trade Champion",
+      "facts": "Chinese President Xi Jinping faced another round of criticism of his country's economic model at the Group of 20 summit. He brushed it off, and he presented himself as an evangelist for free trade."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Amazon's Jassy Sees a $1 Trillion AWS, but Wants Investors to Swallow a $220 Billion Bill First",
+      "facts": "Andy Jassy is talking about a trillion-dollar future for Amazon, and he's attaching a very large price tag to it. The Amazon chief executive says AWS, the company's cloud business, and its retail business could each deliver annual revenue of $1 trillion."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Schwab's Thinkorswim Goes Down, and Options Traders Say They Were \"Flying Blind\"",
+      "facts": "\"We were basically flying blind.\" That's how one Schwab customer described an outage that hit Thinkorswim, the company's popular desktop trading platform. The people complaining loudest are options traders, who favor the platform and say the outage made it hard to manage their positions."
+    },
+    {
+      "section": "World News",
+      "title": "Ebola Creeps Toward Kinshasa, a City of 17 Million",
+      "facts": "Health officials are in a race against a virus, and right now the virus appears to be ahead. Ebola is moving along the Congo River toward Kinshasa, a city of about 17 million people."
+    },
+    {
+      "section": "World News",
+      "title": "Zelensky Calls Trump's Claim That Ukraine Doesn't Want Peace \"Nonsense\"",
+      "facts": "Volodymyr Zelensky has accused Donald Trump of taking Russia's side. The Ukrainian president was responding to remarks Trump made at the G20 summit in Miami, where Trump said Ukraine doesn't want a peace deal."
+    },
+    {
+      "section": "World News",
+      "title": "Philippine Senate Removes Vice President Sara Duterte and Bars Her From Politics",
+      "facts": "Sara Duterte's path to the presidency may have just closed. The Philippine Senate sitting as an impeachment court has convicted the 48-year-old vice president of amassing unexplained wealth."
+    },
+    {
+      "section": "World News",
+      "title": "Israeli Artillery Kills Four UN Peacekeepers in Southern Syria",
+      "facts": "Four United Nations peacekeepers are dead after Israeli artillery hit their position in southern Syria. The UN agency says the four were Nepalese."
+    },
+    {
+      "section": "US News",
+      "title": "Trump Vetoes Epstein Files Bill Minutes Before It Would Have Become Law",
+      "facts": "Minutes. That's how close the Epstein files bill came to becoming law before President Trump vetoed it."
+    },
+    {
+      "section": "US News",
+      "title": "Inside Nvidia's Influence Campaign and the Export Rules It Helped Reshape",
+      "facts": "The scandal around Nvidia chief Jensen Huang has a personal side, but a new account says it's only part of the story. The personal side is his affair with a woman linked to Chinese intelligence."
+    },
+    {
+      "section": "US News",
+      "title": "Congress Clears Full Retirement Pay for Combat-Injured Veterans After Bitter Funding Fight",
+      "facts": "Combat-injured veterans are one step closer to receiving their full retirement pay. The House has passed legislation to deliver it, and that clears the bill through Congress."
+    },
+    {
+      "section": "Sports",
+      "title": "Turner and M\u00fcller Set the Stage for MLS Cup",
+      "facts": "Matt Turner says he's heading into MLS Cup with a chip on his shoulder, and he's putting it at \"100%.\" The New England Revolution goalkeeper is still stinging from not playing for the United States at the World Cup. Now he gets a championship game to answer that disappointment."
+    },
+    {
+      "section": "Sports",
+      "title": "Dodgers Owner Mark Walter Told Two of His Companies Are Out of Federal Probe",
+      "facts": "Two of Mark Walter's companies are no longer under federal investigation. That's the word the Dodgers owner has received, and it's a notable turn in a probe that has hung over him."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Nuggets Send Aaron Gordon to the Clippers in a Five-Player Swap",
+      "facts": "Aaron Gordon is on the move. According to sources, the Nuggets are trading him to the Clippers."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "NBA Poised to Award Las Vegas and Seattle Expansion Teams",
+      "facts": "The NBA's expansion map is coming into focus. Sources told ESPN that the league is expected to award its Las Vegas team to Walmart heiress Nancy Walton Laurie and her husband."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Sign in with Claude: Treat It as Identity Only, and Keep Authorization in Your Own Table",
+      "facts": "The Next Web reports that Anthropic launched Sign in with Claude, and that it won't share your plan. That second detail is the one to build around."
     }
   ]
 }
