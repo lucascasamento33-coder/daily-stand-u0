@@ -1,111 +1,4 @@
 {
-  "2026-12-07": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Trump Wants a \"Giant\" Rate Cut While the Market Prices Hikes",
-      "facts": "Donald Trump is publicly urging the Federal Reserve to approve a \"giant\" interest-rate cut, and he's doing it just ahead of this week's Fed meeting. Al Jazeera and UPI both carried the call."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Cato Takes Aim at Mamdani's Rent Control Argument",
-      "facts": "The Cato Institute has published a new piece titled \"Mamdani's Rent Control Fairy Tale Is Bad News for New York \u2014 But He Keeps Telling It.\" It's an opinion piece from a think tank, and it argues against the mayor's rent stabilization message. The policy side of the story is still moving."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Sky Equity Lands $360 Million Construction Loan for 356 Fulton Street",
-      "facts": "Sky Equity Group has secured a $360 million construction loan for 356 Fulton Street in Downtown Brooklyn, according to Yield PRO. That's a big ticket for a single Downtown Brooklyn site, and it sits near the top of the construction financings we've seen in recent weeks."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Integritas Capital Lends $54 Million on a Brooklyn Multifamily Tower",
-      "facts": "Integritas Capital has lent $54 million on a Brooklyn multifamily tower, Commercial Observer reports. It's a more modest financing than the $360 million Fulton Street construction loan, and it shows a different part of the capital stack at work."
-    },
-    {
-      "section": "Economy",
-      "title": "Warsh's Silence Leaves the Fed's 2027 Path an Open Question",
-      "facts": "Federal Reserve Chairman Kevin Warsh is about to oversee another rate hike, and almost nobody outside the central bank knows how many more he wants. That's the new wrinkle heading into this week's meeting."
-    },
-    {
-      "section": "Economy",
-      "title": "Can AI Cut Through the Red Tape Slowing Home Construction?",
-      "facts": "A new crop of companies is betting that artificial intelligence can speed up the construction of American homes. The pitch is aimed less at hammers and nails than at paperwork."
-    },
-    {
-      "section": "Economy",
-      "title": "Budget Airline Collapses Could Mean Higher Fares for Everyone",
-      "facts": "If more budget airlines go under, flying is going to get more expensive, and that's the warning now being sounded. Airlines are struggling with a deep and sustained rise in fuel costs, triggered by the conflict in the Middle East."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Goldman Sachs Sees $1 Trillion Buyback Years Becoming the Norm",
-      "facts": "Goldman Sachs says a trillion dollars in share buybacks a year could become routine for the S&P 500. That's the bank's view, and it comes with a twist for anyone chasing the artificial intelligence boom."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Bernstein Warns Micron's Memory-Chip Edge Could Flip Into a Weakness",
-      "facts": "Micron Technology's stock is set to fall after an analyst at Bernstein warned that the company's biggest advantage could turn into a problem. The issue is Micron's relatively high exposure to conventional dynamic random-access memory, known as DRAM."
-    },
-    {
-      "section": "World News",
-      "title": "Eisenkot Forms an \"Emergency Government\" to Replace Netanyahu, but a Confidence Vote Awaits",
-      "facts": "Gadi Eisenkot says he now has a government. Last time we reported that he'd struck coalition deals, and the new development is that he has formed what he calls an \"emergency government.\" The former military chief says he had no choice but to do it this way."
-    },
-    {
-      "section": "World News",
-      "title": "Zelensky Tells Britain Russia \"Hates You\" and Warns of Financial-Market Attacks",
-      "facts": "Ukraine's president has told Britain to expect more trouble from Moscow, and he used blunt language to say it. During a visit to the UK, Volodymyr Zelensky said Russia \"hates you.\" He warned that Russia will step up its hybrid attacks."
-    },
-    {
-      "section": "World News",
-      "title": "U.S. Says Fighter Jet Downed Near Hormuz Was Hit by Friendly Fire",
-      "facts": "The F-16 that went down near the Strait of Hormuz wasn't shot down by an enemy. The U.S."
-    },
-    {
-      "section": "World News",
-      "title": "India's Women's Quota Promises a Third of Parliament's Seats, but Inequality Is the Bigger Test",
-      "facts": "India now has a law that promises women one-third of the seats in Parliament. That's a sweeping change, and it follows the bills Prime Minister Narendra Modi's government pushed through the lower house, which we covered earlier."
-    },
-    {
-      "section": "US News",
-      "title": "Supreme Court Weighs Parental Rights Against State Policy on Trans Minors",
-      "facts": "The Supreme Court is hearing a case that pits parents' rights against a state's rules on children who leave home. A group of parents objects to Washington State's family notification policies."
-    },
-    {
-      "section": "US News",
-      "title": "TikTok's $300 Million Settlement Helped Pay for Trump's D.C. Projects",
-      "facts": "Money that defendants paid to settle federal lawsuits is now helping to remake the nation's capital. That includes $300 million from TikTok."
-    },
-    {
-      "section": "US News",
-      "title": "Beshear and Pritzker Clash as the 2028 Democratic Fight Begins",
-      "facts": "The 2028 presidential race is still years away, but two Democrats who could run have already started trading shots. Beshear and Pritzker clashed at a meeting of Democratic governors."
-    },
-    {
-      "section": "Sports",
-      "title": "Bochy and Baker Unanimously Voted Into Baseball's Hall of Fame",
-      "facts": "Two of the game's best-known managers are headed to Cooperstown, and not one voter held out. Bruce Bochy and Dusty Baker were elected to the Baseball Hall of Fame on Sunday by the contemporary era committee."
-    },
-    {
-      "section": "Sports",
-      "title": "Premier League Releases 958-Page Man City Report, and Roberto Mancini Wants No Part of It",
-      "facts": "The Premier League has now put its full case against Manchester City on the record, all 958 pages of it. On Sunday, the league released the complete report on the case that ended with City being found guilty of hundreds of financial charges."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Jontay Porter Says He Wagered $500 Million and the NBA Knew",
-      "facts": "Former NBA player Jontay Porter says he bet roughly $500 million over three years. That's the figure he gave \"60 Minutes\" in an interview that aired Sunday."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Doncic Plays Through a Calf Contusion and Steers the Lakers Past the Thunder",
-      "facts": "Luka Doncic limped through the finish, but he still had the ball in his hands when it counted. Playing through a right calf contusion on Sunday, he scored 27 points and made a key defensive stop."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Claude Code's Self-Written Bug Reports: Audit Your Headless Token Overhead Before It Bills You",
-      "facts": "Notebookcheck reports that Claude Code spends your tokens writing bug reports about itself, and that it's on by default. The headline doesn't give the setting name or the size of the spend, so check the current release notes and settings docs for the opt-out instead of trusting anyone's guess, including mine."
-    }
-  ],
   "2026-12-08": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1164,6 +1057,113 @@
       "section": "Claude & AI",
       "title": "Sign in with Claude: Treat It as Identity Only, and Keep Authorization in Your Own Table",
       "facts": "The Next Web reports that Anthropic launched Sign in with Claude, and that it won't share your plan. That second detail is the one to build around."
+    }
+  ],
+  "2026-12-18": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Forbes Calls 2027 the Debt Test for Rent-Stabilized Housing",
+      "facts": "Forbes is calling 2027 the debt test for New York City's rent-stabilized housing, and the rate backdrop explains why. There's no fresh rate print in today's headlines, so here's where things stand."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Council Passes Bills Tightening Cooling Tower Cleaning After Legionnaires' Outbreaks",
+      "facts": "The Legionella bills we flagged earlier this week have now cleared the City Council. Crain's New York Business reports that the Council passed bills to increase cooling tower cleaning in the wake of Legionnaires' outbreaks."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "A $29.25 Million Brooklyn Multifamily Sale and a $17.5 Million JLL Acquisition Loan",
+      "facts": "Two Brooklyn multifamily headlines point to the same thing: buyers are still transacting, and lenders are still funding them. CoStar reports that a Brooklyn multifamily building sold for $29.25 million."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "222 Broadway's Office-to-Resi Conversion Opens a Lottery for 197 Apartments",
+      "facts": "The former Bank of America, Santander, and American Express building at 222 Broadway is now a residential tower with a housing lottery open. According to 6sqft, the lottery launched this week for 197 mixed-income apartments at the 32-story building, now called Wrey."
+    },
+    {
+      "section": "Economy",
+      "title": "Senators Press Lutnick on Nvidia, Chips and China",
+      "facts": "Commerce Secretary Howard Lutnick spent Thursday under hard questioning from senators about Nvidia and the technology sales his department oversees. The hearing is the moment we flagged earlier this week, when he was due to face the Senate with the Nvidia China controversy hanging over him."
+    },
+    {
+      "section": "Economy",
+      "title": "The \"Leading Indicator of Leading Indicators\" Is Flashing Red on Profits",
+      "facts": "A team of quantitative analysts says a gauge they call the \"leading indicator of leading indicators\" is warning that profit growth could weaken next year. The name is a mouthful, but the idea is simple."
+    },
+    {
+      "section": "Economy",
+      "title": "Bank of Japan Hikes Again, Ending the Year With Its Most Increases Since 1989",
+      "facts": "Japan's central bank has raised interest rates for the third time this year, which makes 2026 the year with the most hikes since 1989. The Bank of Japan says it's grappling with how to control inflation."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Micron Beats on Its Outlook, but Wall Street Wanted More",
+      "facts": "Micron's stock is falling after earnings, and the drop is dragging on the broader AI trade. The memory-chip giant's report on Thursday didn't calm the fear hanging over it, which is that the memory boom may be peaking."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Nike's Turnaround Tests Wall Street's Patience as Revenue Drops Again",
+      "facts": "Nike is asking investors to wait, and the wait is getting long. The company's turnaround is taking years to show up, and its latest results brought another drop in revenue."
+    },
+    {
+      "section": "World News",
+      "title": "Firefighters Started the Chilean Wildfire That Killed 138 People, and Police Still Want to Know Why",
+      "facts": "The people whose job was to stop the fire are the ones who started it. That's what investigators in Chile have found about a wildfire that killed 138 people two years ago."
+    },
+    {
+      "section": "World News",
+      "title": "Ukraine Hits the Kerch Bridge Again as Russia Reports Intercepting 341 Drones",
+      "facts": "The bridge that links Russia to Crimea has been hit again. A Moscow-installed official says Ukraine struck the Russian bridge to Crimea, and train services were temporarily suspended afterward."
+    },
+    {
+      "section": "World News",
+      "title": "Japan Plans Record $410 Billion in Military Spending as It Eyes China",
+      "facts": "Japan is about to spend more on its military than it ever has. Prime Minister Sanae Takaichi said the government would increase military spending by 54 percent, bringing the total to a record $410 billion."
+    },
+    {
+      "section": "World News",
+      "title": "Nightly Clashes in Beirut Test Whether Hezbollah Still Calls the Shots",
+      "facts": "Beirut is being brought to a halt at night, and the question is who's behind it. Hezbollah is described as being in its weakest position in a generation."
+    },
+    {
+      "section": "US News",
+      "title": "Medical Arbitrators Approve $73,610 for Reading an Ankle X-Ray",
+      "facts": "A health care provider won $73,610 for reading a single ankle X-ray. Another won $263 million for one emergency room visit."
+    },
+    {
+      "section": "US News",
+      "title": "House Democrats Say $1.4 Billion in Homeland Security Contracts Went to a Noem Supporter's Firms",
+      "facts": "House Democrats say a whistle-blower has handed them evidence that $1.4 billion in Department of Homeland Security money was steered to companies owned by a supporter of Kristi Noem. The Democrats describe what they say they've learned as favoritism and incompetence."
+    },
+    {
+      "section": "US News",
+      "title": "Tighter Visa Rules and a Near-End to Asylum Slow U.S. Population Growth",
+      "facts": "America's population is growing more slowly, and a New York Times analysis points to the immigration policies of the Trump administration as a reason. The administration has dramatically limited legal immigration."
+    },
+    {
+      "section": "Sports",
+      "title": "Netflix Wins U.S. Streaming Rights to the 2030 and 2034 World Cups",
+      "facts": "Netflix is getting into the World Cup business. FIFA officially announced Thursday that the streaming service has won the U.S."
+    },
+    {
+      "section": "Sports",
+      "title": "49ers Win Seventh Straight but Lose Mike Evans and Deebo Samuel to Injuries",
+      "facts": "San Francisco is rolling toward the top of the NFC, but it may have paid a price for it. The 49ers beat the Chargers on Thursday night for their seventh straight victory, riding a hot start and an offense that kept humming."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Raptors Lose Kawhi Leonard for at Least Two Months After Knee Procedure",
+      "facts": "Kawhi Leonard is going to be out for a while. The Raptors announced Thursday that their star underwent an arthroscopic procedure on his left knee and will miss at least two months."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Joel Embiid Scores 30 and Shuts Down Trade Talk: \"I'm Not Getting Traded\"",
+      "facts": "Joel Embiid had a message for anyone speculating about his future: \"I'm not getting traded.\" The Sixers star said it after Thursday night's 111-108 win over the Mavericks, a game in which he scored 30 points. He was responding to reports that he might be moved."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Quick Write Dictation: Speak Messy, Let a Skill Clean It Up",
+      "facts": "Claude can now dictate text into other apps and websites, not just its own window. The Verge reports it, Reuters says it's a desktop dictation tool with expanded language support, and SiliconANGLE calls the feature Quick Write."
     }
   ]
 }
