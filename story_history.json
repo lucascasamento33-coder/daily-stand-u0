@@ -1,111 +1,4 @@
 {
-  "2026-12-08": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Multifamily Distress Hits 13-Year Highs as a Bank Failure Puts the $1.8 Trillion Apartment Debt Market in Focus",
-      "facts": "Bank-held multifamily loans are now showing their worst distress in 13 years, according to Scotsman Guide. That lands on top of the United Fidelity Bank collapse, which citybiz says highlights growing risks in the $1.8 trillion apartment debt market."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Rent-Stabilized Landlords Boost Lobbying Spending by 45%",
-      "facts": "Landlords of rent-stabilized housing are spending a lot more money trying to be heard in government. The Real Deal reports their lobbying spending is up 45%."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Brooklyn and Bronx Multifamily Trades Keep Moving, Led by a $30 Million CBRE Sale",
-      "facts": "Brokers are still clearing multifamily trades across the outer boroughs. CBRE brokered a $30 million sale of a Brooklyn apartment building, according to REBusinessOnline."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "SL Green and Mori Secure a Second Madison Avenue Site for a 1,300-Foot Office Supertall",
-      "facts": "SL Green and Mori Building Co. have bought 350 Madison Avenue from Aby Rosen's RFR Holdings."
-    },
-    {
-      "section": "Economy",
-      "title": "Even With a Degree, More Workers Are Slipping Behind",
-      "facts": "A college diploma was supposed to be the ticket to a comfortable life, and for a growing number of graduates, that promise is wearing thin. An analysis of census data shows that the good life has become harder to reach for more college-educated Americans."
-    },
-    {
-      "section": "Economy",
-      "title": "Budget Cuts Force Housing Finance Regulator to Drop 150 Mortgage Fraud Probes",
-      "facts": "The agency that oversees much of the American mortgage system has stopped about 150 fraud investigations because of money. According to the inspector general of the Federal Housing Finance Agency, budget cuts ordered by the agency's director, Bill Pulte, have caused a pullback in mortgage fraud investigations."
-    },
-    {
-      "section": "Economy",
-      "title": "India to Release Bulk Whisky Stuck in Tariff Dispute",
-      "facts": "Shipments of bulk whisky that have been held up in a trade dispute are about to start moving in India. The government is set to release the whisky, which had been caught in a row over how it should be taxed."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Wall Street Opens Its Overnight Session as December Starts Rough",
-      "facts": "U.S. stocks fell again on Monday, extending a tough start to December for investors."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Apple Earns a \"Super\" Staple Label by Skipping the AI Spending Race",
-      "facts": "While much of Big Tech pours money into artificial intelligence, one analyst says Apple has become something different: a \"super\" staple in your portfolio. A staple is a stock investors lean on for steadiness, the kind of holding that's supposed to be there when other parts of the market get jumpy."
-    },
-    {
-      "section": "World News",
-      "title": "Pentagon Readies Troop Withdrawals From Europe and an Aid Halt for Ukraine if Government Shuts Down",
-      "facts": "A budget deadline in Washington is now tied to the security of Europe. The Pentagon is preparing to pull U.S."
-    },
-    {
-      "section": "World News",
-      "title": "Germany's AfD Comes One Vote Short in Saxony-Anhalt, and a Second Ballot Follows",
-      "facts": "A single vote separated Germany's far-right Alternative for Germany from the premiership of an entire state. In the first ballot in Saxony-Anhalt, in the east, the party's candidate, 36-year-old Ulrich Siegmund, won 41 votes."
-    },
-    {
-      "section": "World News",
-      "title": "Australian Man, 40, Arrested in Sydney Over Alleged Dossiers for China's Spy Agency",
-      "facts": "Police in Sydney say a 40-year-old man spent time building files on people China might want to watch. He has been arrested on suspicion of collecting information for China."
-    },
-    {
-      "section": "World News",
-      "title": "Two Years After Assad, Syrians Weigh a More Stable Country Against a Harder Life",
-      "facts": "Two years after the fall of the Assads, hope in Syria has given way to something more sober. The country may be more stable and more secure than it was."
-    },
-    {
-      "section": "US News",
-      "title": "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year",
-      "facts": "Fourteen sailors on Navy aircraft carriers have died by suicide this year, and another 124 have attempted it. Those numbers come from the acting Navy secretary, in a disclosure to a Democratic senator."
-    },
-    {
-      "section": "US News",
-      "title": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
-      "facts": "The Supreme Court has agreed to decide how far a state can go in policing its own voter rolls. The case comes from Arizona."
-    },
-    {
-      "section": "US News",
-      "title": "ICE Seeks Custody of Man Arrested in Minnesota Police Chief's Death",
-      "facts": "Federal immigration officials want custody of the man arrested in the death of a Minnesota police chief. ICE says he is from Mexico and is in the United States illegally."
-    },
-    {
-      "section": "Sports",
-      "title": "Jury Finds Guardians Closer Emmanuel Clase Guilty of Rigging Pitches",
-      "facts": "A federal jury has convicted one of baseball's most prominent relievers of fixing pitches for gamblers. On Monday, the jury found Cleveland Guardians closer Emmanuel Clase guilty of conspiring with bettors to rig pitches."
-    },
-    {
-      "section": "Sports",
-      "title": "Seahawks Rout Cowboys 36-10, and Jerry Jones Says the Coach Stays",
-      "facts": "Dallas got dismantled on Monday Night Football, and its owner says nothing changes. The Seattle Seahawks beat the Cowboys 36-10."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Buss Family Set to Sell Remaining Lakers Stake, With Kushner Taking Control",
-      "facts": "The Buss family's long run at the top of the Lakers is about to end. The family is expected to agree to sell its remaining 17.8% stake in the team to Josh Kushner and Bob Iger, sources told ESPN."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Curry Returns From Nine-Game Absence With 47 Points as Warriors Edge Pelicans",
-      "facts": "Stephen Curry waited nine games to come back, and he made it count. Returning Monday night from a torn right oblique muscle, he scored 47 points."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Anthropic's Auto Router Is in Private Beta: Build Your Own Escalation Ladder Now",
-      "facts": "Anthropic is testing an Auto router for Claude Enterprise in private beta, according to TestingCatalog. The headline doesn't say how it picks a model, so I won't guess at the mechanics."
-    }
-  ],
   "2026-12-09": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1164,6 +1057,113 @@
       "section": "Claude & AI",
       "title": "Quick Write Dictation: Speak Messy, Let a Skill Clean It Up",
       "facts": "Claude can now dictate text into other apps and websites, not just its own window. The Verge reports it, Reuters says it's a desktop dictation tool with expanded language support, and SiliconANGLE calls the feature Quick Write."
+    }
+  ],
+  "2026-12-19": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Where Rates Stand: A Hiking Fed, a 10-Year Near 4.90%, and Agency Money Still Moving",
+      "facts": "There's no fresh rate print in today's headlines, so here's the most recent picture. The Fed raised rates this month and signaled more to come."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Council Bill Would Study Safety and Cost of Expanding Plastic Pipes in NYC Buildings",
+      "facts": "A City Council bill would call for a study of the safety and cost of expanding the use of plastic pipes in New York City buildings. Crain's New York Business reported it."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "EMP Capital Pays $26.6 Million for the Astoria Steinway Street Site It Planned a 335-Unit Project On",
+      "facts": "EMP Capital Group has closed on the Astoria site where it had spent months planning and financing a multifamily project. Property records show it paid $26.6 million for 35-19 Steinway Street."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Bronx Stabilized Building Sales Fall 61% After the Rent Freeze While Brooklyn Prices Jump 28%",
+      "facts": "The first market data since the rent freeze shows a sharp split between boroughs. Bushwick Daily reports that Bronx rent-stabilized building sales dropped 61% after the freeze, while Brooklyn prices jumped 28%."
+    },
+    {
+      "section": "Economy",
+      "title": "U.S. Puts 47 More Targets on Its Trade Blacklist as Criticism Over A.I. Chip Exports Grows",
+      "facts": "The Trump administration has added 47 targets to its trade blacklist, and they include companies tied to Megaspeed, a firm caught up in the Nvidia scandal. The move comes as the administration faces criticism that it hasn't done enough to police exports of artificial intelligence technology."
+    },
+    {
+      "section": "Economy",
+      "title": "An Explosion in Cyberattacks Is Hitting Services and Big Brands",
+      "facts": "Hacking has exploded over the last two months, and the targets include both public services and household-name brands. That's the picture from a new BBC analysis, which says it has never seen this many cyberattacks."
+    },
+    {
+      "section": "Economy",
+      "title": "Cartel of Building Firms Rigged Bids for Schools and Hospitals, Regulator Finds",
+      "facts": "An illegal cartel in the construction industry rigged bids for public projects, including schools and hospitals. That's the finding of Britain's Competition and Markets Authority."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Anthropic's Stock Surge Pushes Its Value Past $2 Trillion",
+      "facts": "Anthropic is now worth more than $2 trillion. A surge in its stock has pushed the company's market value past that mark."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Cannabis Stocks Crater After Judge Recommends Against Rescheduling Recreational Weed",
+      "facts": "Marijuana stocks took a beating on Friday. One cannabis ETF finished the day down 25%, a drop that would rattle any investor, and it came after a DEA judge recommended against rescheduling marijuana for recreational use."
+    },
+    {
+      "section": "World News",
+      "title": "Powerful Floods Kill 11 in Ecuador, With More People Missing",
+      "facts": "Rescuers in western Ecuador are searching for missing people tonight after powerful floods killed at least 11. The worst-hit places are the towns of San Vicente and Manta."
+    },
+    {
+      "section": "World News",
+      "title": "France Gets Its Election-Year Budget as Lecornu Survives No-Confidence Votes",
+      "facts": "France now has a budget, but the government had to fight through a gauntlet to get one. Prime Minister S\u00e9bastien Lecornu survived several no-confidence votes on Friday, and that ensured the budget's passage."
+    },
+    {
+      "section": "World News",
+      "title": "Trump Threatens to Pull U.S. Troops From South Korea Over Trade Deficit",
+      "facts": "President Trump is putting American troops on the bargaining table with South Korea. He says he'll pull U.S."
+    },
+    {
+      "section": "World News",
+      "title": "Washington Presses Ahead With Proposed $7 Billion Weapons Sale to Israel",
+      "facts": "The United States is moving forward with a proposed $7 billion weapons deal for Israel, and the timing is notable. The push comes just days before President Trump is due to host Israel's new prime minister."
+    },
+    {
+      "section": "US News",
+      "title": "Judge Orders Trump Administration to Restore More Than $7 Billion in Grants to Blue States",
+      "facts": "The Energy Department has told a court, in its own filings, why it cut the money. It said the funding was going to states that did not vote for President Trump."
+    },
+    {
+      "section": "US News",
+      "title": "State Department Moves to Deport More Than 4,400 Somalis, Calling Them a Threat",
+      "facts": "More than 4,400 Somalis living in the United States without green cards could be forced to leave the country. The State Department is moving to deport them, and it describes them as a threat."
+    },
+    {
+      "section": "US News",
+      "title": "Supreme Court Memo Reveals Battle With Justice Department Over Dobbs Leak Inquiry",
+      "facts": "The Supreme Court is so worried about how the Justice Department is handling the Dobbs leak investigation that it hired its own outside lawyer. That's what a court memo shows."
+    },
+    {
+      "section": "Sports",
+      "title": "Whitecaps Win Vancouver's First MLS Cup, and Revolution Lose a Sixth Straight Final",
+      "facts": "Vancouver has its first MLS Cup. The Whitecaps beat the New England Revolution 1-0 in Friday night's final."
+    },
+    {
+      "section": "Sports",
+      "title": "MLB Ends Special Pride Night Uniforms, Citing \"Needless, Counterproductive Controversy\"",
+      "facts": "Major League Baseball is taking the special jerseys and caps out of Pride Night. The league will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Haliburton Out for Extended Time With Aggravated Hamstring Strain",
+      "facts": "Tyrese Haliburton's season just hit a significant bump. ESPN's Shams Charania reports, citing sources, that the Pacers star will miss extended time with an aggravated strain of his left hamstring."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Secret NBA-Union Deal Minimized Kawhi Leonard's Punishment and Blindsided the Clippers",
+      "facts": "The NBA and the players' union cut a deal behind closed doors, and the Clippers didn't see it coming. According to sources who spoke to ESPN, the league and the union secretly negotiated a minimized punishment for Kawhi Leonard."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Prompt Caching for Scheduled Tasks: The Cache Won't Survive Until Tomorrow, So Build for the Run",
+      "facts": "Nothing in today's headlines is a new capability you can use, so this is a fallback lesson, and it starts with a trap. If you assume prompt caching makes your daily scheduled tasks cheaper because the prompt is the same every morning, you're mostly wrong."
     }
   ]
 }
