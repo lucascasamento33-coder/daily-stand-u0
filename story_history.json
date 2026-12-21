@@ -1,111 +1,4 @@
 {
-  "2026-12-10": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "The Fed Hikes Again and Signals More to Come",
-      "facts": "The Federal Reserve raised its key interest rate today and signaled more hikes ahead, and it did so despite public pressure from Donald Trump to cut. AP and NPR both led with that combination."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Mamdani Says He'll Push for Higher Taxes on Millionaires and Corporations",
-      "facts": "Mayor Zohran Mamdani says he'll push next year for a significant tax hike on millionaires and corporations. The Washington Post reports the money would fund free child care, pay raises for city workers, and no-cost bus rides."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Axim Pays $25 Million to Greystone for 271 Lenox Road",
-      "facts": "Axim Real Estate Partners has bought a 16-story mixed-use building at 271 Lenox Road in Prospect Lefferts Gardens from Greystone for $25 million, according to Cushman & Wakefield, which arranged the deal. The property has 55 two- and three-bedroom residences, plus additional space the summary cuts off."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "State Environmental Review Reforms Are Already Moving Housing",
-      "facts": "Reforms to the state's environmental review law, passed in May, are already showing results for 4,400 new units in New York City. That's the finding in a piece headlined \"The Speed-Up-New-Housing Reforms Have, in Fact, Sped Up New Housing.\" The headline material doesn't say which projects are covered, how much time was saved, or how many of the units are affordable or market-rate."
-    },
-    {
-      "section": "Economy",
-      "title": "November Home Sales Sink to Their Lowest Level Since 2010",
-      "facts": "Home sales in November fell to their lowest point since 2010. That's a drop to a level not seen in roughly a decade and a half."
-    },
-    {
-      "section": "Economy",
-      "title": "The Economy's Scorecard Is Getting a Long-Overdue Upgrade",
-      "facts": "Most of the economic data that moves markets and shapes policy is still produced with methods developed decades ago. Now there's a push to change that."
-    },
-    {
-      "section": "Economy",
-      "title": "Nvidia Cuts Jensen Huang's Pay to $1 and Warns of Possible Fines",
-      "facts": "Nvidia has cut Jensen Huang's pay to just one dollar. The company has also warned it could face fines."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Broadcom Rises on a Forecast That Calls for Revenue to Double",
-      "facts": "Broadcom's AI chip revenue grew 245% in its latest quarter, and the company is now telling investors the best may still be ahead. The chip maker issued an upbeat forecast, and the stock is rising on it."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Adobe Tumbles as a Weak 2027 Outlook Raises AI Fears",
-      "facts": "Adobe is sliding because of what it said about next year, not what it reported for the past one. The software maker's revenue projections for 2027 and its growth rate struck investors as red flags, and the stock is tumbling."
-    },
-    {
-      "section": "World News",
-      "title": "Gunmen Kill a Teacher and Abduct 25 Students in Nigerian School Raid",
-      "facts": "Twenty-five students are missing in Nigeria tonight after gunmen stormed their school. The attackers killed a teacher and took the children away."
-    },
-    {
-      "section": "World News",
-      "title": "Drone Strikes in the Black Sea Put Civilian Ships in the Line of Fire and Test NATO",
-      "facts": "At least 40 civilians have now been killed as the war in Ukraine spills further into European waters. The danger is landing on merchant seafarers, the crews who keep commercial shipping moving through the Black Sea."
-    },
-    {
-      "section": "World News",
-      "title": "Putin Holds a Marathon Annual News Conference as the Ukraine War Weighs on Russians",
-      "facts": "Vladimir Putin is once again facing the cameras for what turns into a very long news conference. His annual session is a centerpiece of the Kremlin's domestic public relations effort."
-    },
-    {
-      "section": "World News",
-      "title": "Israel's Parliament Set to Vote on an Eisenkot Government to Replace Netanyahu",
-      "facts": "Israel's parliament is expected on Thursday to approve a new government with Gadi Eisenkot as prime minister, ending the tenure of Benjamin Netanyahu. That's the new development since we last reported that Eisenkot had formed what he calls an \"emergency government.\" Then, the open question was whether it would survive a confidence vote."
-    },
-    {
-      "section": "US News",
-      "title": "Lawmaker Says Hack of the FBI Exposed Data on at Least 100,000 People",
-      "facts": "At least 100,000 people's data was compromised when hackers breached the FBI, according to a leading congressional Democrat. Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, made the claim about a hack attributed to a group called ShinyHunters."
-    },
-    {
-      "section": "US News",
-      "title": "Attorney General Tells New York's Mayor a Federal Surge Is the \"Only Path Forward\" on Subway Crime",
-      "facts": "The U.S. attorney general has put a demand in writing to New York City's mayor."
-    },
-    {
-      "section": "US News",
-      "title": "Two Louisiana Runoffs Could Test Republican Strength in Districts Trump Won by 30 Points",
-      "facts": "The last two House races of the year are on Saturday in Louisiana, and they come with an unusual question attached: could Republicans actually lose? Both districts are runoffs, and both are ones that Donald Trump won by 30 points."
-    },
-    {
-      "section": "Sports",
-      "title": "Mbapp\u00e9 Tears Arsenal Apart as Real Madrid Win 4-2 in London",
-      "facts": "Kylian Mbapp\u00e9's second goal against Arsenal on Wednesday left even Jos\u00e9 Mourinho nearly speechless. The Real Madrid coach called it \"crazy.\" Madrid won the Champions League match 4-2, and Mbapp\u00e9's strike silenced the home crowd."
-    },
-    {
-      "section": "Sports",
-      "title": "NFL Suspends Free Agent Tyreek Hill for the Rest of 2026",
-      "facts": "Tyreek Hill won't play another snap this season. The NFL has suspended the free agent wide receiver for the remainder of 2026, covering all regular-season and postseason games."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Malik Beasley Pleads Guilty to Altering His Play to Help Gamblers",
-      "facts": "Former NBA player Malik Beasley has admitted he manipulated his own performance to help gamblers. He pleaded guilty to conspiracy to commit wire fraud."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Lakers Rule Out Luka Doncic Against the Jazz With a Calf Contusion",
-      "facts": "Luka Doncic won't play Thursday night. The Lakers say their star will sit out the home game against the Jazz because of a right calf contusion."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Claude Explore: Claim Your Username and Treat Artifacts Like a Team Tool Library",
-      "facts": "Claude just launched Explore, a page where you can find artifacts your colleagues have built, and 9to5Mac says you can claim your username now. The non-obvious move is to treat that username as a namespace for your tools, not just a profile handle."
-    }
-  ],
   "2026-12-11": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1164,6 +1057,108 @@
       "section": "Claude & AI",
       "title": "Rattle Preview: Build the Proof-Checker Loop Before You Have Access",
       "facts": "The Defiant reports that Anthropic has previewed Rattle, a language built for proofs, and that's all the headline gives us. So I won't guess at syntax, access, or how it plugs into Claude Code."
+    }
+  ],
+  "2026-12-21": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Rate-Hike Bets Get a Second Wind, and the Fed's Dot Plot May Not Survive",
+      "facts": "Where rates stand is the question for every multifamily quote this week, and the answer got a little harder to read over the weekend. Deutsche Bank says a rebound in AI-linked markets has revived bets on more Fed rate hikes."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "The Rent-Control Push Spreads Beyond City Hall",
+      "facts": "The tenant-protection fight that Mayor Zohran Mamdani's rent freeze energized may not be staying inside the five boroughs. Scotsman Guide's headline says Mamdani's rent control movement may be spreading."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "A Vanderbilt Heir's 1891 Mansion Holds Out on Billionaires' Row, Likely Not for Long",
+      "facts": "There's one holdout left among the supertall towers on Billionaires' Row, and it appears to be running out of time. The New York Times reports that an 1891 mansion built for a Vanderbilt heir is, most likely, in its last days."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Property Tax Overhaul Slips to 2027, After Aides Called It Imminent",
+      "facts": "The property tax overhaul tied to Mayor Mamdani's rent freeze isn't coming as soon as some of his own aides suggested. Bushwick Daily reports that Mamdani has delayed the overhaul until 2027, after aides had described it as imminent."
+    },
+    {
+      "section": "Economy",
+      "title": "A $1.6 Trillion Retirement Wave Puts the Index-Fund Playbook to the Test",
+      "facts": "Bank of America is warning that a $1.6 trillion retirement wave is headed for the kind of S&P 500 index fund millions of Americans hold in their 401(k)s. A new report from the bank argues that three forces are putting a durable and simple investing strategy in peril."
+    },
+    {
+      "section": "Economy",
+      "title": "\"Dunesday\" Weekend Sets a U.S. Box Office Record With $465 Million",
+      "facts": "Moviegoers in the U.S. and Canada spent $465 million at the box office this weekend, and that's a record."
+    },
+    {
+      "section": "Economy",
+      "title": "China Threatens \"Measures\" Over U.S. Bills Targeting AI Chip Exports",
+      "facts": "China is warning it will take \"measures\" against American legislation that would restrict exports of artificial intelligence chips. The bills have not become law."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Citadel Securities Turns Bullish for the First Time Since Summer",
+      "facts": "Is the AI slump over? One of Wall Street's biggest market makers is starting to think so."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Morgan Stanley Says Stocks' Three Hurdles Are Gone, and Points to 2018",
+      "facts": "Morgan Stanley says the things holding stocks back have cleared, and its evidence comes from the bond market. The bank argues that bond investors have worked out, ahead of the Federal Reserve, that rates have probably tightened enough already."
+    },
+    {
+      "section": "World News",
+      "title": "Iran's Generals Turned Oil Wealth Into a Self-Sustaining War Machine",
+      "facts": "An analysis of years of Iranian public spending points to a military that has taken control of the country's oil money and used it to build a war machine. The reporting, by The New York Times, concludes that the armed forces now run what it calls a self-sustaining system."
+    },
+    {
+      "section": "World News",
+      "title": "European Investigators Join the Hunt for the Cause of the Serbian Factory Blasts",
+      "facts": "A team from Eurojust, the European Union's judicial cooperation agency, is heading in to help Serbia work out what caused the deadly explosions at its TNT plant. The team will assist local prosecutors, and part of the job is to compare this case with suspected sabotage and drone attacks elsewhere in Europe."
+    },
+    {
+      "section": "World News",
+      "title": "Thai Police Rescue 240 People and Probe a Suspected Trafficking Network",
+      "facts": "Thai authorities have rescued 240 people from detention camps on islands in Thailand and opened an investigation into a suspected human trafficking network. Police found migrants held at the camps, including Bangladeshis and members of the Rohingya community."
+    },
+    {
+      "section": "World News",
+      "title": "Macron to Visit UN Peacekeepers as Tension Builds in Lebanon",
+      "facts": "French President Emmanuel Macron is heading to Lebanon to visit peacekeepers, and he's arriving at a tense moment. His visit with the United Nations force comes as tensions simmer between the Lebanese government and Hezbollah."
+    },
+    {
+      "section": "US News",
+      "title": "The Federal Election Commission Is Back in Business After Nearly 20 Months",
+      "facts": "The agency that polices American campaign finance can work again. The Senate has confirmed two new members to the Federal Election Commission, ending a standstill that lasted nearly 20 months."
+    },
+    {
+      "section": "US News",
+      "title": "Young Conservatives at Turning Point Conference Talk of \"Betrayal\" by Trump",
+      "facts": "The mood among young conservatives at a Turning Point conference has turned sour, and many of them are pointing at the man at the top of their party. According to reporting from the event, many attendees saw a \"betrayal\" by President Trump."
+    },
+    {
+      "section": "US News",
+      "title": "Trump's Mass Deportation Campaign Is \"Crushing\" U.S. Attorneys' Offices",
+      "facts": "The cost of the Trump administration's mass deportation campaign is starting to show up in an unexpected place: the federal prosecutors' offices that handle the country's criminal cases. A new look at the situation describes U.S."
+    },
+    {
+      "section": "Sports",
+      "title": "Man United Will Spend Christmas Bottom of the Table for the First Time Since 1936",
+      "facts": "Manchester United will wake up on Christmas Day at the bottom of the Premier League, something that hasn't happened to the club since 1936. The latest blow came Sunday, when they lost at Arsenal."
+    },
+    {
+      "section": "Sports",
+      "title": "Lions Beat the Vikings on Defense and Gibbs, but Amon-Ra St. Brown Leaves With a Rib Injury",
+      "facts": "The Detroit Lions won a key NFC North game Sunday night, and they did it by getting after the quarterback. The pass rush set the tone against the Vikings, and Jahmyr Gibbs added two touchdowns to put the game away."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Players' Union Chief Calls Bucks Punishment a \"Slippery Slope\" as Trent Stays Silent",
+      "facts": "The players' union is now pushing back on the NBA's handling of the Bucks and Gary Trent Jr. Fred VanVleet, the president of the National Basketball Players Association, defended Trent after the league's decision to amend his contract."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Embiid Sidelined by Ankle Sprain and Bone Bruise, Set for Reevaluation in a Week",
+      "facts": "Joel Embiid won't play Monday night, and the Sixers won't know more about his return for another week. A source says the center has a left ankle sprain and a bone bruise."
     }
   ]
 }
