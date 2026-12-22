@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Daily Brief &middot; Tuesday, December 22, 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Mono:wght@300;400;500&display=swap');
+:root{--bg:#f5f0e8;--ink:#1a1410;--muted:#7a7060;--dim:#c8c0b0;--rule:#d8d0c0;--accent:#c8390a;--card:#ede8e0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'Lora',Georgia,serif;padding-bottom:130px}
+.mast{border-bottom:3px double var(--ink);padding:16px 20px 12px;text-align:center}
+.mast-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.meta,.badge{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.meta{color:var(--muted)}.badge{color:#2a7a3a;border:1px solid #2a7a3a;padding:2px 8px}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:clamp(42px,12vw,72px);letter-spacing:.04em;line-height:1}
+.logo span{color:var(--accent)}
+.hrule{height:1px;background:var(--ink);margin:8px 0 6px}
+.tagline{font-family:'Lora',serif;font-style:italic;font-size:11px;color:var(--muted)}
+.stats{display:flex;border-bottom:1px solid var(--rule);font-family:'DM Mono',monospace;font-size:10px;color:var(--muted)}
+.stat{flex:1;padding:8px 12px;border-right:1px solid var(--rule);text-align:center}
+.stat:last-child{border-right:none}
+.sv{font-size:18px;color:var(--ink);display:block;font-weight:500}
+.pa-wrap{padding:14px 20px;border-bottom:1px solid var(--rule)}
+.pa{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:var(--bg);border:none;padding:14px;font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.12em;cursor:pointer;transition:background .15s}
+.pa:hover{background:var(--accent)}
+.sh{display:flex;align-items:center;padding:0 20px;margin-top:24px}
+.sl{font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:.25em;color:#fff;padding:3px 10px}
+.sln{flex:1;height:2px;background:var(--rule);margin-left:10px}
+.sl-list{padding:0 20px}
+.card{border-bottom:1px solid var(--rule);padding:14px 0;cursor:pointer;position:relative;transition:background .15s}
+.card:hover,.card.active{background:var(--card);margin:0 -20px;padding:14px 20px}
+.card.active::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent)}
+.kicker{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.num{font-family:'DM Mono',monospace;font-size:9px;color:var(--dim)}
+.stag{font-family:'DM Mono',monospace;font-size:8px;letter-spacing:.15em;text-transform:uppercase;padding:1px 6px;color:#fff;border-radius:1px}
+.stitle{font-family:'Lora',serif;font-size:15px;font-weight:600;line-height:1.35;color:var(--ink);margin-bottom:5px}
+.sbody{font-size:13px;line-height:1.65;color:var(--muted)}
+.bars{display:none;align-items:flex-end;gap:2px;height:14px;margin-top:8px}
+.card.active .bars{display:flex}
+.bars span{display:block;width:3px;border-radius:1px;background:var(--accent);animation:bw .8s ease-in-out infinite}
+.bars span:nth-child(1){height:6px}.bars span:nth-child(2){height:12px;animation-delay:.1s}
+.bars span:nth-child(3){height:8px;animation-delay:.2s}.bars span:nth-child(4){height:14px;animation-delay:.05s}
+.bars span:nth-child(5){height:5px;animation-delay:.15s}
+@keyframes bw{0%,100%{transform:scaleY(.4);opacity:.5}50%{transform:scaleY(1);opacity:1}}
+.footer{padding:20px;font-family:'DM Mono',monospace;font-size:9px;color:var(--dim);border-top:1px solid var(--rule);margin-top:20px;text-align:center;line-height:1.8}
+.player{position:fixed;bottom:0;left:0;right:0;background:var(--ink);border-top:3px solid var(--accent);padding:10px 16px 20px;z-index:100}
+.pnow{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.pnow-t{color:#f5f0e8;font-size:10px;flex:1;margin-left:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pctrl{display:flex;align-items:center;gap:10px}
+.pbtn{width:42px;height:42px;border-radius:50%;background:var(--accent);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .15s}
+.pbtn:hover{background:#e04010}.pbtn:active{transform:scale(.95)}.pbtn svg{fill:white}
+.pskip{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.pskip svg{fill:rgba(255,255,255,.6)}
+.pw{flex:1}
+.pt{width:100%;height:3px;background:rgba(255,255,255,.12);border-radius:2px;cursor:pointer;margin-bottom:4px}
+.pf{height:100%;background:var(--accent);border-radius:2px;width:0%;transition:width .5s linear}
+.tr{display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:rgba(255,255,255,.35)}
+.spd{font-family:'DM Mono',monospace;font-size:10px;color:rgba(255,255,255,.5);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:5px 8px;cursor:pointer;border-radius:2px}
+</style>
+</head>
+<body>
+<div class="mast">
+  <div class="mast-top">
+    <span class="meta">TUESDAY, DECEMBER 22, 2026</span>
+    <span class="badge">  AI GENERATED</span>
+  </div>
+  <div class="logo">Daily <span>Brief</span></div>
+  <div class="hrule"></div>
+    <div class="tagline">Tuesday, December 22, 2026 &middot; 21 stories &middot; ~48 min</div>
+</div>
+<div class="stats">
+  <div class="stat"><span class="sv">21</span>Stories</div>
+    <div class="stat"><span class="sv">8</span>Sections</div>
+  <div class="stat"><span class="sv">~48m</span>Duration</div>
+</div>
+<div class="pa-wrap">
+  <button class="pa" onclick="startAll()">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+    PLAY ALL STORIES
+  </button>
+</div>
+<div class="sh"><span class="sl" style="background:#2a7a3a">RE   NYC</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="0" data-speech="RE   NYC. Sticky Core PCE Keeps Rate-Hike Bets Alive, and Gold Is Feeling It. Core PCE inflation is staying sticky, and that&#39;s keeping more Federal Reserve rate hikes in play. StoneX makes that call in its latest read on the inflation gauge. The market is already reacting. Nasdaq reports gold slipped below $3,600 on rate-hike bets, which is what you&#39;d expect when traders price a higher-for-longer path. Forbes has its daily Treasury rates roundup out for December 21, but the headline doesn&#39;t carry the yield levels. So I won&#39;t quote a fresh 10-year print. The last level we flagged was near 4.90%. For an NYC multifamily owner, the sticky inflation reading matters more than any single day&#39;s yield move. It argues against waiting for a refinancing window to open, because a hawkish Fed makes the floor under floating-rate and bank-sourced debt harder to lower. Separately, Multifamily Housing News reports that commercial and multifamily mortgage delinquencies increased in the third quarter. The headline doesn&#39;t give the size of the increase. If you&#39;re quoting deals this week, underwrite to rates that stay where they are rather than rates that fall, and keep your debt service coverage cushion wide." onclick="playStory(0)">
+<div class="kicker"><span class="num">01</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">Sticky Core PCE Keeps Rate-Hike Bets Alive, and Gold Is Feeling It</div>
+<div class="sbody">Core PCE inflation is staying sticky, and that&#39;s keeping more Federal Reserve rate hikes in play. StoneX makes that call in its latest read on the inflation gauge. The market is already reacting. Nasdaq reports gold slipped below $3,600 on rate-hike bets, which is what you&#39;d expect when traders price a higher-for-longer path. Forbes has its daily Treasury rates roundup out for December 21, but the headline doesn&#39;t carry the yield levels. So I won&#39;t quote a fresh 10-year print. The last level we flagged was near 4.90%. For an NYC multifamily owner, the sticky inflation reading matters more than any single day&#39;s yield move. It argues against waiting for a refinancing window to open, because a hawkish Fed makes the floor under floating-rate and bank-sourced debt harder to lower. Separately, Multifamily Housing News reports that commercial and multifamily mortgage delinquencies increased in the third quarter. The headline doesn&#39;t give the size of the increase. If you&#39;re quoting deals this week, underwrite to rates that stay where they are rather than rates that fall, and keep your debt service coverage cushion wide.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="1" data-speech="RE   NYC. City Council Unveils a Playbook for 110,000 New Homes. The City Council has put out what Patch calls a playbook to make room for 110,000 new homes. That&#39;s the number the headline gives, and it frames the Council&#39;s housing agenda around supply. The headline doesn&#39;t say how the plan gets there. It doesn&#39;t say whether it runs through zoning changes, incentives, or something else, and it doesn&#39;t give a timeline or effective dates. Those are the details that decide whether this touches your portfolio. If the playbook leans on zoning, the effects would show up mostly in development sites and land values. If it leans on tax incentives, the question becomes how it interacts with programs like 485-x. Owners of stabilized buildings should also look for any language on preservation, repairs, or enforcement, since new supply plans tend to arrive alongside compliance asks. The plan lands in a busy policy moment. Mayor Mamdani&#39;s rent freeze is in litigation, and the property tax overhaul has been pushed to 2027. Housing supply is the common thread in these fights, and supporters and critics of each measure will argue over how it affects owners and tenants. Watch for the full text and any scheduled hearings, because that&#39;s where the practical impact will come into focus." onclick="playStory(1)">
+<div class="kicker"><span class="num">02</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">City Council Unveils a Playbook for 110,000 New Homes</div>
+<div class="sbody">The City Council has put out what Patch calls a playbook to make room for 110,000 new homes. That&#39;s the number the headline gives, and it frames the Council&#39;s housing agenda around supply. The headline doesn&#39;t say how the plan gets there. It doesn&#39;t say whether it runs through zoning changes, incentives, or something else, and it doesn&#39;t give a timeline or effective dates. Those are the details that decide whether this touches your portfolio. If the playbook leans on zoning, the effects would show up mostly in development sites and land values. If it leans on tax incentives, the question becomes how it interacts with programs like 485-x. Owners of stabilized buildings should also look for any language on preservation, repairs, or enforcement, since new supply plans tend to arrive alongside compliance asks. The plan lands in a busy policy moment. Mayor Mamdani&#39;s rent freeze is in litigation, and the property tax overhaul has been pushed to 2027. Housing supply is the common thread in these fights, and supporters and critics of each measure will argue over how it affects owners and tenants. Watch for the full text and any scheduled hearings, because that&#39;s where the practical impact will come into focus.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="2" data-speech="RE   NYC. SL Green and Mori Building Pay $257.4 Million for 350 Madison Avenue. SL Green Realty has teamed up with Tokyo-based Mori Building Company to buy 350 Madison Avenue, a 25-story office property in Midtown East. The seller is RFR Holding. Property records put the price at $257.4 million. The sale also included the adjacent 10 East 45th Street. The buyers announced the deal, and the headline doesn&#39;t give a unit count, square footage or price per foot, so I won&#39;t guess at the pricing metrics. The partnership itself is the signal. It pairs a local office landlord with a foreign developer, and that&#39;s a notable form of capital for Midtown East. It&#39;s an office deal, not multifamily. But it matters to residential owners as a valuation marker, since it shows institutional buyers will still underwrite Manhattan office at this price level. Meanwhile, the headline doesn&#39;t mention the financing or any plans for the building. For an NYC multifamily operator, offices and apartments compete for the same pool of lender and equity attention. Deals like this show which asset classes are drawing that capital right now." onclick="playStory(2)">
+<div class="kicker"><span class="num">03</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">SL Green and Mori Building Pay $257.4 Million for 350 Madison Avenue</div>
+<div class="sbody">SL Green Realty has teamed up with Tokyo-based Mori Building Company to buy 350 Madison Avenue, a 25-story office property in Midtown East. The seller is RFR Holding. Property records put the price at $257.4 million. The sale also included the adjacent 10 East 45th Street. The buyers announced the deal, and the headline doesn&#39;t give a unit count, square footage or price per foot, so I won&#39;t guess at the pricing metrics. The partnership itself is the signal. It pairs a local office landlord with a foreign developer, and that&#39;s a notable form of capital for Midtown East. It&#39;s an office deal, not multifamily. But it matters to residential owners as a valuation marker, since it shows institutional buyers will still underwrite Manhattan office at this price level. Meanwhile, the headline doesn&#39;t mention the financing or any plans for the building. For an NYC multifamily operator, offices and apartments compete for the same pool of lender and equity attention. Deals like this show which asset classes are drawing that capital right now.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="3" data-speech="RE   NYC. Maddd Equities Lands a $61 Million Refi in Mott Haven. Jorge Madruga&#39;s Maddd Equities has landed a $61 million refinancing for a South Bronx property that&#39;s currently occupied by a charter school. Commercial Observer reports that the financing comes from Metropolitan Commercial Bank. The property is 20 Bruckner Boulevard in Mott Haven, a former warehouse that Maddd converted into a 190,000-square-foot campus. Commercial Observer describes the loan as a reset for the landlord, though the headline material doesn&#39;t give the loan terms, rate or prior debt. This is a school asset rather than an apartment building, so it&#39;s not a direct comp for stabilized stock. But there are two takeaways for outer-borough operators. First, a bank lender is still putting real money into the South Bronx at a time when we&#39;ve been tracking a sharp drop in Bronx stabilized sales. Second, it shows that conversion-to-use stories can refinance when the tenant is institutional and the cash flow is clear. A refinancing like this is a reminder that lenders are choosing assets with contracted tenants, even in a rate environment where the Fed is still tilting toward more hikes. If you&#39;re shopping a refi on a Bronx asset, bank balance sheets like this one are worth a call." onclick="playStory(3)">
+<div class="kicker"><span class="num">04</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">Maddd Equities Lands a $61 Million Refi in Mott Haven</div>
+<div class="sbody">Jorge Madruga&#39;s Maddd Equities has landed a $61 million refinancing for a South Bronx property that&#39;s currently occupied by a charter school. Commercial Observer reports that the financing comes from Metropolitan Commercial Bank. The property is 20 Bruckner Boulevard in Mott Haven, a former warehouse that Maddd converted into a 190,000-square-foot campus. Commercial Observer describes the loan as a reset for the landlord, though the headline material doesn&#39;t give the loan terms, rate or prior debt. This is a school asset rather than an apartment building, so it&#39;s not a direct comp for stabilized stock. But there are two takeaways for outer-borough operators. First, a bank lender is still putting real money into the South Bronx at a time when we&#39;ve been tracking a sharp drop in Bronx stabilized sales. Second, it shows that conversion-to-use stories can refinance when the tenant is institutional and the cash flow is clear. A refinancing like this is a reminder that lenders are choosing assets with contracted tenants, even in a rate environment where the Fed is still tilting toward more hikes. If you&#39;re shopping a refi on a Bronx asset, bank balance sheets like this one are worth a call.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a6a5a">ECONOMY</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="4" data-speech="ECONOMY. Even the Skeptics Now Say A.I. Is Squeezing Young Workers Out of Jobs. The evidence that artificial intelligence is hurting job prospects for young workers has now won over some of the people who doubted it most. Economists spent a while skeptical that A.I. was behind the difficult labor market for new graduates. They pointed to other explanations, and that was a reasonable position when the evidence was thin. But according to new reporting, even the skeptics are becoming convinced that A.I. is slowing the hiring of young workers.
+
+The reporting doesn&#39;t say the technology is the only force at work. It says the case against it has weakened as more evidence has come in. The shift matters because entry-level jobs are where careers usually begin. If employers use A.I. to cover tasks they once gave to recent graduates, the first rung of the ladder gets harder to reach.
+
+For ordinary households, that could mean a longer wait for a first full-time job. It could also mean more pressure on parents and on graduates carrying student debt. And it complicates the story told by headline economic numbers, because a labor market can look healthy overall while a particular group struggles to get in. Watch whether more economists revise their views in the coming months, and whether policymakers start treating this as a structural problem rather than a temporary one." onclick="playStory(4)">
+<div class="kicker"><span class="num">05</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">Even the Skeptics Now Say A.I. Is Squeezing Young Workers Out of Jobs</div>
+<div class="sbody">The evidence that artificial intelligence is hurting job prospects for young workers has now won over some of the people who doubted it most. Economists spent a while skeptical that A.I. was behind the difficult labor market for new graduates. They pointed to other explanations, and that was a reasonable position when the evidence was thin. But according to new reporting, even the skeptics are becoming convinced that A.I. is slowing the hiring of young workers.
+
+The reporting doesn&#39;t say the technology is the only force at work. It says the case against it has weakened as more evidence has come in. The shift matters because entry-level jobs are where careers usually begin. If employers use A.I. to cover tasks they once gave to recent graduates, the first rung of the ladder gets harder to reach.
+
+For ordinary households, that could mean a longer wait for a first full-time job. It could also mean more pressure on parents and on graduates carrying student debt. And it complicates the story told by headline economic numbers, because a labor market can look healthy overall while a particular group struggles to get in. Watch whether more economists revise their views in the coming months, and whether policymakers start treating this as a structural problem rather than a temporary one.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="5" data-speech="ECONOMY. Congress Passes AI Chip Export Limits, and Beijing Threatens Countermeasures. Congress has now finished the job. The House followed the Senate in passing the Match Act, a set of export restrictions on artificial intelligence chips. Last week we told you China was warning it would take &quot;measures&quot; against bills that hadn&#39;t yet become law. The difference today is that both chambers have approved the legislation.
+
+The bill comes in the wake of the Nvidia scandal, which has put pressure on the administration over how well it polices technology exports. China&#39;s Commerce Ministry has criticized the bill and warned it will take countermeasures if the United States presses ahead. The European Commission has criticized it too, so the objections aren&#39;t coming only from Beijing.
+
+Markets reacted quickly. Semiconductor shares, including Nvidia and the Dutch equipment maker ASML, were lower in premarket trading Tuesday. Analysts say China may hold its fire for now and wait before retaliating. That leaves an open question about how and when Beijing responds.
+
+For consumers and businesses, the stakes go beyond one industry. Advanced chips sit underneath everything from cloud computing to the A.I. tools companies are racing to adopt. Restrictions on who can buy them can ripple into supply chains, prices and trade relationships. Supporters of tighter controls see them as a safeguard, while critics argue they invite retaliation and strain ties with allies. Next up is how the law is implemented, and whether China&#39;s warning turns into action." onclick="playStory(5)">
+<div class="kicker"><span class="num">06</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">Congress Passes AI Chip Export Limits, and Beijing Threatens Countermeasures</div>
+<div class="sbody">Congress has now finished the job. The House followed the Senate in passing the Match Act, a set of export restrictions on artificial intelligence chips. Last week we told you China was warning it would take &quot;measures&quot; against bills that hadn&#39;t yet become law. The difference today is that both chambers have approved the legislation.
+
+The bill comes in the wake of the Nvidia scandal, which has put pressure on the administration over how well it polices technology exports. China&#39;s Commerce Ministry has criticized the bill and warned it will take countermeasures if the United States presses ahead. The European Commission has criticized it too, so the objections aren&#39;t coming only from Beijing.
+
+Markets reacted quickly. Semiconductor shares, including Nvidia and the Dutch equipment maker ASML, were lower in premarket trading Tuesday. Analysts say China may hold its fire for now and wait before retaliating. That leaves an open question about how and when Beijing responds.
+
+For consumers and businesses, the stakes go beyond one industry. Advanced chips sit underneath everything from cloud computing to the A.I. tools companies are racing to adopt. Restrictions on who can buy them can ripple into supply chains, prices and trade relationships. Supporters of tighter controls see them as a safeguard, while critics argue they invite retaliation and strain ties with allies. Next up is how the law is implemented, and whether China&#39;s warning turns into action.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="6" data-speech="ECONOMY. UK Borrows Less Than Expected in November, but Growth Gets Marked Down. Britain&#39;s government borrowed £8.7 billion last month, and that came in lower than expected. That&#39;s the headline from official figures on November&#39;s public finances. It&#39;s a modest piece of good news for a Treasury that is always watching the gap between what it spends and what it collects.
+
+The other half of the picture is less comfortable. Those same official data show economic growth has been revised down. In other words, the economy appears to be expanding more slowly than previously thought.
+
+The two numbers pull in different directions. Lower-than-expected borrowing eases some immediate pressure on the public finances. A weaker growth picture, though, can make the longer-term math harder. Slower growth generally means less tax revenue than a faster-growing economy would bring in, which is why the revision matters.
+
+For ordinary Britons, public finances shape decisions on taxes, spending and services. The figures also arrive after other recent UK data showed inflation holding at 3.6% and pay growth failing to keep up with prices. Taken together, it&#39;s a picture of an economy where households and government alike are under strain. We&#39;ll be watching whether the growth revision changes the government&#39;s room to maneuver in the months ahead." onclick="playStory(6)">
+<div class="kicker"><span class="num">07</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">UK Borrows Less Than Expected in November, but Growth Gets Marked Down</div>
+<div class="sbody">Britain&#39;s government borrowed £8.7 billion last month, and that came in lower than expected. That&#39;s the headline from official figures on November&#39;s public finances. It&#39;s a modest piece of good news for a Treasury that is always watching the gap between what it spends and what it collects.
+
+The other half of the picture is less comfortable. Those same official data show economic growth has been revised down. In other words, the economy appears to be expanding more slowly than previously thought.
+
+The two numbers pull in different directions. Lower-than-expected borrowing eases some immediate pressure on the public finances. A weaker growth picture, though, can make the longer-term math harder. Slower growth generally means less tax revenue than a faster-growing economy would bring in, which is why the revision matters.
+
+For ordinary Britons, public finances shape decisions on taxes, spending and services. The figures also arrive after other recent UK data showed inflation holding at 3.6% and pay growth failing to keep up with prices. Taken together, it&#39;s a picture of an economy where households and government alike are under strain. We&#39;ll be watching whether the growth revision changes the government&#39;s room to maneuver in the months ahead.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a4a8a">STOCKS</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="7" data-speech="STOCKS. Tom Lee Sees the S&amp;P 500 Reaching 8,500 by May. Tom Lee has put a number and a deadline on the next leg of the market: 8,500 on the S&amp;P 500 by May. His case rests on history. He argues that past market patterns point to that level being within reach over the next several months. The headline also carries a twist, which is that a fresh record high may not arrive until 2027. So the path he&#39;s describing may not be a straight line up. For context, one strategist put the S&amp;P 500 about 11% below its recent high in mid-December, and that gap is what any rally would have to close. Lee&#39;s message to investors is just as pointed as his target. He says they shouldn&#39;t try to time the market. The reasoning behind that advice is simple. Anyone who sells to dodge a rough patch has to guess correctly twice, once on the way out and once on the way back in. For ordinary investors, especially those with retirement money in broad index funds, the takeaway is to stay invested through the choppiness rather than chase a forecast. A price target is a view, not a promise, and 8,500 is one strategist&#39;s read of how the history might rhyme." onclick="playStory(7)">
+<div class="kicker"><span class="num">08</span><span class="stag" style="background:#1a4a8a">STOCKS</span></div>
+<div class="stitle">Tom Lee Sees the S&amp;P 500 Reaching 8,500 by May</div>
+<div class="sbody">Tom Lee has put a number and a deadline on the next leg of the market: 8,500 on the S&amp;P 500 by May. His case rests on history. He argues that past market patterns point to that level being within reach over the next several months. The headline also carries a twist, which is that a fresh record high may not arrive until 2027. So the path he&#39;s describing may not be a straight line up. For context, one strategist put the S&amp;P 500 about 11% below its recent high in mid-December, and that gap is what any rally would have to close. Lee&#39;s message to investors is just as pointed as his target. He says they shouldn&#39;t try to time the market. The reasoning behind that advice is simple. Anyone who sells to dodge a rough patch has to guess correctly twice, once on the way out and once on the way back in. For ordinary investors, especially those with retirement money in broad index funds, the takeaway is to stay invested through the choppiness rather than chase a forecast. A price target is a view, not a promise, and 8,500 is one strategist&#39;s read of how the history might rhyme.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="8" data-speech="STOCKS. Citi Says Stocks Have Room to Breathe, but Lack a Crucial Spark. Citi&#39;s read on the stock market comes down to two ideas. Stocks have room to breathe, but something important is missing. That something is earnings momentum. Citi points out that earnings revisions have slowed markedly in the last quarter of 2026. Revisions are the changes analysts make to their profit forecasts, and when they&#39;re rising, they tend to give stocks a tailwind. Now that tailwind has faded, and that removes some of the impetus behind the market. It doesn&#39;t mean the market is in trouble. It means the market is waiting for a reason to move. Citi says the next one could arrive in January, when companies report fourth-quarter results. If those numbers come in good, they could fuel further gains. For investors, that makes the start of earnings season the next real test. Until then, Citi&#39;s message is that the market has space to hold its ground, just not an obvious catalyst to push it higher." onclick="playStory(8)">
+<div class="kicker"><span class="num">09</span><span class="stag" style="background:#1a4a8a">STOCKS</span></div>
+<div class="stitle">Citi Says Stocks Have Room to Breathe, but Lack a Crucial Spark</div>
+<div class="sbody">Citi&#39;s read on the stock market comes down to two ideas. Stocks have room to breathe, but something important is missing. That something is earnings momentum. Citi points out that earnings revisions have slowed markedly in the last quarter of 2026. Revisions are the changes analysts make to their profit forecasts, and when they&#39;re rising, they tend to give stocks a tailwind. Now that tailwind has faded, and that removes some of the impetus behind the market. It doesn&#39;t mean the market is in trouble. It means the market is waiting for a reason to move. Citi says the next one could arrive in January, when companies report fourth-quarter results. If those numbers come in good, they could fuel further gains. For investors, that makes the start of earnings season the next real test. Until then, Citi&#39;s message is that the market has space to hold its ground, just not an obvious catalyst to push it higher.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#c8390a">WORLD</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="9" data-speech="WORLD. Argentina Court Set to Rule in the Trial Over Maradona&#39;s Death. Argentina is about to hear a verdict in the case over how one of its most famous sons died. A court is set to announce its ruling in the trial over Diego Maradona&#39;s 2020 death. Six people are waiting to learn their fate: three doctors, two nurses and a psychologist. The trial ran for six months, and the verdict ends a long wait for a country that has followed the case closely. The reporting we have doesn&#39;t spell out the specific charges, so we won&#39;t guess at them here. What&#39;s clear is that this is the moment the court will say whether the people who were part of Maradona&#39;s care bear legal responsibility. Maradona&#39;s name carries enormous weight in Argentina, which is why a medical trial like this has drawn so much attention. The defendants have been waiting through months of proceedings to find out what the judges decided. We&#39;ll be watching for the ruling, and for any reaction from the families and lawyers involved once it&#39;s read out." onclick="playStory(9)">
+<div class="kicker"><span class="num">10</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Argentina Court Set to Rule in the Trial Over Maradona&#39;s Death</div>
+<div class="sbody">Argentina is about to hear a verdict in the case over how one of its most famous sons died. A court is set to announce its ruling in the trial over Diego Maradona&#39;s 2020 death. Six people are waiting to learn their fate: three doctors, two nurses and a psychologist. The trial ran for six months, and the verdict ends a long wait for a country that has followed the case closely. The reporting we have doesn&#39;t spell out the specific charges, so we won&#39;t guess at them here. What&#39;s clear is that this is the moment the court will say whether the people who were part of Maradona&#39;s care bear legal responsibility. Maradona&#39;s name carries enormous weight in Argentina, which is why a medical trial like this has drawn so much attention. The defendants have been waiting through months of proceedings to find out what the judges decided. We&#39;ll be watching for the ruling, and for any reaction from the families and lawyers involved once it&#39;s read out.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="10" data-speech="WORLD. Russian Attacks Bring Cold and Layoffs to Ukraine&#39;s &quot;Heart of Steel&quot;. Winter is setting in, and in President Zelensky&#39;s hometown the threat is both the cold and the loss of work. The city is preparing for the potential loss of thousands of jobs at a steelworks. The Times describes the plant as a target for economic warfare, and says the Russian attacks have brought cold as well as layoffs. The reporting frames this as a campaign that reaches beyond the front line. Strikes that hit industry don&#39;t just damage buildings. They threaten the paychecks of the people who work there. A steelworks of this kind can anchor an entire local economy, so cutting thousands of jobs would be felt across the city. Residents are dealing with the cold and the prospect of unemployment at the same time. The story shows how the war&#39;s pressure on Ukraine now includes its industrial base, and how much of that pressure lands on ordinary workers." onclick="playStory(10)">
+<div class="kicker"><span class="num">11</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Russian Attacks Bring Cold and Layoffs to Ukraine&#39;s &quot;Heart of Steel&quot;</div>
+<div class="sbody">Winter is setting in, and in President Zelensky&#39;s hometown the threat is both the cold and the loss of work. The city is preparing for the potential loss of thousands of jobs at a steelworks. The Times describes the plant as a target for economic warfare, and says the Russian attacks have brought cold as well as layoffs. The reporting frames this as a campaign that reaches beyond the front line. Strikes that hit industry don&#39;t just damage buildings. They threaten the paychecks of the people who work there. A steelworks of this kind can anchor an entire local economy, so cutting thousands of jobs would be felt across the city. Residents are dealing with the cold and the prospect of unemployment at the same time. The story shows how the war&#39;s pressure on Ukraine now includes its industrial base, and how much of that pressure lands on ordinary workers.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="11" data-speech="WORLD. Barrick Declares Force Majeure at Pakistan Mine After Deadly Attack. One of the biggest names in mining has stopped work at a key project in Pakistan. The Canadian firm Barrick has suspended operations at its copper-gold mine and declared force majeure after a deadly attack. Force majeure is a legal step that lets a company pause its obligations when events outside its control make it impossible to carry on as normal. The news matters because the project is described as a key one for the company. The attack has also become a diplomatic flashpoint. Pakistan says it has evidence against India and Afghanistan. The reporting doesn&#39;t detail that evidence, and we haven&#39;t seen any response from either country in this material. For now, the practical effect is that work at the site has stopped. How long the suspension lasts will depend on security and on what investigators find. It also raises questions for foreign investors in Pakistan&#39;s mining sector." onclick="playStory(11)">
+<div class="kicker"><span class="num">12</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Barrick Declares Force Majeure at Pakistan Mine After Deadly Attack</div>
+<div class="sbody">One of the biggest names in mining has stopped work at a key project in Pakistan. The Canadian firm Barrick has suspended operations at its copper-gold mine and declared force majeure after a deadly attack. Force majeure is a legal step that lets a company pause its obligations when events outside its control make it impossible to carry on as normal. The news matters because the project is described as a key one for the company. The attack has also become a diplomatic flashpoint. Pakistan says it has evidence against India and Afghanistan. The reporting doesn&#39;t detail that evidence, and we haven&#39;t seen any response from either country in this material. For now, the practical effect is that work at the site has stopped. How long the suspension lasts will depend on security and on what investigators find. It also raises questions for foreign investors in Pakistan&#39;s mining sector.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="12" data-speech="WORLD. Iran Blames the U.S. for an Iraq Strike That Killed Three Iranians and an Iraqi. Tehran is pointing the finger at Washington after a deadly strike on a vehicle in Iraq. Iran says the attack in Dhi Qar killed three Iranians and an Iraqi. Iranian officials accuse the United States of carrying it out. The reporting we have doesn&#39;t include a response from Washington. Iraq&#39;s prime minister has ordered an investigation, so the question of who was responsible is now an official matter in Baghdad. The strike puts Iraq in a delicate position, since it sits between two governments with a long and tense relationship. Iranian accusations like this can raise the temperature across the region quickly, especially when Iranian citizens are among the dead. Much will depend on what the Iraqi inquiry finds and how both Tehran and Washington respond. For now, the details of who was in the vehicle and why they were targeted remain unclear." onclick="playStory(12)">
+<div class="kicker"><span class="num">13</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Iran Blames the U.S. for an Iraq Strike That Killed Three Iranians and an Iraqi</div>
+<div class="sbody">Tehran is pointing the finger at Washington after a deadly strike on a vehicle in Iraq. Iran says the attack in Dhi Qar killed three Iranians and an Iraqi. Iranian officials accuse the United States of carrying it out. The reporting we have doesn&#39;t include a response from Washington. Iraq&#39;s prime minister has ordered an investigation, so the question of who was responsible is now an official matter in Baghdad. The strike puts Iraq in a delicate position, since it sits between two governments with a long and tense relationship. Iranian accusations like this can raise the temperature across the region quickly, especially when Iranian citizens are among the dead. Much will depend on what the Iraqi inquiry finds and how both Tehran and Washington respond. For now, the details of who was in the vehicle and why they were targeted remain unclear.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a5c8a">US</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="13" data-speech="US. Eisenkot Heads to Mar-a-Lago Just 12 Days Into the Job. Israel&#39;s new prime minister, Eisenkot, is about to take his first big diplomatic trip, and it&#39;s to Florida. He&#39;ll meet President Trump face to face at Mar-a-Lago, only 12 days after taking office. That&#39;s a fast turnaround for a new leader.
+
+The timing matters because of what&#39;s coming in Washington. Democrats take control of Congress in January, and they&#39;ve signaled they want to curtail U.S. military aid to Israel. That sets up a shift in the politics around one of the closest security relationships America has.
+
+So this meeting is a chance for the two leaders to size each other up before the new Congress arrives. The summary of the meeting doesn&#39;t say what&#39;s on the agenda. It also doesn&#39;t say whether aid will come up directly, though the backdrop makes it hard to ignore.
+
+Backers of U.S. military assistance to Israel and those who want it limited have both been making their cases. The fight will now move to Capitol Hill. Next month, Democrats will have the power to act on what they&#39;ve been saying.
+
+For Eisenkot, the early meeting puts a relationship with the president at the top of his to-do list. For Trump, it&#39;s a chance to host a new Israeli leader before the political landscape at home changes. We&#39;ll be watching for any statements that come out of Mar-a-Lago, especially on aid." onclick="playStory(13)">
+<div class="kicker"><span class="num">14</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">Eisenkot Heads to Mar-a-Lago Just 12 Days Into the Job</div>
+<div class="sbody">Israel&#39;s new prime minister, Eisenkot, is about to take his first big diplomatic trip, and it&#39;s to Florida. He&#39;ll meet President Trump face to face at Mar-a-Lago, only 12 days after taking office. That&#39;s a fast turnaround for a new leader.
+
+The timing matters because of what&#39;s coming in Washington. Democrats take control of Congress in January, and they&#39;ve signaled they want to curtail U.S. military aid to Israel. That sets up a shift in the politics around one of the closest security relationships America has.
+
+So this meeting is a chance for the two leaders to size each other up before the new Congress arrives. The summary of the meeting doesn&#39;t say what&#39;s on the agenda. It also doesn&#39;t say whether aid will come up directly, though the backdrop makes it hard to ignore.
+
+Backers of U.S. military assistance to Israel and those who want it limited have both been making their cases. The fight will now move to Capitol Hill. Next month, Democrats will have the power to act on what they&#39;ve been saying.
+
+For Eisenkot, the early meeting puts a relationship with the president at the top of his to-do list. For Trump, it&#39;s a chance to host a new Israeli leader before the political landscape at home changes. We&#39;ll be watching for any statements that come out of Mar-a-Lago, especially on aid.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="14" data-speech="US. Trump&#39;s Clemency Decisions Draw Scrutiny: Allies Pardoned, Long-Serving Black Inmates Rejected. A new look at President Trump&#39;s use of clemency finds two very different outcomes. Allies of the president have received pardons. Meanwhile, long-serving Black inmates have been turned down.
+
+The reporting makes clear that the picture isn&#39;t one-sided. The president&#39;s criminal justice policies have helped many inmates. But his clemency decisions, according to the report, have favored the wealthy and the well-connected.
+
+That&#39;s the contrast at the center of the story. On one side are people with money, influence or a personal connection to the president. On the other are inmates who have spent long stretches in prison and whose requests were rejected.
+
+The summary doesn&#39;t say how many people fall into each group. It doesn&#39;t say how the White House explains its decisions. Those details would matter to anyone judging the pattern.
+
+The clemency power belongs to the president, and the Constitution gives presidents wide latitude in using it. That&#39;s why decisions like these draw so much attention, from people who support the president&#39;s approach and from people who question it. In this case, the scrutiny is about who gets a second chance and who doesn&#39;t. For the inmates waiting on a decision, the stakes are measured in years." onclick="playStory(14)">
+<div class="kicker"><span class="num">15</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">Trump&#39;s Clemency Decisions Draw Scrutiny: Allies Pardoned, Long-Serving Black Inmates Rejected</div>
+<div class="sbody">A new look at President Trump&#39;s use of clemency finds two very different outcomes. Allies of the president have received pardons. Meanwhile, long-serving Black inmates have been turned down.
+
+The reporting makes clear that the picture isn&#39;t one-sided. The president&#39;s criminal justice policies have helped many inmates. But his clemency decisions, according to the report, have favored the wealthy and the well-connected.
+
+That&#39;s the contrast at the center of the story. On one side are people with money, influence or a personal connection to the president. On the other are inmates who have spent long stretches in prison and whose requests were rejected.
+
+The summary doesn&#39;t say how many people fall into each group. It doesn&#39;t say how the White House explains its decisions. Those details would matter to anyone judging the pattern.
+
+The clemency power belongs to the president, and the Constitution gives presidents wide latitude in using it. That&#39;s why decisions like these draw so much attention, from people who support the president&#39;s approach and from people who question it. In this case, the scrutiny is about who gets a second chance and who doesn&#39;t. For the inmates waiting on a decision, the stakes are measured in years.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="15" data-speech="US. Three Workers Dead at a Maine Wreath Company as Federal Officials Investigate. Three workers at a Maine company that makes holiday wreaths died during a respiratory virus outbreak in November, and federal officials are now investigating. The company sits in a big seasonal industry in Down East Maine. This is the busiest stretch of the year for that business.
+
+The deaths happened during the outbreak last month. The summary doesn&#39;t say which virus was involved. It also doesn&#39;t say how many other workers got sick, or what the investigators have found so far.
+
+What we do know is that federal officials have opened an investigation into the company. That points to questions about what happened inside the workplace and whether anything could have been done differently. Investigations like this can take time, and the answers don&#39;t always arrive quickly.
+
+Wreath-making in Down East Maine is work that ramps up every holiday season. It brings in seasonal labor and ties into the area&#39;s economy. That makes any outbreak at a company in the business a concern for the workers and for their community.
+
+For now, the facts are limited to the three deaths, the November outbreak and the federal inquiry. As investigators sort through what happened, more details may come out about the cause and the conditions at the company." onclick="playStory(15)">
+<div class="kicker"><span class="num">16</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">Three Workers Dead at a Maine Wreath Company as Federal Officials Investigate</div>
+<div class="sbody">Three workers at a Maine company that makes holiday wreaths died during a respiratory virus outbreak in November, and federal officials are now investigating. The company sits in a big seasonal industry in Down East Maine. This is the busiest stretch of the year for that business.
+
+The deaths happened during the outbreak last month. The summary doesn&#39;t say which virus was involved. It also doesn&#39;t say how many other workers got sick, or what the investigators have found so far.
+
+What we do know is that federal officials have opened an investigation into the company. That points to questions about what happened inside the workplace and whether anything could have been done differently. Investigations like this can take time, and the answers don&#39;t always arrive quickly.
+
+Wreath-making in Down East Maine is work that ramps up every holiday season. It brings in seasonal labor and ties into the area&#39;s economy. That makes any outbreak at a company in the business a concern for the workers and for their community.
+
+For now, the facts are limited to the three deaths, the November outbreak and the federal inquiry. As investigators sort through what happened, more details may come out about the cause and the conditions at the company.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#8a4a1a">SPORTS</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="16" data-speech="SPORTS. Roberto Martínez Takes Over the USMNT After Pochettino&#39;s Exit. The U.S. men&#39;s national team has a new head coach, and he&#39;s a familiar name on the international scene. Roberto Martínez was appointed Monday to lead the Americans through the 2030 World Cup cycle. He replaces Mauricio Pochettino, whose exit opened the job. Martínez arrives as a former manager of both Belgium and Portugal, so he&#39;s coached national teams at the highest level before. The announcement came with a ringing endorsement, as the move was billed as &quot;a perfect fit.&quot; That&#39;s a phrase you&#39;d expect from the people who made the hire, and it sets the bar for him right away. The appointment locks in direction for the next four years of the program. A new coach this early in the cycle gets time to build a roster and a style well ahead of the next World Cup. The sources provided don&#39;t say how Martínez plans to approach the job. They also don&#39;t say who he&#39;ll lean on from the current player pool. Those answers will start to come as he settles in and begins naming squads." onclick="playStory(16)">
+<div class="kicker"><span class="num">17</span><span class="stag" style="background:#8a4a1a">SPORTS</span></div>
+<div class="stitle">Roberto Martínez Takes Over the USMNT After Pochettino&#39;s Exit</div>
+<div class="sbody">The U.S. men&#39;s national team has a new head coach, and he&#39;s a familiar name on the international scene. Roberto Martínez was appointed Monday to lead the Americans through the 2030 World Cup cycle. He replaces Mauricio Pochettino, whose exit opened the job. Martínez arrives as a former manager of both Belgium and Portugal, so he&#39;s coached national teams at the highest level before. The announcement came with a ringing endorsement, as the move was billed as &quot;a perfect fit.&quot; That&#39;s a phrase you&#39;d expect from the people who made the hire, and it sets the bar for him right away. The appointment locks in direction for the next four years of the program. A new coach this early in the cycle gets time to build a roster and a style well ahead of the next World Cup. The sources provided don&#39;t say how Martínez plans to approach the job. They also don&#39;t say who he&#39;ll lean on from the current player pool. Those answers will start to come as he settles in and begins naming squads.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="17" data-speech="SPORTS. DeVito Rallies the Patriots Past the Chiefs. Tommy DeVito called it a &quot;street fight,&quot; and the Patriots won it. Monday night at Arrowhead Stadium, the New England quarterback engineered a 23-20 comeback over the Kansas City Chiefs, capped by a late touchdown. It&#39;s the kind of finish that changes a season. The win lifts New England to 8-6, and with three games left, the Patriots now control their own playoff hopes in the AFC. That means their fate is largely in their own hands rather than dependent on other teams. For Kansas City, it&#39;s another stumble. The Chiefs have now lost three of their past four games. Winning on the road in a hostile building, with the game on the line, is a strong résumé line for DeVito. The Patriots will try to carry that momentum through the final three weeks. The Chiefs, meanwhile, are left to figure out how a team that has stumbled this much can steady itself before the postseason arrives." onclick="playStory(17)">
+<div class="kicker"><span class="num">18</span><span class="stag" style="background:#8a4a1a">SPORTS</span></div>
+<div class="stitle">DeVito Rallies the Patriots Past the Chiefs</div>
+<div class="sbody">Tommy DeVito called it a &quot;street fight,&quot; and the Patriots won it. Monday night at Arrowhead Stadium, the New England quarterback engineered a 23-20 comeback over the Kansas City Chiefs, capped by a late touchdown. It&#39;s the kind of finish that changes a season. The win lifts New England to 8-6, and with three games left, the Patriots now control their own playoff hopes in the AFC. That means their fate is largely in their own hands rather than dependent on other teams. For Kansas City, it&#39;s another stumble. The Chiefs have now lost three of their past four games. Winning on the road in a hostile building, with the game on the line, is a strong résumé line for DeVito. The Patriots will try to carry that momentum through the final three weeks. The Chiefs, meanwhile, are left to figure out how a team that has stumbled this much can steady itself before the postseason arrives.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#6a2a8a">BBALL</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="18" data-speech="BBALL. Nike Cuts Ties With Kevin Durant Over Rival Youth League. Nike has ended its partnership with Kevin Durant, and the Rockets star says he never saw it coming. The company terminated the relationship over Durant&#39;s investment in a competing youth basketball league. Durant called the decision &quot;heartbreaking.&quot; He also said he was &quot;shocked and saddened&quot; by it.
+
+The move shows how seriously a major sneaker brand treats the youth game. Youth basketball circuits are where brands build relationships with the next generation of players. Nike&#39;s message is that backing a competitor in that space is a line it won&#39;t let a partner cross, even a star as prominent as Durant.
+
+The source material doesn&#39;t spell out the terms of the split or say what comes next for Durant&#39;s endorsements. It also doesn&#39;t say whether the two sides will talk further. Those are the questions to watch. For now, the split sets one of the sport&#39;s best-known players against the brand he&#39;d been tied to over a rival youth circuit." onclick="playStory(18)">
+<div class="kicker"><span class="num">19</span><span class="stag" style="background:#6a2a8a">BBALL</span></div>
+<div class="stitle">Nike Cuts Ties With Kevin Durant Over Rival Youth League</div>
+<div class="sbody">Nike has ended its partnership with Kevin Durant, and the Rockets star says he never saw it coming. The company terminated the relationship over Durant&#39;s investment in a competing youth basketball league. Durant called the decision &quot;heartbreaking.&quot; He also said he was &quot;shocked and saddened&quot; by it.
+
+The move shows how seriously a major sneaker brand treats the youth game. Youth basketball circuits are where brands build relationships with the next generation of players. Nike&#39;s message is that backing a competitor in that space is a line it won&#39;t let a partner cross, even a star as prominent as Durant.
+
+The source material doesn&#39;t spell out the terms of the split or say what comes next for Durant&#39;s endorsements. It also doesn&#39;t say whether the two sides will talk further. Those are the questions to watch. For now, the split sets one of the sport&#39;s best-known players against the brand he&#39;d been tied to over a rival youth circuit.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="19" data-speech="BBALL. Klay Thompson Becomes Third Player Ever to Hit 3,000 Career Threes. Klay Thompson has joined a club with only two other members. On Monday night he made the 3,000th three-pointer of his career. That makes him the third player in NBA history to reach the mark.
+
+The other two are Stephen Curry and James Harden. Curry is his former Warriors teammate, and the pair were known as the Splash Brothers. Harden is now with the Cavs.
+
+Only two players had ever reached 3,000 before Thompson. Curry is the one he shares the most history with, so it&#39;s fitting that his name sits right next to Thompson&#39;s on this list. The milestone is a measure of sustained long-range shooting over a career, not one hot night.
+
+The source material doesn&#39;t say how the game itself went, so the milestone is the story. Thompson has now made history alongside the two players who defined modern long-range shooting." onclick="playStory(19)">
+<div class="kicker"><span class="num">20</span><span class="stag" style="background:#6a2a8a">BBALL</span></div>
+<div class="stitle">Klay Thompson Becomes Third Player Ever to Hit 3,000 Career Threes</div>
+<div class="sbody">Klay Thompson has joined a club with only two other members. On Monday night he made the 3,000th three-pointer of his career. That makes him the third player in NBA history to reach the mark.
+
+The other two are Stephen Curry and James Harden. Curry is his former Warriors teammate, and the pair were known as the Splash Brothers. Harden is now with the Cavs.
+
+Only two players had ever reached 3,000 before Thompson. Curry is the one he shares the most history with, so it&#39;s fitting that his name sits right next to Thompson&#39;s on this list. The milestone is a measure of sustained long-range shooting over a career, not one hot night.
+
+The source material doesn&#39;t say how the game itself went, so the milestone is the story. Thompson has now made history alongside the two players who defined modern long-range shooting.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#d4660a">AI</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="20" data-speech="AI. Opus 5.6 and Sonnet 5.6: Build a Replay Harness Before You Repoint Anything. Anthropic has introduced Claude Opus 5.6 and Claude Sonnet 5.6. The headlines don&#39;t give benchmarks, pricing, or model IDs, so the move is to measure them yourself rather than trust a launch post. Your twelve scheduled tasks are already an eval suite, and you just haven&#39;t been saving the data. Start by logging every run&#39;s input and final output to disk, and keep the ones a human already signed off on. That archive is your ground truth.
+
+Next, make the model name a single variable in each task&#39;s config instead of a string buried in a prompt. Then replay last month&#39;s inputs against Sonnet 5.6 and Opus 5.6 and diff them against the approved outputs. Don&#39;t eyeball the diffs. Have the task emit structured JSON, with fields like tenant name, lease end date, escalation clause, and late-fee terms, and score the fields mechanically. A field-level miss rate per model tells you more than any leaderboard.
+
+Here&#39;s the concrete version for your world. Take twenty leases you&#39;ve already summarized and verified, run them through both models, and count the misses on the dates and dollar amounts. If Sonnet 5.6 matches on everything except a handful of messy scans, that&#39;s your routing rule. Sonnet runs the daily Buildium and rent-roll jobs, and a validator, such as a plain script that checks the totals against the ledger, escalates only the failures to Opus 5.6. You pay the top-tier price only on the documents that earn it.
+
+One timing note. Notebookcheck reports Anthropic is offering doubled Claude usage and a limit reset, with a catch the headline doesn&#39;t spell out. Read the terms before you plan around it, and confirm it applies to headless and Claude Code usage. If it does, spend that window on the replay runs, since a one-time bulk evaluation is exactly the kind of job it suits. Finally, keep the old model pinned in production until the harness shows a clean pass, then flip the variable and keep the harness for the next release." onclick="playStory(20)">
+<div class="kicker"><span class="num">21</span><span class="stag" style="background:#d4660a">AI</span></div>
+<div class="stitle">Opus 5.6 and Sonnet 5.6: Build a Replay Harness Before You Repoint Anything</div>
+<div class="sbody">Anthropic has introduced Claude Opus 5.6 and Claude Sonnet 5.6. The headlines don&#39;t give benchmarks, pricing, or model IDs, so the move is to measure them yourself rather than trust a launch post. Your twelve scheduled tasks are already an eval suite, and you just haven&#39;t been saving the data. Start by logging every run&#39;s input and final output to disk, and keep the ones a human already signed off on. That archive is your ground truth.
+
+Next, make the model name a single variable in each task&#39;s config instead of a string buried in a prompt. Then replay last month&#39;s inputs against Sonnet 5.6 and Opus 5.6 and diff them against the approved outputs. Don&#39;t eyeball the diffs. Have the task emit structured JSON, with fields like tenant name, lease end date, escalation clause, and late-fee terms, and score the fields mechanically. A field-level miss rate per model tells you more than any leaderboard.
+
+Here&#39;s the concrete version for your world. Take twenty leases you&#39;ve already summarized and verified, run them through both models, and count the misses on the dates and dollar amounts. If Sonnet 5.6 matches on everything except a handful of messy scans, that&#39;s your routing rule. Sonnet runs the daily Buildium and rent-roll jobs, and a validator, such as a plain script that checks the totals against the ledger, escalates only the failures to Opus 5.6. You pay the top-tier price only on the documents that earn it.
+
+One timing note. Notebookcheck reports Anthropic is offering doubled Claude usage and a limit reset, with a catch the headline doesn&#39;t spell out. Read the terms before you plan around it, and confirm it applies to headless and Claude Code usage. If it does, spend that window on the replay runs, since a one-time bulk evaluation is exactly the kind of job it suits. Finally, keep the old model pinned in production until the harness shows a clean pass, then flip the variable and keep the harness for the next release.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div>
+<div class="footer">
+    Generated by Claude AI &middot; Reuters &middot; NYT &middot; BBC &middot; FT &middot; MarketWatch &middot; ESPN &middot; The Real Deal &middot; HousingWire<br>
+    Tuesday, December 22, 2026 &middot; Your Daily Brief
+</div>
+<div class="player">
+  <div class="pnow"><span>Now Playing</span><span class="pnow-t" id="nt">Tap Play All to begin</span></div>
+  <div class="pctrl">
+    <button class="pbtn" onclick="togglePlay()"><svg id="pi" width="20" height="20" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+    <button class="pskip" onclick="skipNext()"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg></button>
+    <div class="pw">
+      <div class="pt" onclick="seek(event)"><div class="pf" id="pf"></div></div>
+      <div class="tr"><span id="tc">0:00</span><span id="tt">0:00</span></div>
+    </div>
+    <button class="spd" id="sb" onclick="cycleSPd()">1.1x</button>
+  </div>
+</div>
+<script>
+const cards=Array.from(document.querySelectorAll('.card'));
+const stories=cards.map(c=>({title:c.querySelector('.stitle').textContent,speech:c.dataset.speech}));
+let cur=-1,going=false,paused=false,allMode=false,si=2,utt=null,dur=0,el=0,ts=null,tid=null;
+    const spds=[0.85,1,1.1,1.2,1.5,1.75],slab=['0.85x','1x','1.1x','1.2x','1.5x','1.75x'];
+const syn=window.speechSynthesis;
+function gv(){
+  const v=syn.getVoices();
+  const preferred=['Samantha','Karen','Daniel','Google US English','Google UK English Female','Microsoft Zira','Microsoft Mark','Moira','Tessa'];
+  for(const name of preferred){const f=v.find(x=>x.name.includes(name)&&x.lang.startsWith('en'));if(f)return f;}
+  return v.find(x=>x.lang==='en-US')||v.find(x=>x.lang.startsWith('en'))||v[0];
+}
+function fmt(s){if(!s||isNaN(s))return'0:00';return Math.floor(s/60)+':'+(Math.floor(s%60)+'').padStart(2,'0');}
+function tick(){if(!ts)return;el=(Date.now()-ts)/1000;document.getElementById('pf').style.width=Math.min(el/dur*100,100)+'%';document.getElementById('tc').textContent=fmt(el);}
+function setActive(i){cards.forEach(c=>c.classList.remove('active'));if(i>=0){cards[i].classList.add('active');cards[i].scrollIntoView({behavior:'smooth',block:'center'});}}
+function playStory(i,auto=false){
+  if(!auto)allMode=false;
+  syn.cancel();clearInterval(tid);going=false;paused=false;
+  cur=i;const s=stories[i];
+  document.getElementById('nt').textContent=s.title;
+  setActive(i);
+  utt=new SpeechSynthesisUtterance(s.speech);
+  utt.rate=spds[si];utt.pitch=1.05;utt.volume=1;
+  const v=gv();if(v)utt.voice=v;
+  dur=s.speech.split(' ').length/(150*spds[si])*60;
+  document.getElementById('tt').textContent=fmt(dur);
+  document.getElementById('tc').textContent='0:00';
+  document.getElementById('pf').style.width='0%';
+  utt.onstart=()=>{going=true;ts=Date.now();tid=setInterval(tick,600);document.getElementById('pi').innerHTML='<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';};
+  utt.onend=()=>{going=false;clearInterval(tid);document.getElementById('pf').style.width='100%';document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>';if(allMode&&cur<stories.length-1)setTimeout(()=>playStory(cur+1,true),700);else if(allMode){document.getElementById('nt').textContent='  All stories complete!';setActive(-1);allMode=false;}};
+  utt.onerror=()=>{going=false;clearInterval(tid);document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>'};
+  syn.speak(utt);
+}
+function togglePlay(){
+  if(!going&&!paused){if(cur===-1&&stories.length){allMode=true;playStory(0,true);}else if(cur>=0)playStory(cur,allMode);return;}
+  if(going){syn.pause();going=false;paused=true;clearInterval(tid);document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>';}
+  else{syn.resume();going=true;paused=false;ts=Date.now()-(el*1000);tid=setInterval(tick,600);document.getElementById('pi').innerHTML='<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';}
+}
+function skipNext(){if(cur<stories.length-1)playStory(cur+1,allMode);}
+function startAll(){allMode=true;playStory(0,true);}
+function cycleSpd(){si=(si+1)%spds.length;document.getElementById('sb').textContent=slab[si];if(going||paused){const i=cur;syn.cancel();clearInterval(tid);going=false;paused=false;playStory(i,allMode);}}
+function seek(e){el=(e.offsetX/e.currentTarget.offsetWidth)*dur;if(cur>=0){const i=cur;syn.cancel();clearInterval(tid);going=false;paused=false;playStory(i,allMode);}}
+if(syn.onvoiceschanged!==undefined)syn.onvoiceschanged=()=>{};
+</script>
+</body>
+</html>
