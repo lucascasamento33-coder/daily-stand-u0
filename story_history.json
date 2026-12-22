@@ -1,111 +1,4 @@
 {
-  "2026-12-11": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Where Rates Stand: A Fed Hike, More Signaled, and Multifamily Debt Already Under Strain",
-      "facts": "The Fed raised rates this week and signaled more hikes ahead, which lands on a multifamily debt market that's already showing stress. Reuters reported last week that the market expected two more hikes in 2027, so a pause isn't what owners should be underwriting."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Mamdani Administration Proposes Disclosure Rule for AI-Altered Rental Photos",
-      "facts": "Brokers and landlords may soon have to tell renters when a listing photo has been digitally altered. Mayor Zohran Mamdani and the Department of Consumer and Worker Protection announced the proposed rule on Wednesday."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "One Montague Place Lands $432 Million in Construction Debt, Among the City's Biggest of 2026",
-      "facts": "A $432 million construction loan for a single Downtown Brooklyn site is now finalized, and Commercial Observer calls it one of New York City's largest construction loans of 2026. Northwind Group and InterVest are providing the debt for One Montague Place."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "NYC Tenants Must Pay Landlords $25 Per Natural Gas Alarm",
-      "facts": "Add a new line to the tenant charge sheet: $25 per natural gas alarm. Bushwick Daily reports that New York City tenants must pay landlords $25 for each alarm."
-    },
-    {
-      "section": "Economy",
-      "title": "Inflation Cooled in November, but Price Increases Are Still Everywhere",
-      "facts": "The latest inflation report brought a little relief, though not much of it. The Consumer Price Index ticked down in November, and the headline reading eased as oil prices sank."
-    },
-    {
-      "section": "Economy",
-      "title": "Fed Finalizes Looser Capital Rules for Banks Over Internal Division",
-      "facts": "The Federal Reserve has finalized a rewrite of bank capital rules that loosens the requirements, and the central bank wasn't united in doing it. The vote was described as divided, so the decision came with open disagreement inside the institution."
-    },
-    {
-      "section": "Economy",
-      "title": "UK Economy Stalls in October, Missing Analysts' Expectations",
-      "facts": "Britain's economy didn't grow at all in October, and that was weaker than analysts had expected. The flat reading is a disappointment because forecasters were looking for some expansion."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Stocks Hit Their Worst December Start Since 1980, and the Fed Just Raised Rates",
-      "facts": "Wall Street is having its roughest opening to December in more than four decades. The Federal Reserve raised interest rates this week, and the market sold off hard in the second day of reaction."
-    },
-    {
-      "section": "US Stocks",
-      "title": "AI Spending Worries Hit Futures While Oil Slides on Iran Hopes",
-      "facts": "Stock futures are pointing lower this morning, and the reason is the same one that's been rattling traders all month: worries about how much money is being poured into artificial intelligence. Benzinga lists Palo Alto Networks, Oracle, GameStop and Roblox as the names in focus ahead of the open."
-    },
-    {
-      "section": "World News",
-      "title": "Trump Ally Who Helped Bring MAGA to Latin America Is Accused of Ordering a Hit on His Ex-Girlfriend",
-      "facts": "Fernando Cerimedo has been feted at Mar-a-Lago, and now he stands accused of ordering a hit on his former girlfriend. The accusation is a sharp turn for a man who has been described as a Trump ally."
-    },
-    {
-      "section": "World News",
-      "title": "Russia Strikes Ukraine's Bridges in What Zelenskyy Says Is an Attempt to Split the Country in Two",
-      "facts": "Six people are dead after Russian strikes hit key infrastructure across Ukraine. The most striking claim came from President Volodymyr Zelenskyy."
-    },
-    {
-      "section": "World News",
-      "title": "Xi Heads to Miami to Meet Trump, Playing Nice With the President While Tuning Out Washington",
-      "facts": "Xi Jinping is flying to Miami to sit down with President Trump. The Chinese leader's approach, according to analysis of his strategy, is to avoid a fight with Washington."
-    },
-    {
-      "section": "World News",
-      "title": "Eisenkot Takes Office as Israel's Prime Minister and Netanyahu Vows to Fight On",
-      "facts": "Israel has a new prime minister, and Benjamin Netanyahu is not going quietly. Gadi Eisenkot has chaired his first cabinet meeting, after parliament voted to oust Netanyahu's government."
-    },
-    {
-      "section": "US News",
-      "title": "Washington Tells Cuba's Leaders to Accept Exile or Face Invasion",
-      "facts": "The United States has put an ultimatum to Cuba's leadership: accept exile, or risk an invasion. That's the pressure Washington is now applying, and it's an escalation."
-    },
-    {
-      "section": "US News",
-      "title": "Nuclear Watchdog Chief Says Months of War Haven't Done What a 2025 Attack Did",
-      "facts": "Rafael Grossi, who runs the world's nuclear inspection agency, has a blunt assessment of the war with Iran. He calls it a \"waste of time.\" Grossi says an attack in 2025 did set back Iran's nuclear program."
-    },
-    {
-      "section": "US News",
-      "title": "Chicago's Budget Strain Raises the Prospect of a Bond Downgrade",
-      "facts": "Chicago's finances are under heavy strain, and a possible bond rating downgrade is looming. Pensions, police settlements and social programs are all pulling on the city's budget at once."
-    },
-    {
-      "section": "Sports",
-      "title": "MLB and Players Meet for the First Time Since the Lockout, and the Salary Cap Gap Hasn't Budged",
-      "facts": "Baseball's two sides finally sat down Thursday, and nothing moved. Major League Baseball and the players' union met for the first time since the lockout began."
-    },
-    {
-      "section": "Sports",
-      "title": "Women's World Cup Draw Arrives Friday, and a U.S.-Spain Semifinal Is on the Table",
-      "facts": "The Women's World Cup draw is Friday, and the path ahead for the U.S. could run straight through Spain."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Nets and Pelicans Agree to a Blockbuster Built Around Murphy and Poole",
-      "facts": "Brooklyn is making a big move, according to sources. The Nets are acquiring Trey Murphy III and Jordan Poole from the Pelicans."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Cade Cunningham Is Out at Least Two More Weeks With a Knee Injury",
-      "facts": "The Pistons just got a long wait on their star guard. Cade Cunningham is expected to miss two more weeks before his injured right knee is reevaluated, sources told ESPN."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Claude Duet Drops Its Waitlist: Run a Bake-Off Against Your Mac Mini Before You Trust It",
-      "facts": "Claude Duet just left research preview. The headlines say Anthropic's work agent is now open in more than 150 countries with no waitlist, and one outlet reports that Europe has to wait."
-    }
-  ],
   "2026-12-12": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1159,6 +1052,113 @@
       "section": "Basketball (NBA & College)",
       "title": "Embiid Sidelined by Ankle Sprain and Bone Bruise, Set for Reevaluation in a Week",
       "facts": "Joel Embiid won't play Monday night, and the Sixers won't know more about his return for another week. A source says the center has a left ankle sprain and a bone bruise."
+    }
+  ],
+  "2026-12-22": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Sticky Core PCE Keeps Rate-Hike Bets Alive, and Gold Is Feeling It",
+      "facts": "Core PCE inflation is staying sticky, and that's keeping more Federal Reserve rate hikes in play. StoneX makes that call in its latest read on the inflation gauge."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "City Council Unveils a Playbook for 110,000 New Homes",
+      "facts": "The City Council has put out what Patch calls a playbook to make room for 110,000 new homes. That's the number the headline gives, and it frames the Council's housing agenda around supply."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "SL Green and Mori Building Pay $257.4 Million for 350 Madison Avenue",
+      "facts": "SL Green Realty has teamed up with Tokyo-based Mori Building Company to buy 350 Madison Avenue, a 25-story office property in Midtown East. The seller is RFR Holding."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Maddd Equities Lands a $61 Million Refi in Mott Haven",
+      "facts": "Jorge Madruga's Maddd Equities has landed a $61 million refinancing for a South Bronx property that's currently occupied by a charter school. Commercial Observer reports that the financing comes from Metropolitan Commercial Bank."
+    },
+    {
+      "section": "Economy",
+      "title": "Even the Skeptics Now Say A.I. Is Squeezing Young Workers Out of Jobs",
+      "facts": "The evidence that artificial intelligence is hurting job prospects for young workers has now won over some of the people who doubted it most. Economists spent a while skeptical that A.I."
+    },
+    {
+      "section": "Economy",
+      "title": "Congress Passes AI Chip Export Limits, and Beijing Threatens Countermeasures",
+      "facts": "Congress has now finished the job. The House followed the Senate in passing the Match Act, a set of export restrictions on artificial intelligence chips."
+    },
+    {
+      "section": "Economy",
+      "title": "UK Borrows Less Than Expected in November, but Growth Gets Marked Down",
+      "facts": "Britain's government borrowed \u00a38.7 billion last month, and that came in lower than expected. That's the headline from official figures on November's public finances."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Tom Lee Sees the S&P 500 Reaching 8,500 by May",
+      "facts": "Tom Lee has put a number and a deadline on the next leg of the market: 8,500 on the S&P 500 by May. His case rests on history."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Citi Says Stocks Have Room to Breathe, but Lack a Crucial Spark",
+      "facts": "Citi's read on the stock market comes down to two ideas. Stocks have room to breathe, but something important is missing."
+    },
+    {
+      "section": "World News",
+      "title": "Argentina Court Set to Rule in the Trial Over Maradona's Death",
+      "facts": "Argentina is about to hear a verdict in the case over how one of its most famous sons died. A court is set to announce its ruling in the trial over Diego Maradona's 2020 death."
+    },
+    {
+      "section": "World News",
+      "title": "Russian Attacks Bring Cold and Layoffs to Ukraine's \"Heart of Steel\"",
+      "facts": "Winter is setting in, and in President Zelensky's hometown the threat is both the cold and the loss of work. The city is preparing for the potential loss of thousands of jobs at a steelworks."
+    },
+    {
+      "section": "World News",
+      "title": "Barrick Declares Force Majeure at Pakistan Mine After Deadly Attack",
+      "facts": "One of the biggest names in mining has stopped work at a key project in Pakistan. The Canadian firm Barrick has suspended operations at its copper-gold mine and declared force majeure after a deadly attack."
+    },
+    {
+      "section": "World News",
+      "title": "Iran Blames the U.S. for an Iraq Strike That Killed Three Iranians and an Iraqi",
+      "facts": "Tehran is pointing the finger at Washington after a deadly strike on a vehicle in Iraq. Iran says the attack in Dhi Qar killed three Iranians and an Iraqi."
+    },
+    {
+      "section": "US News",
+      "title": "Eisenkot Heads to Mar-a-Lago Just 12 Days Into the Job",
+      "facts": "Israel's new prime minister, Eisenkot, is about to take his first big diplomatic trip, and it's to Florida. He'll meet President Trump face to face at Mar-a-Lago, only 12 days after taking office."
+    },
+    {
+      "section": "US News",
+      "title": "Trump's Clemency Decisions Draw Scrutiny: Allies Pardoned, Long-Serving Black Inmates Rejected",
+      "facts": "A new look at President Trump's use of clemency finds two very different outcomes. Allies of the president have received pardons."
+    },
+    {
+      "section": "US News",
+      "title": "Three Workers Dead at a Maine Wreath Company as Federal Officials Investigate",
+      "facts": "Three workers at a Maine company that makes holiday wreaths died during a respiratory virus outbreak in November, and federal officials are now investigating. The company sits in a big seasonal industry in Down East Maine."
+    },
+    {
+      "section": "Sports",
+      "title": "Roberto Mart\u00ednez Takes Over the USMNT After Pochettino's Exit",
+      "facts": "The U.S. men's national team has a new head coach, and he's a familiar name on the international scene."
+    },
+    {
+      "section": "Sports",
+      "title": "DeVito Rallies the Patriots Past the Chiefs",
+      "facts": "Tommy DeVito called it a \"street fight,\" and the Patriots won it. Monday night at Arrowhead Stadium, the New England quarterback engineered a 23-20 comeback over the Kansas City Chiefs, capped by a late touchdown."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Nike Cuts Ties With Kevin Durant Over Rival Youth League",
+      "facts": "Nike has ended its partnership with Kevin Durant, and the Rockets star says he never saw it coming. The company terminated the relationship over Durant's investment in a competing youth basketball league."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Klay Thompson Becomes Third Player Ever to Hit 3,000 Career Threes",
+      "facts": "Klay Thompson has joined a club with only two other members. On Monday night he made the 3,000th three-pointer of his career."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Opus 5.6 and Sonnet 5.6: Build a Replay Harness Before You Repoint Anything",
+      "facts": "Anthropic has introduced Claude Opus 5.6 and Claude Sonnet 5.6. The headlines don't give benchmarks, pricing, or model IDs, so the move is to measure them yourself rather than trust a launch post."
     }
   ]
 }
