@@ -1,111 +1,4 @@
 {
-  "2026-12-12": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Rent Guidelines Board Holds Its First Vote, and PIX11 Says the Freeze's Future Is Clear",
-      "facts": "The Rent Guidelines Board has taken its first vote, and PIX11 reports that the future of the rent freeze is now clear. That's the new development since the court coverage we've been tracking."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "PGIM Refinances Eight Greystar Multifamily Properties for $465 Million",
-      "facts": "PGIM has provided a $465 million refinancing of an eight-property Greystar multifamily portfolio, according to Yield PRO. That's a big institutional takeout, and it's happening in a market where the financing picture is mixed."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Healthcare Realty Sells Bedford-Stuyvesant Medical Condos for $42 Million to a Housing Nonprofit-Linked Buyer",
-      "facts": "Healthcare Realty Trust has sold its medical office condominiums at 233 Nostrand Avenue in Bedford-Stuyvesant for $42 million, according to city records filed Friday. The two-condominium property went to an entity called Nostrand Corner Dekalb."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "1,006 Bushwick Apartments Could Lose Rent Stabilization Within Five Years as Tax Breaks Expire",
-      "facts": "Bushwick Daily reports that 1,006 apartments in Bushwick could lose rent stabilization within five years as landlords' tax breaks run out. That's a hard number on a long-running exposure for stabilized housing in the neighborhood."
-    },
-    {
-      "section": "Economy",
-      "title": "Cyberattack Hits Unemployment Systems in at Least 25 States, and Maryland Declares an Emergency",
-      "facts": "Maryland has declared a state of emergency after a cyberattack on its unemployment benefits system. It's one of at least 25 states now affected, and the number has grown as the attacks have come to light."
-    },
-    {
-      "section": "Economy",
-      "title": "Netflix Pays at Least $3.5 Billion for World Cup Rights, and Analysts Wonder About the Payoff",
-      "facts": "Netflix is reportedly writing a check for at least $3.5 billion, and what it's buying is the World Cup. According to reports, the streaming giant will pay that much for U.S."
-    },
-    {
-      "section": "Economy",
-      "title": "Regulator Finds Drivers Pay Up to 12p More Per Litre in Petrol \"Blackspots\"",
-      "facts": "Fill up in the wrong place and you could be paying as much as 12 pence more per litre. That's the finding from the competition regulator, which looked at petrol prices and found garages charging drivers more in what it calls \"blackspots.\" The pattern is straightforward."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Principal Financial Tumbles as a Cyber Incident Locks Workers Out of Their 401(k)s",
-      "facts": "Nine days. That's how long customers of Principal Financial have been locked out of their 401(k) accounts, as of Friday."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Nvidia Moves to Crack Down on Chip Diversion, and One Analyst Sees a \"Modest\" Revenue Hit",
-      "facts": "Nvidia is changing how it supplies its newest chips, and the goal is to stop chip diversion. The term generally refers to chips ending up somewhere other than where they were meant to go."
-    },
-    {
-      "section": "World News",
-      "title": "Billionaire Who Helped Topple Maduro Gets a Giant Oil Deal, and the U.S. Gets Access to Venezuela's Riches",
-      "facts": "Alejandro Betancourt made his fortune working with Venezuela's government. Then, according to The New York Times, he conspired against it."
-    },
-    {
-      "section": "World News",
-      "title": "Putin and Zelensky Signal Support for Trump-Backed Christmas and New Year Ceasefires",
-      "facts": "Both sides in the war in Ukraine are now saying yes, at least in principle, to a pause over the holidays. Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky each held a separate call with President Trump."
-    },
-    {
-      "section": "World News",
-      "title": "U.S. Chip Curbs and Tariffs Squeeze Southeast Asia, and Mexico Sees an Opening",
-      "facts": "Washington's push to limit China's reach is landing hard on Southeast Asia, and Mexico is watching closely. New U.S."
-    },
-    {
-      "section": "World News",
-      "title": "Five Killed in Israeli Attacks on Gaza as New Prime Minister Eisenkot Begins His Second Day",
-      "facts": "Gaza's violence did not pause for Israel's change of government. Five people were killed in Israeli attacks on the enclave, including a pregnant woman and her husband."
-    },
-    {
-      "section": "US News",
-      "title": "One Dead in Targeted Shooting at a Milwaukee Mosque",
-      "facts": "A shooting at a Wisconsin Islamic center on Friday left one person dead, and police say the attack targeted Muslims. Another person was injured."
-    },
-    {
-      "section": "US News",
-      "title": "Congress Hands the White House New Power Over the Copyright Office",
-      "facts": "Buried in what Congress has passed is a provision that puts the Copyright Office more firmly under the White House's influence. Republicans wrote it."
-    },
-    {
-      "section": "US News",
-      "title": "Abortion Rights Advocates Sense an Opening After Democratic Midterm Wins",
-      "facts": "Abortion rights supporters walked away from the midterms feeling emboldened. Democratic victories across the country have them looking at a list of goals they hope to pursue."
-    },
-    {
-      "section": "Sports",
-      "title": "USWNT Draws Sweden Again in Women's World Cup Group H",
-      "facts": "The United States and Sweden will meet at a Women's World Cup for a record seventh straight time. Friday's draw put them together in Group H for the 2027 tournament."
-    },
-    {
-      "section": "Sports",
-      "title": "Lions Lock Up Sam LaPorta With a $76 Million Extension",
-      "facts": "The Detroit Lions have ended the contract standoff with tight end Sam LaPorta. On Friday they signed him to a four-year extension worth $76 million."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Celtics Win the NBA Cup, and Tatum Wants No Banner for It",
-      "facts": "Jayson Tatum just helped win the Celtics an NBA Cup, and he doesn't want a banner hanging in the rafters to prove it. Tatum said the rafters at TD Garden are \"reserved for retired numbers and championships.\" He's opposed to raising a banner to commemorate the Cup title."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "NBA Expansion Vote Is Coming, and a Golden Knights Owner Is Out of the Race",
-      "facts": "The NBA's push to add teams just moved faster, and one bidder dropped out on the same day. Commissioner Adam Silver said Friday that the league's board of governors will meet next week to discuss the latest developments on possible expansion to Las Vegas and Seattle."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Idempotency Ledgers: Make Every Scheduled Task Safe to Run Twice",
-      "facts": "Sooner or later one of your scheduled tasks will run twice, and the only question is whether a tenant gets two late-notice emails when it does. The non-obvious fix is to stop relying on the agent to remember what it already did and move that memory into a ledger outside the model."
-    }
-  ],
   "2026-12-13": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1159,6 +1052,113 @@
       "section": "Claude & AI",
       "title": "Opus 5.6 and Sonnet 5.6: Build a Replay Harness Before You Repoint Anything",
       "facts": "Anthropic has introduced Claude Opus 5.6 and Claude Sonnet 5.6. The headlines don't give benchmarks, pricing, or model IDs, so the move is to measure them yourself rather than trust a launch post."
+    }
+  ],
+  "2026-12-23": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "10-Year Treasury Tops 5%, and 2027 Rate Risk Moves to Center Stage",
+      "facts": "The 10-year Treasury yield has pushed above 5%, rising to 5.022% according to The Mortgage Reports' December 22 rate update. Late last week the benchmark was sitting near 4.90%, so multifamily quotes now start from a higher base."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Council Asks Albany for Senior Tax Relief and a Wider Disability Rent Freeze",
+      "facts": "Two requests from the City Council are headed to Albany, and both touch the tax and abatement programs landlords administer. Bushwick Daily reports that the Council voted on a resolution asking the state for a full property tax break for seniors, and the headline ties the ask to seniors paying half on Social Security alone."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "RXR Backs Bower Brooklyn's Lease-Up With $99 Million, as a $115.7 Million Loan Lands on a Queens Affordable Portfolio",
+      "facts": "Lenders are still writing big checks for New York multifamily, and two of them showed up in the headlines today. Commercial Observer reports that RXR Credit Solutions provided $99 million in bridge debt for the lease-up of Bower in Brooklyn."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Rent Freeze Helps Push a Bronx Complex Toward Distressed Sale as Landlords Seek Appeal",
+      "facts": "A Bronx apartment complex is being pushed toward a distressed sale, and Bushwick Daily points to the rent freeze as a contributing factor. That's a new data point on top of what we've reported this week."
+    },
+    {
+      "section": "Economy",
+      "title": "Trump Warns Chip Export Bill Could Spark a \"Large-Scale Trade War\"",
+      "facts": "President Trump is now warning about the very chip-export bill Congress just sent him. He says a unanimous chip-export bill could spark a \"large-scale trade war.\" That's new since Congress finished its work on the restrictions."
+    },
+    {
+      "section": "Economy",
+      "title": "Box Office Tops $10 Billion for the First Time Since the Pandemic",
+      "facts": "Hollywood has just crossed a line it hasn't crossed in years. The box office has passed $10 billion for the first time since the pandemic."
+    },
+    {
+      "section": "Economy",
+      "title": "SoftBank's Son Says His $200 Billion OpenAI Bet Isn't a Dot-Com Repeat",
+      "facts": "Masayoshi Son is putting $200 billion behind OpenAI, and he says he isn't losing sleep over a dot-com-style crash. The founder and chief executive of Japan's SoftBank is making a sweeping forecast to back that up."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Strip Out Fed Days and the S&P 500 Would Be at 3,290, Goldman Says",
+      "facts": "Here's a number to chew on: 3,290. Goldman Sachs says that's where the S&P 500 would be trading if you took away the returns from Federal Reserve decision days."
+    },
+    {
+      "section": "US Stocks",
+      "title": "A $2.5 Million Property Sale Leaves One Retiree Hunting for $150,000 a Year",
+      "facts": "A reader who just sold a property for $2.5 million is asking a question many retirees eventually face: how do you replace the paycheck? The property had been producing $150,000 a year in rental income."
+    },
+    {
+      "section": "World News",
+      "title": "Dozens Dead in Peru's Second Deadly Mudslide in a Week",
+      "facts": "Peru has now been hit by two deadly mudslides in the span of a single week, and dozens of people are dead in the latest one. The disasters are coming during a stretch of heavier rain and flooding."
+    },
+    {
+      "section": "World News",
+      "title": "Russian Strikes Kill at Least 10 in Ukraine on the Eve of a Christmas Ceasefire",
+      "facts": "Russia hit Ukraine hard just as a Christmas ceasefire was about to begin. At least 10 people were killed in the strikes."
+    },
+    {
+      "section": "World News",
+      "title": "Taliban Say Pakistani Attack in Afghanistan Killed 12, Mostly Women and Children",
+      "facts": "The Taliban government says a Pakistani attack inside Afghanistan has killed 12 people, and most of the dead were women and children. That's according to the Taliban authorities, and the reports I have don't include a response from Pakistan or independent confirmation of the toll."
+    },
+    {
+      "section": "World News",
+      "title": "Trump Says No Immediate Plan for More Military Action in Iran After Meeting Eisenkot",
+      "facts": "Israel's new prime minister, Gadi Eisenkot, has now sat down face to face with President Trump, and the headline from Mar-a-Lago is about Iran. Trump said he has no immediate plan for further military action there."
+    },
+    {
+      "section": "US News",
+      "title": "A Year After Maduro's Ouster, Venezuela's Future Is Being Decided in Washington",
+      "facts": "One year after the U.S. ousted Nicol\u00e1s Maduro, the question of who will run Venezuela is being answered in Washington, not in Caracas."
+    },
+    {
+      "section": "US News",
+      "title": "Former Oakland Mayor Sheng Thao Convicted of Corruption",
+      "facts": "Sheng Thao, the former mayor of Oakland, has been found guilty of corruption. Prosecutors accused her of making a corrupt deal with a recycling company to help her win the 2022 mayoral election."
+    },
+    {
+      "section": "US News",
+      "title": "ICE Fires Rookie Officer Who Fatally Shot a Colombian Motorist in Maine",
+      "facts": "ICE has fired the rookie officer who fatally shot a Colombian motorist in Maine. The officer, David Brouillette, had come under intense scrutiny in the days since the shooting."
+    },
+    {
+      "section": "Sports",
+      "title": "Maradona's Doctors and Caregivers Get Prison Terms of 3 to 10 Years",
+      "facts": "The verdict is in. An Argentine court has sentenced six healthcare professionals to prison for their roles in the 2020 death of Diego Maradona."
+    },
+    {
+      "section": "Sports",
+      "title": "California Sues DraftKings Over Daily Fantasy Sports",
+      "facts": "California is taking one of the biggest names in sports betting to court. Attorney General Rob Bonta announced a lawsuit Monday against DraftKings."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Bucks Fire GM Jon Horst Days After NBA Suspension Over Trent Deal",
+      "facts": "Jon Horst is out in Milwaukee. The Bucks fired their general manager on Tuesday, in the wake of the suspension the NBA handed him for a deal meant to circumvent the salary cap."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "NBA Owners Unanimously Approve Las Vegas Expansion Team",
+      "facts": "It's now official that the NBA is going back to Las Vegas with a team of its own. The league's board of governors voted unanimously to award an expansion franchise to Nancy Walton Laurie, a Walmart heiress, and her husband, Bill Laurie."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Claude 5.6 and Structured Outputs: Treat Every JSON Failure as a Billable Event",
+      "facts": "Notebookcheck's headline says Claude 5.6 kills guaranteed JSON outputs and bills you when it fails. That's all we have, so check the docs for what counts as a failure and how it's charged before you build on it."
     }
   ]
 }
