@@ -1,101 +1,4 @@
 {
-  "2026-12-13": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Apartment Loans Feel More Fed Pressure as Owners Test the Yield-to-Cap-Rate Link",
-      "facts": "The Fed's rate hike is now showing up in the apartment loan data. Multifamily Dive, citing CRED iQ, reports that the Fed is increasing pressure on more apartment loans."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Service-Disabled Veterans Win a 100% Property Tax Exemption in NYC",
-      "facts": "Staten Island elected officials say they've secured a 100% property tax exemption for service-disabled NYC veterans. The announcement came through the New York State Senate."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Luxury Towers Go Back to the Lender as Refinancing Costs Climb",
-      "facts": "A New York real estate dynasty has lost luxury towers to its lender, and Bloomberg says rising refinancing costs are the reason. The headline doesn't name the family, the lender, the properties, the price or the unit count, so I'll stay out of the specifics."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Mamdani's Fifth Avenue Redesign Adds a Protected Bike Lane and Keeps Two Bus Lanes",
-      "facts": "Mayor Zohran Mamdani on Thursday unveiled an updated plan for Fifth Avenue between Bryant Park and Central Park. The new version adds a protected bike lane and preserves two bus lanes."
-    },
-    {
-      "section": "Economy",
-      "title": "The Iran War's Price Tag: $2,340 per Household",
-      "facts": "That's $2,340 per family, the estimated cost of the Iran war to American households, according to a new analysis. The figure rests on inflation that people have felt at the gas pump, at the grocery store and just about everywhere else since the war began."
-    },
-    {
-      "section": "Economy",
-      "title": "Medicaid Work Rules Get a Grace Period in at Least 29 States",
-      "facts": "Millions of Americans on Medicaid get to keep their coverage for now, because many states are pressing pause on the new work requirements. At least 29 states and the District of Columbia will delay putting the requirements into effect."
-    },
-    {
-      "section": "Economy",
-      "title": "Ryanair and Jet2 Hit by Data Breach Affecting 575,000 Passengers",
-      "facts": "Roughly 575,000 airline passengers across Europe's budget carriers are now dealing with a data breach. Ryanair said about 500,000 passengers were affected."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Investors Who Rode Out a 30% Retirement Drop Offer a Lesson in Sell or Stay",
-      "facts": "A 30% drop in a retirement account is the kind of number that sends people straight for the sell button. A new MarketWatch piece looks at investors who didn't blink when their accounts fell that far."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Over 65? You Have Two Years Left to Use a Tax Break on a Roth Conversion",
-      "facts": "Two years. That's how long retirees over 65 have left on a tax break that bears on one of the biggest decisions in retirement planning: whether to convert to a Roth."
-    },
-    {
-      "section": "World News",
-      "title": "A Cuban Migrant Deported to Central Africa Says \"My World Fell Apart\"",
-      "facts": "A Cuban migrant says his world fell apart when the United States put him on a flight to the Central African Republic. That's a country he has no known ties to, on a continent far from the Caribbean island he came from."
-    },
-    {
-      "section": "World News",
-      "title": "Blasts at a Serbian Explosives Factory Kill 13 and Injure Nearly 1,800",
-      "facts": "Smoke is still rising from a TNT plant near Belgrade, where a series of huge explosions has killed 13 people. Nearly 1,800 others were hurt."
-    },
-    {
-      "section": "World News",
-      "title": "Canada and India Conclude a Trade Deal to Cut Tariffs on 95 Percent of Mutual Trade",
-      "facts": "Canada and India say they've finished negotiating a trade deal, and the numbers are big. Prime Minister Mark Carney of Canada called the agreement \"historic.\" He said it would cut or eliminate tariffs on 95 percent of trade between the two countries."
-    },
-    {
-      "section": "World News",
-      "title": "Thousands Rally Against Israel's New Government at Netanyahu's Call, as Others Rally in Support",
-      "facts": "Supporters of Benjamin Netanyahu clashed with police in Tel Aviv after he called on them to protest Israel's new government. Thousands turned out."
-    },
-    {
-      "section": "US News",
-      "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
-      "facts": "A federal court has stepped into a fight over a public golf course in Washington. A judge has indefinitely blocked the Trump administration from closing the course."
-    },
-    {
-      "section": "Sports",
-      "title": "Man City and Chelsea Trade Blows in a 3-3 Draw, With VAR Back in the Spotlight",
-      "facts": "Five second-half goals, a disputed own goal and a late miss from Erling Haaland: Manchester City and Chelsea gave the Etihad everything in a 3-3 draw. Five of the six goals came after halftime, and both sides can take positives from a frenetic game."
-    },
-    {
-      "section": "Sports",
-      "title": "Oklahoma State's Drew Mestemaker Declares for the 2027 NFL Draft as the Favorite to Be QB1",
-      "facts": "The race for the top quarterback in the 2027 NFL draft just got a clear frontrunner. Oklahoma State quarterback Drew Mestemaker told ESPN he's declaring for the draft."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Kyrie Irving Has a Fractured Left Thumb, but the Mavericks Call Him Day-to-Day",
-      "facts": "Kyrie Irving has a fracture in his left thumb. Mavericks coach Dusty May announced the injury and said Irving is considered day-to-day."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Magic Rout the Sixers 118-100, but Franz Wagner Goes Down With an Ankle Sprain",
-      "facts": "Orlando got the win, but it may have come at a cost. Magic forward Franz Wagner sprained his left ankle in the third quarter of Saturday night's game against the Sixers and was ruled out for the rest of the night."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Chat and Code Are Reportedly Merging: Audit Which Parts of Your Mac Mini Setup Are Portable",
-      "facts": "TestingCatalog reports that Anthropic is preparing to merge Chat and Code in Claude. The headline doesn't say when, or what the merged surface looks like, so I won't guess at the details."
-    }
-  ],
   "2026-12-14": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1159,6 +1062,108 @@
       "section": "Claude & AI",
       "title": "Claude 5.6 and Structured Outputs: Treat Every JSON Failure as a Billable Event",
       "facts": "Notebookcheck's headline says Claude 5.6 kills guaranteed JSON outputs and bills you when it fails. That's all we have, so check the docs for what counts as a failure and how it's charged before you build on it."
+    }
+  ],
+  "2026-12-24": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Inflation Gauge Prints 3.8%, and 2027 Hikes Stay on the Table",
+      "facts": "The Fed's favored inflation measure showed prices climbing 3.8% last month, and PBS notes that's above the central bank's target. The Idaho Statesman reads the print as keeping the Fed on track for rate hikes in 2027."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Mamdani Launches \"Our Home\" to Turn Rental Buildings Into Affordable Co-ops",
+      "facts": "Mayor Mamdani has launched a program called \"Our Home,\" and its stated goal is to turn rental buildings into affordable co-ops. The announcement is on NYC.gov, and 6sqft frames it as a way for tenants to convert their own rentals."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Greenpoint Landing's Next Phase Breaks Ground With 1,014 Rentals",
+      "facts": "Financing is in place and shovels are in the ground for the next phase of Greenpoint Landing on the Brooklyn waterfront. The Domain Companies and LMXD announced Monday that the three-tower project secured funding and started construction."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Pershing Square Foundation Closes on the Former ABC Campus for a Life Sciences Project",
+      "facts": "Bill Ackman's Pershing Square Foundation has finished buying a block of Manhattan's Upper West Side for a major life sciences project. The foundation acquired the former ABC television campus at 320 West 66th Street, plus an unnamed adjacent address on West End Avenue."
+    },
+    {
+      "section": "Economy",
+      "title": "U.S. and China Add Six Months to Their Trade Truce",
+      "facts": "The trade truce between Washington and Beijing now runs to July. The two countries agreed to extend it by six months."
+    },
+    {
+      "section": "Economy",
+      "title": "Retirees Have Until December 31 to Finish Two Tax Moves",
+      "facts": "The calendar is the issue for millions of retirees. There are two tax moves they still need to make before the December 31 deadline."
+    },
+    {
+      "section": "Economy",
+      "title": "Imperial Brands Set to Leave London in a \u00a330 Billion Takeover",
+      "facts": "Another big name looks set to leave the London stock market. Imperial Brands, the tobacco giant behind Davidoff cigarettes and Blu Vapes, is set to depart in a takeover worth \u00a330 billion."
+    },
+    {
+      "section": "US Stocks",
+      "title": "A Gold and Silver Set-Up That Has Appeared Only Twice in 27 Years",
+      "facts": "Here's a rare signal for anyone with money in precious metals. A new market analysis says the set-up for gold and silver has shown up only twice in the past 27 years."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Sam Altman Pitches a Federal Agency to Cap How Smart AI Can Get",
+      "facts": "OpenAI CEO Sam Altman is warning that AI is getting smarter than people. He's asking Washington to do something about it."
+    },
+    {
+      "section": "World News",
+      "title": "Half of Chile's Chuquicamata Now Lies Buried Under Its Own Mine's Waste Rock",
+      "facts": "Half of a town has vanished under a mountain, and the mountain came from the very industry that built the place. Chuquicamata was once a thriving town in Chile's Atacama Desert."
+    },
+    {
+      "section": "World News",
+      "title": "Suicide Bomber Kills at Least 12 at a Funeral Near Peshawar",
+      "facts": "A funeral ceremony turned into a scene of mourning for a second time in Pakistan, after a suicide attack killed at least 12 people near Peshawar. The bombing struck while the ceremony was underway, so the victims were gathered to grieve when it happened."
+    },
+    {
+      "section": "World News",
+      "title": "Gaza Stabilisation Force Set for February Deployment as Strikes and Hospital Failures Continue",
+      "facts": "An International Stabilisation Force is due to deploy in Gaza by February, according to the latest announcement. That's the headline, and the information I have doesn't say which countries will send troops, how large the force will be, or what its exact mandate is."
+    },
+    {
+      "section": "US News",
+      "title": "Clint Eastwood Dies at 96, Remembered in Carmel Simply as \"Clint\"",
+      "facts": "Clint Eastwood has died. He was 96, and he died on Tuesday."
+    },
+    {
+      "section": "US News",
+      "title": "Federal Judge Tosses Lawsuit Over Trump Presidential Library Tower in Miami",
+      "facts": "A federal judge in Florida has thrown out a lawsuit aimed at stopping construction of the Trump presidential library. The project includes a 47-story skyscraper in downtown Miami."
+    },
+    {
+      "section": "US News",
+      "title": "Three Workers Killed When Walls Collapse at Warehouse Site Near Laredo",
+      "facts": "Three construction workers are dead after walls came down at a warehouse construction site outside Laredo, Texas. Three other workers were injured and taken to hospitals."
+    },
+    {
+      "section": "Sports",
+      "title": "Manfred Tells Congress MLB Has Lost Money in Seven Years",
+      "facts": "Baseball's commissioner has taken the lockout fight to Capitol Hill. Rob Manfred told Congress on Wednesday that Major League Baseball has lost money in seven years."
+    },
+    {
+      "section": "Sports",
+      "title": "Ronaldo Scores No. 992 as Al Nassr Win the Saudi Super Cup",
+      "facts": "Cristiano Ronaldo's career goal count now stands at 992. He added the latest one Wednesday, a second-half penalty that helped Al Nassr beat Al Ahli 3-1 and win the Saudi Super Cup."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Doncic Leaves Early With a Quad Contusion, and His Christmas Status Is Unknown",
+      "facts": "Luka Doncic's night ended early Wednesday, and the Lakers don't yet know whether he'll be back for Christmas. The team said their star sustained a right quad contusion against the Nuggets that forced him out of the game."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Durant Wants to Mend Things With Nike as LeBron Walks Away From the Futures League",
+      "facts": "Kevin Durant is holding the door open to Nike. He said Wednesday that he wants to work toward a reconciliation with the company, just days after it ended their partnership."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Multi-Subagent Orchestration: Fan Out on a Contract, Not on Vibes",
+      "facts": "Notebookcheck reports that an Anthropic staffer used more than 100 Claude Opus 5.6 agents to build a rideable 3D Manhattan with 670 bike docks. The headline doesn't say how the agents were coordinated, so I won't guess at their setup."
     }
   ]
 }
