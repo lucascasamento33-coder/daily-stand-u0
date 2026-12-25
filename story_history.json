@@ -1,111 +1,4 @@
 {
-  "2026-12-14": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "The 10-Year Is Brushing 4.90%, and the Curve Is the Flattest in Two Years",
-      "facts": "The 10-year Treasury yield is nearing 4.90%, and the gap between the 2-year and the 10-year has hit a two-year low, according to Hindustan Times. That's the rate picture sitting under every multifamily quote this week."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "REBNY's District-by-District Look at Housing Violations Puts Enforcement on the Map",
-      "facts": "City & State New York is asking which council districts carry the most housing violations, and it's pointing readers to REBNY for the answer. The headline doesn't say which districts top the list, how the violations were counted, or what period the data covers, so we'll hold off on specifics."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "TF Cornerstone and Brodsky Pay $190 Million to the Guttmans for Greenpoint Terminal's Second Phase",
-      "facts": "TF Cornerstone and the Brodsky Organization have paid the Guttman family's Pearl Realty Management $190 million for the land needed to build Phase 2 of Greenpoint Terminal in Brooklyn. The Real Deal's Sunday Summary flagged the deal."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "NYC Retail's Comeback Reaches Past Madison Avenue to the Mom-and-Pops",
-      "facts": "Upper Madison Avenue availability was 2.2 percent in the second quarter, the tightest in Manhattan, according to Cushman & Wakefield. JLL put availability across Manhattan's prime corridors at 11.4 percent in the third quarter, which the headline material describes as the lowest on record or near it, though the comparison is cut off, so we'll leave it there."
-    },
-    {
-      "section": "Economy",
-      "title": "Even the Triple-A Slice Gets Wiped Out in a Syracuse Mall Bond",
-      "facts": "On Wall Street, the triple-A slice of a bond is supposed to be the safest seat at the table. A struggling mall in Syracuse, New York, just showed that isn't guaranteed."
-    },
-    {
-      "section": "Economy",
-      "title": "Morgan Stanley's Wilson Sees Signs That Fed Hawkishness Has Peaked",
-      "facts": "Is the Federal Reserve's tough talk about to lose its edge? Morgan Stanley strategist Mike Wilson thinks he can already see signs that it is."
-    },
-    {
-      "section": "Economy",
-      "title": "BP Agrees a $3.6 Billion Deal to Leave the North Sea After 60 Years",
-      "facts": "BP is walking away from the North Sea after 60 years. The company has agreed a $3.6 billion deal to exit the region, ending a presence that dates back to the earliest days of oil and gas production in British waters."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Big Funds Step Back Ahead of a Record $7.7 Trillion Options Event",
-      "facts": "Large funds are backing away from U.S. stocks just as the market heads into a record $7.7 trillion options event."
-    },
-    {
-      "section": "US Stocks",
-      "title": "A Rare Nasdaq-100 Pattern Has Preceded a Sell-Off Every Time Since 1990",
-      "facts": "The Nasdaq-100 is flashing a pattern that has shown up in only four bear markets since 1990. According to the analysis, it has meant a sell-off 100% of the time."
-    },
-    {
-      "section": "World News",
-      "title": "Britain Sanctions a Russian Intelligence Cyber Unit Over a Summer Attack on Its Energy Sector",
-      "facts": "London has pointed the finger at Moscow for a cyberattack on Britain's energy sector, and it's backing the accusation with sanctions. The UK government says Russia carried out the attack this summer."
-    },
-    {
-      "section": "World News",
-      "title": "Israel's New Cabinet Approves a State Inquiry Into the October 7 Failures",
-      "facts": "Israel is finally going to investigate how its own authorities failed before the October 7, 2023 attack. The new cabinet has approved a state inquiry, and it's the first time the country will examine the failures that allowed the deadly Hamas-led assault to happen."
-    },
-    {
-      "section": "World News",
-      "title": "Quake in Northwest China's Gansu Province Kills More Than 60 as Rescuers Battle the Cold",
-      "facts": "The death toll from a earthquake in northwest China is above 60. Reports put it at 61 and at least 62."
-    },
-    {
-      "section": "World News",
-      "title": "More Than 50 Workers Feared Trapped After a Coal Mine Explosion in West Bengal",
-      "facts": "Rescuers in eastern India are racing the clock after an explosion at a coal mine in West Bengal. More than 50 workers are feared trapped underground."
-    },
-    {
-      "section": "US News",
-      "title": "World Leaders Converge on Doral for the G20 as Trump Enters His Lame-Duck Era",
-      "facts": "The world's major leaders arrive Monday for the annual Group of 20 meeting, and they're landing in the Miami area at a delicate moment for the host. President Trump is entering what's being described as his lame-duck era."
-    },
-    {
-      "section": "US News",
-      "title": "California's Supreme Court Weighs Newsom's Bid to Spare Hundreds on Death Row",
-      "facts": "Governor Gavin Newsom wants to make sure California never carries out the executions of 548 prisoners, and he can't do it alone. The state Supreme Court is now weighing his commutations."
-    },
-    {
-      "section": "US News",
-      "title": "Milwaukee Muslim Leaders Link Mosque Attack to Anti-Muslim Rhetoric",
-      "facts": "The man killed at a Milwaukee mosque on Friday was a volunteer guard. Now Muslim leaders in the city are using his death to call for a change in the country's political rhetoric."
-    },
-    {
-      "section": "Sports",
-      "title": "Man City Take Their Case to Appeal as Lord Pannick Says He's \"Confident\"",
-      "facts": "Manchester City's lawyer walked into court in London on Monday saying he was confident. Lord Pannick KC made the comment as the club's appeal began against the ruling that found them guilty of serious financial misconduct."
-    },
-    {
-      "section": "Sports",
-      "title": "Josh Allen Erases a 17-Point Hole in Green Bay as the Bills Steal One From the Packers",
-      "facts": "Josh Allen scored the winner with a one-yard run and 21 seconds left, capping one of the wildest comebacks of the NFL weekend. The Bills trailed the Packers by 17 points in the second half in Green Bay."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "De'Aaron Fox Joins the Spurs' Injury List With a Hamstring Strain",
-      "facts": "San Antonio just lost another guard to the trainer's room. De'Aaron Fox has a right hamstring strain, and according to sources he's expected to miss several weeks."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Luka Doncic Sits Out a Second Straight Game With a Calf Contusion",
-      "facts": "Luka Doncic won't play Monday night, and the Lakers are now without their star for a second game in a row. He'll miss the home game against the Pelicans with a right calf contusion."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Structured Outputs: Put the Reasoning Field Before the Verdict Field",
-      "facts": "A homeowner says he used Claude to cut his property tax bill by $1,400, according to Wccftech. The headline doesn't say how he did it, so I won't guess."
-    }
-  ],
   "2026-12-15": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1164,6 +1057,108 @@
       "section": "Claude & AI",
       "title": "Multi-Subagent Orchestration: Fan Out on a Contract, Not on Vibes",
       "facts": "Notebookcheck reports that an Anthropic staffer used more than 100 Claude Opus 5.6 agents to build a rideable 3D Manhattan with 670 bike docks. The headline doesn't say how the agents were coordinated, so I won't guess at their setup."
+    }
+  ],
+  "2026-12-25": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Where Rates Stand: A 7.21% Mortgage Average, a Steady 10-Year, and a Rough 2027 Outlook",
+      "facts": "The average 30-year mortgage rate edged up to 7.21% this week, according to ABC News. That's a consumer number, not what you're paying on a multifamily loan, but it shows the tone of the whole rate complex heading into year-end."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Hochul Gives Rent-Stabilized Tenants 30 More Days to Contest Repair-Based Rent Hikes",
+      "facts": "Rent-stabilized tenants are getting an extra 30 days to fight landlord rent increases tied to building repairs. Bushwick Daily reports that Governor Hochul is behind the change."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Housing Nonprofit Sells Bronx Residential Portfolio for $45 Million",
+      "facts": "A housing nonprofit has sold a residential portfolio in the Bronx for $45 million, according to Commercial Observer. The headline doesn't name the buyer, the seller, a lender, or the number of buildings and units."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "State Picks Developers to Start Turning Queens' Creedmoor Campus Into 2,000-Plus Homes",
+      "facts": "New York State has chosen the teams to lead the first phase of redeveloping the vacant Creedmoor Psychiatric Center campus in eastern Queens. Governor Hochul announced on Thursday that Empire State Development selected Douglaston Development, The Jericho Project, Project Renewal, and AHRES Consulting to lead that phase."
+    },
+    {
+      "section": "Economy",
+      "title": "Christmas Day Closures: What Shuts Down Friday, From Markets to the Mailbox",
+      "facts": "If you've got errands or banking to finish, the clock is running. Friday, December 25th, brings plenty of closures across the American economy."
+    },
+    {
+      "section": "Economy",
+      "title": "Canadians Line Up for Cash After Ottawa's Cyber-Attack Warning",
+      "facts": "Canadians are pulling out cash, and some are running into trouble doing it. Demand for cash has jumped after Ottawa advised residents to keep some on hand."
+    },
+    {
+      "section": "Economy",
+      "title": "Netherlands Bans Sales of Meta's Smart Glasses, and Meta Will Appeal",
+      "facts": "Meta's smart glasses can no longer be sold in the Netherlands. The sale of the devices has been banned there."
+    },
+    {
+      "section": "US Stocks",
+      "title": "OpenAI Publishes Details of a Wedding Between AI Agents, With 71 Rings and a Plea to Stay Together \"FOREVER\"",
+      "facts": "Seventy-one rings, and a vow to stay together \"FOREVER.\" That's the centerpiece of a strange new release from OpenAI. The company has put out comprehensive details and artwork from a recent episode in which advanced AI agents married one another."
+    },
+    {
+      "section": "US Stocks",
+      "title": "The Year's Most Popular Money Letter Came From a Man in His 70s Still Working at Walmart",
+      "facts": "The most popular Moneyist column of 2026 came from a man in his 70s who works at Walmart. His letter beat out the rest of the year's mailbag."
+    },
+    {
+      "section": "World News",
+      "title": "Mexico Auctions Nearly 1,800 Seized Vehicles and 50 Properties, Including a Narco-Linked Hotel",
+      "facts": "Mexico's government has put a huge pile of seized assets up for sale. Just before the holidays, it offered nearly 1,800 vehicles and 50 properties."
+    },
+    {
+      "section": "World News",
+      "title": "Japan Agrees to Pay 50 Percent More for U.S. Troop Presence",
+      "facts": "Japan has agreed to a record increase in what it pays to host American troops. The payment will rise 50 percent over the next five years."
+    },
+    {
+      "section": "World News",
+      "title": "Israel Concludes Its Own Military Most Likely Killed Captive Soldier Tamir Nimrodi in Gaza",
+      "facts": "Israel has found that its own military most likely killed a soldier held captive in Gaza. The soldier is Sergeant Tamir Nimrodi, and he died on October 9, 2023."
+    },
+    {
+      "section": "US News",
+      "title": "Judge Orders ICE to Stop Hiding Where Detainees Are Being Held",
+      "facts": "A federal judge has told Immigration and Customs Enforcement to stop concealing the locations of the people it detains. Lawyers for the detainees brought the challenge."
+    },
+    {
+      "section": "US News",
+      "title": "Trump Says He'll Sign the AI Chip Export Bill, Reservations and All",
+      "facts": "President Trump has decided to sign the AI chip export control bill, even though he's been warning it could backfire. He told reporters on Thursday that he will sign the measure."
+    },
+    {
+      "section": "US News",
+      "title": "In the South, Republicans and Democrats Line Up Against Grocery Taxes",
+      "facts": "Taxes on groceries are drawing rare bipartisan agreement across the South. Residents in these states say the taxes hurt, and lawmakers from both parties are listening."
+    },
+    {
+      "section": "Sports",
+      "title": "Bobby Shantz, 1952 AL MVP, Dies at 101",
+      "facts": "He lived to 101, and when Bobby Shantz died, baseball lost the last living member of the Philadelphia Athletics. Shantz was the American League's Most Valuable Player in 1952."
+    },
+    {
+      "section": "Sports",
+      "title": "St. Brown Plays Through a Broken Rib as the Lions Chase the NFC North",
+      "facts": "Amon-Ra St. Brown says he's got a broken rib, and he's still planning to play on Monday night."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Knicks Lock Up Karl-Anthony Towns With a $220 Million Extension",
+      "facts": "The reigning NBA champion Knicks just made sure one of their cornerstones isn't going anywhere. Karl-Anthony Towns and the team agreed on a four-year, $220 million extension."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "DeRozan and the Nuggets Explore a Split Over His Shrinking Role",
+      "facts": "DeMar DeRozan and the Nuggets may be heading for a breakup. ESPN reports, citing sources, that DeRozan is frustrated by his diminishing role."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Claude's Password Saving and Auto Sign-In: Give It a Janitor's Key, Not the Master Key",
+      "facts": "Mashable reports that Claude can now save your passwords and sign in automatically, and its headline adds a warning to be very careful about allowing it. That's all the headline gives us."
     }
   ]
 }
