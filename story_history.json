@@ -1,111 +1,4 @@
 {
-  "2026-12-15": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "The 2027 Refinancing Gap Is Coming for Healthy Buildings, Too",
-      "facts": "Yahoo Finance has a warning for owners who figure a clean rent roll will carry them through: commercial real estate's 2027 refinancing gap is coming for healthy buildings too. The point is that the squeeze isn't limited to distressed paper."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Council Set to Vote on Three Bills Expanding Legionella Testing in Buildings",
-      "facts": "Three Legionella bills are headed for a City Council vote, and all three ramp up building testing requirements, according to The City Reporter. That's a compliance story every owner with building water systems should watch."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Milstein Hands Luxury Apartment Towers to UBS",
-      "facts": "We now have names for the luxury towers that went back to a lender. Bisnow reports that Milstein has transferred luxury apartment towers to UBS."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Rent-Stabilized Buildings Face a $55,000-Per-Unit Repair Gap",
-      "facts": "Yahoo Finance is putting a number on what stabilized owners already feel in the capital budget: a $55,000-per-unit repair gap. The headline doesn't say who produced the figure."
-    },
-    {
-      "section": "Economy",
-      "title": "Two Wall Street Giants Trim 2027 Targets as the Fed Clouds the Outlook",
-      "facts": "The year isn't over, and the 2027 forecasts are already getting marked down. JPMorgan and Jefferies have both cut their 2027 targets for the S&P 500."
-    },
-    {
-      "section": "Economy",
-      "title": "Buffett's Estate: 99% to Charity, $20 Million Apiece for His Children",
-      "facts": "Warren Buffett's three children will each inherit $20 million. That's less than 1% of his estimated wealth, and it's a good indication of how the rest is going."
-    },
-    {
-      "section": "Economy",
-      "title": "UK Paychecks Stop Beating Prices for the First Time in Over Three Years",
-      "facts": "For the first time in more than three years, pay growth in Britain has failed to outstrip rising prices. Growth in regular earnings slowed to 3.4% in the three months to October."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Tesla Gets a Premarket Lift After Europe Clears Its Assisted-Driving Software",
-      "facts": "Tesla shares got a boost in premarket trading Tuesday after the European Union voted to allow the company's assisted-driving software on the Continent. The vote is the reason for the move, and it opens a door that had been closed to Tesla in Europe."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Oracle's Earnings Beat Gives the AI Trade Something to Hold Onto",
-      "facts": "Oracle just gave nervous AI investors a reason to relax a little. Its second-quarter results beat expectations, and the part that stood out was how quickly the company is building data centers and bringing them online."
-    },
-    {
-      "section": "World News",
-      "title": "Venezuela Pardons More Than 1,000 People Detained Over Political Protests",
-      "facts": "A decree in Venezuela has pardoned more than 1,000 people who were detained over political protests. An advocacy group says the releases have already started."
-    },
-    {
-      "section": "World News",
-      "title": "Trump Says \"It Takes Two to Tango\" on Ukraine After Putin Addresses the G20",
-      "facts": "President Trump has a blunt message about ending the war in Ukraine: it takes two to tango. He said it at the G20 summit in Miami, after Russian President Vladimir Putin addressed the gathering."
-    },
-    {
-      "section": "World News",
-      "title": "U.S. Signs Trade Deals With Vietnam and India at the G20",
-      "facts": "The United States has signed trade agreements with both Vietnam and India on the sidelines of the G20 in Miami. President Trump says the deals will lower tariffs on American exports."
-    },
-    {
-      "section": "World News",
-      "title": "How Gadi Eisenkot Outmaneuvered Netanyahu to Become Israel's Prime Minister",
-      "facts": "Even Gadi Eisenkot thought the odds were against him. That was after a disappointing election result, when few expected the former military chief to end up leading Israel."
-    },
-    {
-      "section": "US News",
-      "title": "Data Centers Are Shaping Up as a Fault Line in the 2028 Democratic Primary",
-      "facts": "Opposition to data centers helped drive the conversation in this year's midterm elections, and the fight isn't over. Now the people who see the industry as an economic development boon are getting ready to answer back."
-    },
-    {
-      "section": "US News",
-      "title": "Trump's Research Funding Cuts Have Created Winners and Losers Among Universities",
-      "facts": "The Trump administration has slashed research funding at a wide set of universities. That's one half of the picture."
-    },
-    {
-      "section": "US News",
-      "title": "In St. Paul, Homeless Residents Go Into Hiding as the City's Last Large Encampment Is Swept",
-      "facts": "Officials in St. Paul, Minnesota, are sweeping the city's last large homeless encampment, and the people living there are asking a hard question: where do we go now?"
-    },
-    {
-      "section": "Sports",
-      "title": "Jaguars Beat Steelers and Near the AFC South Title, but Trevor Lawrence Is in the Concussion Protocol",
-      "facts": "Jacksonville won on Monday night, but the bigger question this morning is the health of its quarterback. Trevor Lawrence suffered a concussion in the win over the Steelers, and the Jaguars have placed him in the league's concussion protocol."
-    },
-    {
-      "section": "Sports",
-      "title": "Twelve House Democrats Press Manfred as the MLB Lockout Talks Stall",
-      "facts": "Members of Congress have now weighed in on baseball's lockout. Twelve Democratic members of the U.S."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Hawks Star Jalen Johnson Out at Least Two Weeks With a Sprained Left Ankle",
-      "facts": "Atlanta is about to find out how it plays without one of its stars. Hawks forward Jalen Johnson will miss at least the next 10 to 14 days with a left ankle sprain, the team announced Monday."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Spectrum SportsNet Says It Will Shut Down, Leaving the Lakers Without Their TV Partner",
-      "facts": "The Lakers' television home is going dark. Spectrum SportsNet told the franchise Monday that it will shut down its operation after this season, according to a network spokesperson who confirmed it to ESPN."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Claude's iPhone Widgets: Design the Glance Before You Build It",
-      "facts": "9to5Mac reports that Claude can now make custom iPhone Home Screen widgets. The headline doesn't say how a widget gets its data or how often it updates, so the first thing to do is test that, and everything else depends on the answer."
-    }
-  ],
   "2026-12-16": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1159,6 +1052,103 @@
       "section": "Claude & AI",
       "title": "Claude's Password Saving and Auto Sign-In: Give It a Janitor's Key, Not the Master Key",
       "facts": "Mashable reports that Claude can now save your passwords and sign in automatically, and its headline adds a warning to be very careful about allowing it. That's all the headline gives us."
+    }
+  ],
+  "2026-12-26": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Higher for Longer: The 2027 Rate Outlook Is Getting Bleak",
+      "facts": "\"Blood-soaked hellscape\" is how Scotsman Guide's headline describes commercial real estate in 2027. That's a loud way to frame a year that hasn't started, and it fits the tone of the outlook pieces now landing."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Upper East Side Landlord Accused of Illegal Fees and Deregulating Stabilized Apartments",
+      "facts": "A major Upper East Side landlord is facing accusations of two things every stabilized-building owner has to watch: charging illegal fees and deregulating rent-stabilized apartments. Upper East Site reported it."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "HudsonPoint Group Pays $29 Million for Lower East Side Apartments",
+      "facts": "HudsonPoint Group has bought Lower East Side apartments for $29 million, Commercial Observer reports. That's all the headline gives us."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Citi Sells the Last Piece of Its Long Island City Campus for $24 Million",
+      "facts": "The last vestige of Citigroup's would-be corporate campus in Long Island City is gone. Jorge Madruga's Maddd Equities bought Citi's commercial condominium unit at 23-21 44th Drive, also known as Two Court Square, for $24 million, according to city records made public Wednesday."
+    },
+    {
+      "section": "Economy",
+      "title": "China Warns of Global Economic Chaos Over U.S. Chip Law",
+      "facts": "Beijing has raised the stakes on the U.S. chip export bill."
+    },
+    {
+      "section": "Economy",
+      "title": "The NSA Says Self-Improving AI Could Overwhelm Today's Security Defenses",
+      "facts": "The National Security Agency has issued a warning that should get the attention of anyone with a bank account. It says artificial intelligence's ability to improve itself could overwhelm current security defenses."
+    },
+    {
+      "section": "Economy",
+      "title": "At 39, Earning $115,000 With Just $30,000 Saved for Retirement",
+      "facts": "A woman who earns $115,000 a year has $30,000 saved for retirement. She is 39, and her mother is asking whether it's too late for her to catch up."
+    },
+    {
+      "section": "World News",
+      "title": "A U.S. Warship Appears Near Cuba as China Tells Washington to \"Stop Threatening\" the Island",
+      "facts": "A U.S. Navy ship has been spotted near Cuban waters, and it's raising the temperature in a standoff that is already running hot."
+    },
+    {
+      "section": "World News",
+      "title": "Russia Strikes Kyiv Within Minutes of the Christmas Truce Ending",
+      "facts": "The Christmas ceasefire in Ukraine is over, and the guns didn't stay quiet for long. Russia hit Kyiv minutes after the truce expired."
+    },
+    {
+      "section": "World News",
+      "title": "Sheikh Hasina Says She'll Return to Bangladesh, and Her Supporters Are Already in the Streets",
+      "facts": "Bangladesh is bracing for the possible return of its ousted leader, and the streets are already tense. Sheikh Hasina insists she'll come back, and one report quotes her saying she'll return \"any minute.\" That's despite a sentence of death after she was found guilty of crimes against humanity."
+    },
+    {
+      "section": "World News",
+      "title": "Gaza's Christians, Present for 2,000 Years, Mark a Subdued Christmas and Ask How Much Longer",
+      "facts": "Christians have lived in Gaza for about 2,000 years, and this Christmas many of them are asking how much longer that can last. Celebrations this holiday season are modest."
+    },
+    {
+      "section": "US News",
+      "title": "The F.B.I. Is Mining Genealogy Databases to Solve Murders, and Privacy Questions Remain",
+      "facts": "Millions of people have spit into a tube to learn about their family trees. The F.B.I."
+    },
+    {
+      "section": "US News",
+      "title": "Rank-and-File Lawmakers Seized the House Floor a Record Number of Times This Congress",
+      "facts": "The House floor is supposed to belong to leadership, but this Congress, rank-and-file members took it over again and again. Rogue Republicans and determined Democrats forced votes the G.O.P."
+    },
+    {
+      "section": "US News",
+      "title": "Old-School Republicans Eye a Comeback as Vance Pushes a Populist Economic Line",
+      "facts": "The Republican Party is at an economic crossroads, and the argument over its direction is already looking ahead to 2028. During the Trump era, old-school, small-government Republicans were marginalized."
+    },
+    {
+      "section": "Sports",
+      "title": "Bills Beat Broncos on a 46-Yard Christmas Heave and Move Close to the No. 1 Seed",
+      "facts": "DJ Moore went down looking hurt, and a few minutes later he was celebrating the touchdown that decided the game. Moore bounced back from what looked like a terrible injury to catch the game-deciding score on a 46-yard heave from Josh Allen."
+    },
+    {
+      "section": "Sports",
+      "title": "Jaxon Smith-Njigba Torches an All-Pro Corner and Stays on Pace for the Receiving Record",
+      "facts": "Jaxon Smith-Njigba keeps adding to the Seahawks' record-chasing season. The Seattle receiver went at All-Pro cornerback Trent McDuffie and came away with 121 yards and the go-ahead touchdown."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Gary Trent Jr. Lands With Portland After Bucks Cut Him Loose",
+      "facts": "Gary Trent Jr. has a new home, and it didn't take long to find one."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Bronny Bests LeBron in the NBA's First Father-Son Duel",
+      "facts": "Bronny James got the better of his dad in a matchup the NBA had never seen before. It was the first time a father and son played against each other in the league."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Claude Code Hooks: Make the Stop Hook Your Definition of Done",
+      "facts": "Most people use hooks as a fence, with a PreToolUse hook that blocks a bad command and nothing more. On a headless Mac mini, the better pattern is the Stop hook, because it turns \"the agent says it's finished\" into \"the agent proved it's finished.\" Here's the setup."
     }
   ]
 }
