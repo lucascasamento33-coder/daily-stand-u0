@@ -1,111 +1,4 @@
 {
-  "2026-12-16": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Goldman Pulls Its Next Fed Hike Forward to January as Multifamily Debt Hits New Records",
-      "facts": "Goldman Sachs now expects the Fed's next rate hike in January, and it moved its forecast after remarks from Williams, according to Reuters. That makes the hiking cycle sound less like a one-off and more like a sequence."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "After the Freeze and COPA, Industry Voices Expect More Regulation to Come",
-      "facts": "New York apartment professionals are bracing for more regulation, and CoStar says they're drawing that conclusion from two things: the Rent Guidelines Board's freeze and COPA. The headline doesn't spell out what the next measures might be or when they'd arrive."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Settlement Housing Fund and Hudson Companies Pay $53.4 Million for a New Morrisania Mixed-Use Building",
-      "facts": "Affiliates of Settlement Housing Fund and Hudson Companies have bought a newly built mixed-use residential building in the Bronx for $53.4 million. The property is 3269 Third Avenue, also known as 3273 Third Avenue, in Morrisania."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Hundreds of Musicians Evicted From Gowanus Building Slated for a 14-Story Residential Project",
-      "facts": "Hundreds of musicians have been evicted from a 94-room music building on Douglass Street in Gowanus. The complex is slated to become a 14-story residential development."
-    },
-    {
-      "section": "Economy",
-      "title": "Lutnick Heads to the Senate With the Nvidia China Scandal Waiting",
-      "facts": "Commerce Secretary Howard Lutnick is about to face questions on one of the biggest trade and technology stories of the year. He's set to testify before the Senate Banking Committee, and he can expect to be pressed on Nvidia's chips and China."
-    },
-    {
-      "section": "Economy",
-      "title": "A $50 Oil Shock and a Japanese Bond Boom: The 2027 Surprises One Firm Is Warning About",
-      "facts": "Silver surging, oil falling to $50 a barrel, and a boom in Japanese bonds: that's the list of 2027 curveballs from Indosuez Wealth Management. The firm calls them potential surprises, not forecasts."
-    },
-    {
-      "section": "Economy",
-      "title": "UK Inflation Holds at 3.6% as Cheaper Fuel Offsets Pricier Groceries",
-      "facts": "Britain's inflation rate is stuck at 3.6%, and the reason it didn't climb is a trade-off between the pump and the checkout. The Office for National Statistics says lower prices for diesel and petrol helped offset higher inflation in food and clothing."
-    },
-    {
-      "section": "US Stocks",
-      "title": "A Veteran Strategist Says the Santa Claus Rally Isn't Dead Yet",
-      "facts": "The S&P 500 is down 11% from its recent high, and one veteran strategist says the year-end rally still has time to show up. That's the view from Yardeni Research."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Todd Combs Looks Back on the Scandal That \"Shook Warren to His Core\"",
-      "facts": "Todd Combs says there was a scandal that shook Warren Buffett to his core. Combs is a longtime Berkshire Hathaway insider who was once seen as a possible heir to Buffett's role."
-    },
-    {
-      "section": "World News",
-      "title": "Cuba's Farms Collapse Under Sanctions and an Oil Blockade",
-      "facts": "Food production in Cuba has fallen to what's being described as a wartime scale. That's the picture of a farming sector pushed to the brink."
-    },
-    {
-      "section": "World News",
-      "title": "Germany's AfD Leader Plans an Office to Organize \"Remigration\"",
-      "facts": "Just days after taking power in a German state, Ulrich Siegmund of the Alternative for Germany has put one of his most debated ideas on the table. In his first speech as leader of Saxony-Anhalt, he announced a string of policies."
-    },
-    {
-      "section": "World News",
-      "title": "Russia and Ukraine Begin the Largest Prisoner Swap of the War",
-      "facts": "Thousands of families are waiting for news tonight, because Russia and Ukraine have started the largest prisoner exchange of the war. The first part of the swap took place Tuesday in Belarus."
-    },
-    {
-      "section": "World News",
-      "title": "Japan's Yen Slides Toward the Low That Triggered Intervention",
-      "facts": "The Japanese yen keeps sinking, and it's closing in on a line that has already forced governments to act. The currency has fallen below 162 per dollar."
-    },
-    {
-      "section": "US News",
-      "title": "Minnesota Charges a Border Patrol Agent With Murder in Alex Pretti's Death",
-      "facts": "Minnesota prosecutors have charged a Border Patrol agent with second-degree murder in the fatal shooting of Alex Pretti. Pretti was a nurse and a U.S."
-    },
-    {
-      "section": "US News",
-      "title": "Beijing Praises the Trump-Xi Dinner, but What It Left Out Says More",
-      "facts": "China's official account of the dinner between President Trump and Xi Jinping is glowing, but the omissions stand out. Beijing's statement lauded the relationship between the two leaders."
-    },
-    {
-      "section": "US News",
-      "title": "MacKenzie Scott Gives Feeding America a Record $1 Billion",
-      "facts": "MacKenzie Scott has given $1 billion to Feeding America, the largest donation the hunger relief and food rescue organization has ever received. The scale of the gift stands out even for a philanthropist known for large donations."
-    },
-    {
-      "section": "Sports",
-      "title": "Man United's Relegation Fight Puts Pochettino and the Glazers Under Pressure",
-      "facts": "Manchester United are in a fight to stay in the Premier League, and the pressure is now reaching from the training ground to the owners' box. Head coach Mauricio Pochettino is considering double training sessions this week as he tries to plot a way out of what's described as deepening relegation trouble."
-    },
-    {
-      "section": "Sports",
-      "title": "A.J. Brown's Regular Season Is Over, and the Patriots Can't Bring Him Back Until January",
-      "facts": "The Patriots have effectively closed the door on A.J. Brown for the rest of the regular season."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Court Document Says Ex-Lakers Assistant Sold Clippers Injury Information Without Ty Lue's Knowledge",
-      "facts": "A court document says a former NBA assistant coach sold inside injury information to gamblers, and that the information came from the head coach of another team. According to the Justice Department, Damon Jones obtained injury information from Clippers head coach Ty Lue."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Damian Lillard Says He Has No Blood Clot as the NBA Reviews the Blazers Guard's Health",
-      "facts": "Damian Lillard is pushing back on a report that could have put his season in doubt. The Blazers guard says he does not have a blood clot and that he's ready to play."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Claude Code Hooks: Use a Stop Hook as a Completion Gate for Headless Runs",
-      "facts": "Most people use hooks as a fence, with a PreToolUse hook that blocks dangerous commands. The pattern worth stealing for your Mac mini is the Stop hook as a completion gate, with a PreToolUse hook as the safety rail."
-    }
-  ],
   "2026-12-17": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1149,6 +1042,103 @@
       "section": "Claude & AI",
       "title": "Claude Code Hooks: Make the Stop Hook Your Definition of Done",
       "facts": "Most people use hooks as a fence, with a PreToolUse hook that blocks a bad command and nothing more. On a headless Mac mini, the better pattern is the Stop hook, because it turns \"the agent says it's finished\" into \"the agent proved it's finished.\" Here's the setup."
+    }
+  ],
+  "2026-12-27": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "The 10-Year Is Headed for Its Biggest Annual Climb Since 2022, and the Fed Is Pushing Relief to 2028",
+      "facts": "The 10-year Treasury yield has broken above 5%, and CEO Economy says it's on pace for its biggest annual rise since 2022. We flagged the 5% breach earlier this week."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Council Approves 537 Waterfront Homes in Mott Haven",
+      "facts": "The City Council has approved a project that would bring 537 homes to the Mott Haven waterfront. Bushwick Daily reports the vote, and the number is the one the headline gives."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Marcus & Millichap Brokers a Mixed-Use Multifamily Sale Across the River in Jersey City",
+      "facts": "Marcus & Millichap has brokered the sale of a mixed-use multifamily property in Jersey City, Yield PRO reports. This one sits outside the five boroughs, but it's a useful read on the Hudson County market that competes for the same capital as NYC."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "State Senator Cordell Cleare Sued Over Alleged Unpaid Rent on a $583 Stabilized Harlem Unit",
+      "facts": "State Senator Cordell Cleare is being sued for allegedly not paying rent since 2018 on a rent-stabilized apartment in Harlem. The New York Post, which broke the story as an exclusive, and Yahoo both report that the unit rents for $583 a month."
+    },
+    {
+      "section": "Economy",
+      "title": "Booking Spring Break Flights Now, During the Holidays",
+      "facts": "Spring 2027 feels a long way off, but the advice for travelers right now is to book the trip today. The reasoning is that peak routes can get pricier fast, and spring break is exactly the sort of peak period that fills up."
+    },
+    {
+      "section": "Economy",
+      "title": "A $2.5 Million Property Sale, and the Question of Replacing $150,000 in Rent",
+      "facts": "A retiree has just sold a property for $2.5 million and now has a problem. The property used to bring in $150,000 a year in rental income."
+    },
+    {
+      "section": "Economy",
+      "title": "UK Boxing Day Footfall Comes in 11% Below Last Year",
+      "facts": "Boxing Day, traditionally one of Britain's biggest days for shop traffic, has come in well short of last year. Figures from MRI Software show footfall across all UK retail destinations was 11 percent below last year's level."
+    },
+    {
+      "section": "World News",
+      "title": "Fire at a Southern Brazil Retirement Home Kills at Least 14 on Christmas Day",
+      "facts": "Fourteen people died at a retirement home in southern Brazil on Christmas Day. A fire broke out there, and at least 14 residents were killed."
+    },
+    {
+      "section": "World News",
+      "title": "Finland Reports Another Suspected Russian Airspace Violation Days After Shooting Down a Suspected Missile",
+      "facts": "Finland says it has a second suspected Russian airspace violation to deal with, only days after it shot down a suspected missile. The defence minister said the country takes the \"suspected territorial violation\" seriously."
+    },
+    {
+      "section": "World News",
+      "title": "In Shenzhen's Electronics Bazaar, a Chinese Dream Meets a U.S. Headache",
+      "facts": "Shenzhen's electronics bazaar is where grit and self-made fortunes meet a problem for Washington. The city's hardware market celebrates the first of those, and it is also a place where parts for Russia's war machine can change hands."
+    },
+    {
+      "section": "World News",
+      "title": "Israel Kills Hezbollah's Top Military Commander as Lebanon Faces Its Worst Standoff in Years",
+      "facts": "Israel has killed Hezbollah's top military commander in an air strike. Reports identify him as Hajj Abu Issa."
+    },
+    {
+      "section": "US News",
+      "title": "At Least 80 Subpoenas in a Sprawling Investigation of Ilhan Omar's Immigration History",
+      "facts": "A grand jury subpoena sent to a woman in Virginia has opened a window onto a much larger legal effort. It's one of at least 80 subpoenas connected to a criminal investigation of Ilhan Omar's immigration history."
+    },
+    {
+      "section": "US News",
+      "title": "Trump Officials Accused of Meddling in Vote for Inspectors General Leadership",
+      "facts": "The people charged with finding fraud and waste inside the federal government are at the center of a new fight over who gets to lead them. The Trump administration is accused of meddling in an election for leadership of a body that oversees inspectors general."
+    },
+    {
+      "section": "US News",
+      "title": "New Law Orders Protections for Wildfire Fighters Exposed to Toxic Smoke",
+      "facts": "Wildland firefighters spend their careers breathing smoke, and a new law is meant to change how the federal government protects them. Under the law, the U.S."
+    },
+    {
+      "section": "Sports",
+      "title": "Cousins Booed as Vikings Miss Another Playoff Chance in 17-10 Loss to Commanders",
+      "facts": "Minnesota had a second straight chance to clinch a playoff berth, and a late interception from Kirk Cousins took it away. The Vikings lost 17-10 to Washington, and Vikings fans let Cousins and the offense hear about it."
+    },
+    {
+      "section": "Sports",
+      "title": "Doku Wins It for Man City at Newcastle, Even After a Donnarumma Blunder",
+      "facts": "Gianluigi Donnarumma made a mistake in goal, and Manchester City won anyway. J\u00e9r\u00e9my Doku scored the winning goal as City took a 2-1 Premier League victory at Newcastle."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Wembanyama Powers Through Physical Knicks Defense for 41 in Finals Rematch",
+      "facts": "Victor Wembanyama scored 41 points at Madison Square Garden, and he did it against a Knicks defense that made him earn every one. The Spurs and Knicks were meeting in an NBA Finals rematch, and San Antonio played with what the coverage calls a \"special anger.\" Wembanyama was at the center of it."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Celtics Stretch Winning Streak to 11 With Blowout of Heat",
+      "facts": "Boston is rolling. The Celtics beat the Heat on Friday in a blowout, and that makes 11 straight regular-season wins."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Prompt Caching for Scheduled Tasks: Your Daily Cron Can't Hit the Cache, but Your Loop Can",
+      "facts": "The non-obvious part of caching a scheduled task is that a once-a-day run never reads a cache it wrote yesterday. The default cache lifetime is five minutes, and there's a longer one-hour option, so the 80-plus percent savings people quote only show up inside a single run."
     }
   ]
 }
