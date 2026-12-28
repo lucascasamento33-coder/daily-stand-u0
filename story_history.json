@@ -1,111 +1,4 @@
 {
-  "2026-12-17": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Where Rates Stand: A Hiking Fed Meets a Call to Underwrite Wider",
-      "facts": "Start with the rate backdrop, because it's the context for every multifamily quote right now. The Fed raised rates this month and signaled more to come."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Landlords Take the Rent Freeze Fight to a Higher Court",
-      "facts": "Landlords aren't letting the rent freeze challenge die. The New York Times, The Real Deal and Crain's all report that landlords are moving to revive their lawsuit against Mayor Zohran Mamdani's freeze by taking it up on appeal."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "FedEx Pays $317 Million to Own Its Hell's Kitchen Distribution Center",
-      "facts": "FedEx just bought the building it operates from, paying $317.1 million for its distribution center on Manhattan's far West Side. City records made public Wednesday show Federal Express Corporation acquired Unit 1 at 660 12th Avenue from TF Cornerstone."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Mamdani Says Property Tax Reform Proposals Are Coming in 2027",
-      "facts": "For anyone who owns buildings in this city, property tax is the line item that doesn't go away, and Mayor Zohran Mamdani says proposals to reform it are on deck for 2027. That's according to Crain's New York Business."
-    },
-    {
-      "section": "Economy",
-      "title": "A $21 Billion Hedge Fund Founder Says Bond Buyers Aren't Being Paid for the Risk",
-      "facts": "Bond investors are taking on far more risk than they're being compensated for. That's the warning from the founder of a hedge fund managing $21 billion."
-    },
-    {
-      "section": "Economy",
-      "title": "JPMorgan: Markets Are Pricing Nearly Double the Recession Risk Economists See",
-      "facts": "Wall Street's economists and Wall Street's markets disagree about how likely a recession is, and the gap is wide. JPMorgan strategists led by Nikolaos Panigirtzoglou say markets are pricing in almost double the recession risk that economists see."
-    },
-    {
-      "section": "Economy",
-      "title": "Xi Brushes Off G20 Criticism of China's Cheap Exports and Casts Himself as a Free Trade Champion",
-      "facts": "Chinese President Xi Jinping faced another round of criticism of his country's economic model at the Group of 20 summit. He brushed it off, and he presented himself as an evangelist for free trade."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Amazon's Jassy Sees a $1 Trillion AWS, but Wants Investors to Swallow a $220 Billion Bill First",
-      "facts": "Andy Jassy is talking about a trillion-dollar future for Amazon, and he's attaching a very large price tag to it. The Amazon chief executive says AWS, the company's cloud business, and its retail business could each deliver annual revenue of $1 trillion."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Schwab's Thinkorswim Goes Down, and Options Traders Say They Were \"Flying Blind\"",
-      "facts": "\"We were basically flying blind.\" That's how one Schwab customer described an outage that hit Thinkorswim, the company's popular desktop trading platform. The people complaining loudest are options traders, who favor the platform and say the outage made it hard to manage their positions."
-    },
-    {
-      "section": "World News",
-      "title": "Ebola Creeps Toward Kinshasa, a City of 17 Million",
-      "facts": "Health officials are in a race against a virus, and right now the virus appears to be ahead. Ebola is moving along the Congo River toward Kinshasa, a city of about 17 million people."
-    },
-    {
-      "section": "World News",
-      "title": "Zelensky Calls Trump's Claim That Ukraine Doesn't Want Peace \"Nonsense\"",
-      "facts": "Volodymyr Zelensky has accused Donald Trump of taking Russia's side. The Ukrainian president was responding to remarks Trump made at the G20 summit in Miami, where Trump said Ukraine doesn't want a peace deal."
-    },
-    {
-      "section": "World News",
-      "title": "Philippine Senate Removes Vice President Sara Duterte and Bars Her From Politics",
-      "facts": "Sara Duterte's path to the presidency may have just closed. The Philippine Senate sitting as an impeachment court has convicted the 48-year-old vice president of amassing unexplained wealth."
-    },
-    {
-      "section": "World News",
-      "title": "Israeli Artillery Kills Four UN Peacekeepers in Southern Syria",
-      "facts": "Four United Nations peacekeepers are dead after Israeli artillery hit their position in southern Syria. The UN agency says the four were Nepalese."
-    },
-    {
-      "section": "US News",
-      "title": "Trump Vetoes Epstein Files Bill Minutes Before It Would Have Become Law",
-      "facts": "Minutes. That's how close the Epstein files bill came to becoming law before President Trump vetoed it."
-    },
-    {
-      "section": "US News",
-      "title": "Inside Nvidia's Influence Campaign and the Export Rules It Helped Reshape",
-      "facts": "The scandal around Nvidia chief Jensen Huang has a personal side, but a new account says it's only part of the story. The personal side is his affair with a woman linked to Chinese intelligence."
-    },
-    {
-      "section": "US News",
-      "title": "Congress Clears Full Retirement Pay for Combat-Injured Veterans After Bitter Funding Fight",
-      "facts": "Combat-injured veterans are one step closer to receiving their full retirement pay. The House has passed legislation to deliver it, and that clears the bill through Congress."
-    },
-    {
-      "section": "Sports",
-      "title": "Turner and M\u00fcller Set the Stage for MLS Cup",
-      "facts": "Matt Turner says he's heading into MLS Cup with a chip on his shoulder, and he's putting it at \"100%.\" The New England Revolution goalkeeper is still stinging from not playing for the United States at the World Cup. Now he gets a championship game to answer that disappointment."
-    },
-    {
-      "section": "Sports",
-      "title": "Dodgers Owner Mark Walter Told Two of His Companies Are Out of Federal Probe",
-      "facts": "Two of Mark Walter's companies are no longer under federal investigation. That's the word the Dodgers owner has received, and it's a notable turn in a probe that has hung over him."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Nuggets Send Aaron Gordon to the Clippers in a Five-Player Swap",
-      "facts": "Aaron Gordon is on the move. According to sources, the Nuggets are trading him to the Clippers."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "NBA Poised to Award Las Vegas and Seattle Expansion Teams",
-      "facts": "The NBA's expansion map is coming into focus. Sources told ESPN that the league is expected to award its Las Vegas team to Walmart heiress Nancy Walton Laurie and her husband."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Sign in with Claude: Treat It as Identity Only, and Keep Authorization in Your Own Table",
-      "facts": "The Next Web reports that Anthropic launched Sign in with Claude, and that it won't share your plan. That second detail is the one to build around."
-    }
-  ],
   "2026-12-18": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1139,6 +1032,113 @@
       "section": "Claude & AI",
       "title": "Prompt Caching for Scheduled Tasks: Your Daily Cron Can't Hit the Cache, but Your Loop Can",
       "facts": "The non-obvious part of caching a scheduled task is that a once-a-day run never reads a cache it wrote yesterday. The default cache lifetime is five minutes, and there's a longer one-hour option, so the 80-plus percent savings people quote only show up inside a single run."
+    }
+  ],
+  "2026-12-28": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Trump Calls the Fed the \"Most Dangerous Enemy\" While Lenders Keep Pricing Hikes",
+      "facts": "President Trump has called the Federal Reserve the country's \"most dangerous enemy\" and urged it to cut rates again. Euronews quotes him calling the Fed the \"biggest\" enemy of the U.S., ahead of China and Russia."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "A Third of Older Stabilized Buildings Had Serious Violations in 2025",
+      "facts": "A real estate board has found that a third of older rent-stabilized buildings carried serious violations in 2025, Bushwick Daily reports. The headline doesn't say which board did the analysis, how it defines \"older\" or \"serious,\" or whether the figure covers the whole city."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Year-End CRE Read: Commercial Observer's Upbeat Wrap and a Lender Under the Microscope",
+      "facts": "Commercial Observer's Sunday Summary closes out the year on a defiant note. It borrows a Clint Eastwood line, \"Go ahead, make our day,\" and calls 2026 a year of \"surprising turnarounds and unexpected boosts\" for commercial real estate."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "A Year In, Mamdani's Rent Freeze Meets the Question of What Comes Next",
+      "facts": "Mayor Zohran Mamdani's first year is drawing review pieces, and the landlord-relevant theme is how much of his agenda depends on Albany. One report says New Yorkers have enjoyed a rent freeze and expanded free childcare."
+    },
+    {
+      "section": "Economy",
+      "title": "Trump Won't Sign the AI Chip Export Bill, but Won't Block It Either",
+      "facts": "Donald Trump says he will not sign the bill that puts tight limits on AI chip exports, but he'll still let it move forward without his signature. That's a notable shift from last week's warning."
+    },
+    {
+      "section": "Economy",
+      "title": "Singapore Becomes First Country to Charge Megaspeed in Nvidia Chip Scandal",
+      "facts": "Singapore has become the first country to bring charges against Megaspeed, the firm at the center of the Nvidia chip scandal. The company has been under scrutiny over alleged chip smuggling."
+    },
+    {
+      "section": "Economy",
+      "title": "Paris's BHV Department Store Closes After 170 Years",
+      "facts": "One of Paris's best-known shops has gone dark. The BHV department store, which opened in 1856, has closed after 170 years."
+    },
+    {
+      "section": "US Stocks",
+      "title": "No Market Scorecard This Morning, So a Retirement Check Instead",
+      "facts": "There's no fresh index data in this morning's feed, so I won't hand you S&P 500, Dow or Nasdaq numbers I can't back up. What did come through is a piece worth an investor's attention, and it's about what the portfolio is for."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Forever Home, $35,000 Later: The Hidden Cost of Aging in Place",
+      "facts": "Here's a retirement budget line that doesn't show up in most portfolio models: $35,000 spent making a home safe to grow old in. A couple writes that they've spent that much on their \"forever\" home, and they say it still feels hostile as they age."
+    },
+    {
+      "section": "World News",
+      "title": "Trump Says U.S. Has Struck Cuba, Targeting Its Drone and Missile Program",
+      "facts": "President Trump says the United States has launched a military strike on Cuba. He said the attack targeted the island's drone and missile program."
+    },
+    {
+      "section": "World News",
+      "title": "Zelensky Hails Strike on Russia Using Only Ukrainian-Made Ballistic and Cruise Missiles",
+      "facts": "Ukraine says it has fired its own ballistic missiles in anger, and Kyiv is treating that as a milestone. President Zelensky praised a strike on Russia carried out using only Ukrainian ballistic and cruise missiles."
+    },
+    {
+      "section": "World News",
+      "title": "Sheikh Hasina's Attempt to Return to Bangladesh Falls Short, and She Vows to Try Again",
+      "facts": "Bangladesh's ousted leader says she isn't done. Sheikh Hasina, who is 79, has vowed to try again after a failed attempt to return from exile."
+    },
+    {
+      "section": "World News",
+      "title": "Yemen's War Escalates as Collapsing Purchasing Power Squeezes Families and Businesses",
+      "facts": "Yemen's war is intensifying, and the damage is showing up in shopping baskets as well as on the battlefield. Reporting from Al Jazeera says purchasing power has collapsed."
+    },
+    {
+      "section": "US News",
+      "title": "Six Hurt in Suspected Targeted Attack at Northern California Sikh Temple",
+      "facts": "Six people were injured in a shooting at a Sikh temple in Northern California, and the authorities are treating it as a suspected targeted attack. They've detained one person."
+    },
+    {
+      "section": "US News",
+      "title": "Donald Trump Jr. Says the Iran War Made 2026 \"Hard to Campaign\"",
+      "facts": "The president's son is acknowledging that the war with Iran weighed on Republicans this election year. Donald Trump Jr."
+    },
+    {
+      "section": "US News",
+      "title": "A $25 Federal Minimum Wage Becomes a Marker for Potential 2028 Democratic Candidates",
+      "facts": "A $25 an hour minimum wage is emerging as a target for Democrats thinking about a 2028 presidential run. The federal minimum is $7.25 an hour, and it hasn't changed since 2009."
+    },
+    {
+      "section": "Sports",
+      "title": "Rashford Ends a Two-Year Goal Drought as Man United Climb Out of the Drop Zone",
+      "facts": "Marcus Rashford had gone more than two years without scoring for Manchester United, and he picked a good moment to end it. His goal helped lift United to 14 points and out of the Premier League relegation zone."
+    },
+    {
+      "section": "Sports",
+      "title": "Jaguars Hand Cowboys a Fourth Straight Loss, and Jerry Jones Promises Changes",
+      "facts": "The Jacksonville Jaguars got out of the gate quickly Sunday night and never let up, beating the Dallas Cowboys 30-24. The win keeps Jacksonville in the race for the AFC's No."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Curry Heads for an MRI on a Hyperextended Knee, and Monday's Game in Phoenix Is Already Off the Table",
+      "facts": "Stephen Curry is getting an MRI on his hyperextended right knee, and the Warriors know he won't play Monday night in Phoenix. That's the only certainty right now."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Injury-Depleted Thunder Stun Rockets as 17.5-Point Underdogs in the Season's Biggest Upset",
+      "facts": "Oklahoma City was a 17.5-point underdog on Sunday, and the Thunder won by 17 anyway. They beat the Houston Rockets 119-102 in what's being called the largest upset of the NBA season."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Idempotency for Scheduled Tasks: Let the Ledger Decide, Not the Agent",
+      "facts": "Nothing in today's headlines is a new capability you can use, so this is a fallback lesson, and it's about the failure that costs you real money: the run that crashes at step four of seven and gets retried. The non-obvious rule is that the model should never be the one who decides whether work was already done."
     }
   ]
 }
