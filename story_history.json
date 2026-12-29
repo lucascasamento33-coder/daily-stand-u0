@@ -1,111 +1,4 @@
 {
-  "2026-12-18": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Forbes Calls 2027 the Debt Test for Rent-Stabilized Housing",
-      "facts": "Forbes is calling 2027 the debt test for New York City's rent-stabilized housing, and the rate backdrop explains why. There's no fresh rate print in today's headlines, so here's where things stand."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Council Passes Bills Tightening Cooling Tower Cleaning After Legionnaires' Outbreaks",
-      "facts": "The Legionella bills we flagged earlier this week have now cleared the City Council. Crain's New York Business reports that the Council passed bills to increase cooling tower cleaning in the wake of Legionnaires' outbreaks."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "A $29.25 Million Brooklyn Multifamily Sale and a $17.5 Million JLL Acquisition Loan",
-      "facts": "Two Brooklyn multifamily headlines point to the same thing: buyers are still transacting, and lenders are still funding them. CoStar reports that a Brooklyn multifamily building sold for $29.25 million."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "222 Broadway's Office-to-Resi Conversion Opens a Lottery for 197 Apartments",
-      "facts": "The former Bank of America, Santander, and American Express building at 222 Broadway is now a residential tower with a housing lottery open. According to 6sqft, the lottery launched this week for 197 mixed-income apartments at the 32-story building, now called Wrey."
-    },
-    {
-      "section": "Economy",
-      "title": "Senators Press Lutnick on Nvidia, Chips and China",
-      "facts": "Commerce Secretary Howard Lutnick spent Thursday under hard questioning from senators about Nvidia and the technology sales his department oversees. The hearing is the moment we flagged earlier this week, when he was due to face the Senate with the Nvidia China controversy hanging over him."
-    },
-    {
-      "section": "Economy",
-      "title": "The \"Leading Indicator of Leading Indicators\" Is Flashing Red on Profits",
-      "facts": "A team of quantitative analysts says a gauge they call the \"leading indicator of leading indicators\" is warning that profit growth could weaken next year. The name is a mouthful, but the idea is simple."
-    },
-    {
-      "section": "Economy",
-      "title": "Bank of Japan Hikes Again, Ending the Year With Its Most Increases Since 1989",
-      "facts": "Japan's central bank has raised interest rates for the third time this year, which makes 2026 the year with the most hikes since 1989. The Bank of Japan says it's grappling with how to control inflation."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Micron Beats on Its Outlook, but Wall Street Wanted More",
-      "facts": "Micron's stock is falling after earnings, and the drop is dragging on the broader AI trade. The memory-chip giant's report on Thursday didn't calm the fear hanging over it, which is that the memory boom may be peaking."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Nike's Turnaround Tests Wall Street's Patience as Revenue Drops Again",
-      "facts": "Nike is asking investors to wait, and the wait is getting long. The company's turnaround is taking years to show up, and its latest results brought another drop in revenue."
-    },
-    {
-      "section": "World News",
-      "title": "Firefighters Started the Chilean Wildfire That Killed 138 People, and Police Still Want to Know Why",
-      "facts": "The people whose job was to stop the fire are the ones who started it. That's what investigators in Chile have found about a wildfire that killed 138 people two years ago."
-    },
-    {
-      "section": "World News",
-      "title": "Ukraine Hits the Kerch Bridge Again as Russia Reports Intercepting 341 Drones",
-      "facts": "The bridge that links Russia to Crimea has been hit again. A Moscow-installed official says Ukraine struck the Russian bridge to Crimea, and train services were temporarily suspended afterward."
-    },
-    {
-      "section": "World News",
-      "title": "Japan Plans Record $410 Billion in Military Spending as It Eyes China",
-      "facts": "Japan is about to spend more on its military than it ever has. Prime Minister Sanae Takaichi said the government would increase military spending by 54 percent, bringing the total to a record $410 billion."
-    },
-    {
-      "section": "World News",
-      "title": "Nightly Clashes in Beirut Test Whether Hezbollah Still Calls the Shots",
-      "facts": "Beirut is being brought to a halt at night, and the question is who's behind it. Hezbollah is described as being in its weakest position in a generation."
-    },
-    {
-      "section": "US News",
-      "title": "Medical Arbitrators Approve $73,610 for Reading an Ankle X-Ray",
-      "facts": "A health care provider won $73,610 for reading a single ankle X-ray. Another won $263 million for one emergency room visit."
-    },
-    {
-      "section": "US News",
-      "title": "House Democrats Say $1.4 Billion in Homeland Security Contracts Went to a Noem Supporter's Firms",
-      "facts": "House Democrats say a whistle-blower has handed them evidence that $1.4 billion in Department of Homeland Security money was steered to companies owned by a supporter of Kristi Noem. The Democrats describe what they say they've learned as favoritism and incompetence."
-    },
-    {
-      "section": "US News",
-      "title": "Tighter Visa Rules and a Near-End to Asylum Slow U.S. Population Growth",
-      "facts": "America's population is growing more slowly, and a New York Times analysis points to the immigration policies of the Trump administration as a reason. The administration has dramatically limited legal immigration."
-    },
-    {
-      "section": "Sports",
-      "title": "Netflix Wins U.S. Streaming Rights to the 2030 and 2034 World Cups",
-      "facts": "Netflix is getting into the World Cup business. FIFA officially announced Thursday that the streaming service has won the U.S."
-    },
-    {
-      "section": "Sports",
-      "title": "49ers Win Seventh Straight but Lose Mike Evans and Deebo Samuel to Injuries",
-      "facts": "San Francisco is rolling toward the top of the NFC, but it may have paid a price for it. The 49ers beat the Chargers on Thursday night for their seventh straight victory, riding a hot start and an offense that kept humming."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Raptors Lose Kawhi Leonard for at Least Two Months After Knee Procedure",
-      "facts": "Kawhi Leonard is going to be out for a while. The Raptors announced Thursday that their star underwent an arthroscopic procedure on his left knee and will miss at least two months."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Joel Embiid Scores 30 and Shuts Down Trade Talk: \"I'm Not Getting Traded\"",
-      "facts": "Joel Embiid had a message for anyone speculating about his future: \"I'm not getting traded.\" The Sixers star said it after Thursday night's 111-108 win over the Mavericks, a game in which he scored 30 points. He was responding to reports that he might be moved."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Quick Write Dictation: Speak Messy, Let a Skill Clean It Up",
-      "facts": "Claude can now dictate text into other apps and websites, not just its own window. The Verge reports it, Reuters says it's a desktop dictation tool with expanded language support, and SiliconANGLE calls the feature Quick Write."
-    }
-  ],
   "2026-12-19": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1139,6 +1032,103 @@
       "section": "Claude & AI",
       "title": "Idempotency for Scheduled Tasks: Let the Ledger Decide, Not the Agent",
       "facts": "Nothing in today's headlines is a new capability you can use, so this is a fallback lesson, and it's about the failure that costs you real money: the run that crashes at step four of seven and gets retried. The non-obvious rule is that the model should never be the one who decides whether work was already done."
+    }
+  ],
+  "2026-12-29": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Where Rates Stand: A 5% Ten-Year, 3.8% Inflation, and an Agency Lender Keeping Markets in the Dark",
+      "facts": "The last hard rate print we have puts the 10-year Treasury at 5.022% as of The Mortgage Reports' December 22 update. Late the week before, it was sitting near 4.90%."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Landlords Put $4 Million Behind a Campaign on Vacant Stabilized Units",
+      "facts": "Landlords are now spending real money to move the conversation on vacant rent-stabilized apartments. Crain's New York Business reports that landlords have launched a $4 million campaign to pitch solutions for vacant stabilized units."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Jay Group Files for 839 Units Across Six Buildings on the Greenpoint Waterfront",
+      "facts": "The Jay Group wants to put 839 homes on a stretch of the Greenpoint waterfront it bought a year ago. The developer has filed plans for six new residential buildings."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "OpenAI Takes 190,100 Square Feet at Rudin's 32 Avenue of the Americas",
+      "facts": "OpenAI has signed for 190,100 square feet in one of Tribeca's landmarked towers. The company will occupy a significant portion of 32 Avenue of the Americas."
+    },
+    {
+      "section": "Economy",
+      "title": "We Fear Our 401(k)s Will Run Out, Yet Treat Our Paychecks as Endless",
+      "facts": "Most of us lie awake wondering whether our retirement savings will last, yet we spend our paychecks as if they'll never stop. A MarketWatch piece puts that contradiction front and center."
+    },
+    {
+      "section": "Economy",
+      "title": "The Year's Most-Read Moneyist Letters: A Walmart Worker in His 70s, Social Security, and an $8,000 Italy Trip",
+      "facts": "The most popular money question MarketWatch's Moneyist column got this year came from a Walmart worker in his 70s. That tells you something about where anxiety sits right now."
+    },
+    {
+      "section": "Economy",
+      "title": "Charity Braces for \"Record Numbers\" Seeking Debt Help as Cost of Living Bites",
+      "facts": "A charity says it expects \"record numbers of clients coming to register for help\" as cost-of-living pressures push up debt worries. That's a stark phrase from an organization that sees household finances at their most strained."
+    },
+    {
+      "section": "US Stocks",
+      "title": "A Brother Leaves 70% of His Estate to Charities, and a Sibling Asks Whether the Designations Can Be Challenged",
+      "facts": "Seventy percent of one man's estate is going to charities, and a family member wants to know if that can be undone. That's the question in a letter to MarketWatch's Moneyist column."
+    },
+    {
+      "section": "World News",
+      "title": "Putin Admits a Russian Cruise Missile Entered Finnish Airspace, Blaming a Technical Error",
+      "facts": "Vladimir Putin has now acknowledged that a Russian cruise missile crossed into Finnish airspace. He said a technical error was responsible."
+    },
+    {
+      "section": "World News",
+      "title": "How Ukraine's Strikes Have Cut Off Russian-Held Crimea",
+      "facts": "Ukraine is trying to make life on the occupied Crimean Peninsula hard to sustain. As Russia pummels Ukraine, Kyiv has hit back by striking the transport links that connect Crimea to the outside world."
+    },
+    {
+      "section": "World News",
+      "title": "Storm Floods Gaza's Tents as Officials Warn of \"Extreme Danger\"",
+      "facts": "A winter storm has flooded tents across Gaza, and officials are warning of \"extreme danger.\" Gaza's Winter Emergency Committee says 230,000 families are at risk of flooding as the storm brings more rain. For people living in tents, that is a direct threat to the only shelter they have."
+    },
+    {
+      "section": "US News",
+      "title": "The Secret Rush to War With Iran, and the Troops Left Exposed",
+      "facts": "U.S. secrecy in the run-up to the Iran war cut short the normal preparations for a longer, wider conflict, and a New York Times examination says that put American troops in danger."
+    },
+    {
+      "section": "US News",
+      "title": "Sikh Temple Shooting Now a Fatal Attack as Detained Person Is Released",
+      "facts": "The Northern California Sikh temple shooting has turned deadlier and less clear. One person is now dead."
+    },
+    {
+      "section": "US News",
+      "title": "Newsom Ally Joins California's Supreme Court as It Weighs Mass Death-Sentence Commutations",
+      "facts": "California's Supreme Court has a new justice, and he could matter a great deal to the state's death row. Darrell Steinberg, a former lawmaker, was confirmed on Monday."
+    },
+    {
+      "section": "Sports",
+      "title": "Two Brothers, Two Teams, Two Torn ACLs in the Same Week",
+      "facts": "Jeremiah Trotter Jr. and Josiah Trotter were both having outstanding 2026 seasons, and both have now torn an ACL."
+    },
+    {
+      "section": "Sports",
+      "title": "Lions Grind Out a 17-10 Win Over the Giants, and J.J. McCarthy Leaves Hurt",
+      "facts": "Detroit's defense did the heavy lifting Monday night as the Lions held off the Giants 17-10 for their fourth straight win. The bigger worry for New York came late, when quarterback J.J."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Nuggets Release DeMar DeRozan, Ending a Partnership Less Than Halfway Through Its Lone Season",
+      "facts": "The Denver Nuggets and DeMar DeRozan are officially done. The Nuggets granted the veteran wing his release on Monday, and that ends the partnership less than halfway through DeRozan's lone season in Denver."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Warriors Exhale: Curry's MRI Shows a Bone Bruise, Not Structural Damage",
+      "facts": "Golden State just got the news it was hoping for about Stephen Curry's right knee. The Warriors say an MRI on Monday revealed no structural damage, and Curry will be listed as day-to-day with a right knee bone bruise."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Observability for Headless Agents: Log the Silence, Not Just the Success",
+      "facts": "Nothing in today's headlines is a new capability you can use, so here's a fallback lesson on the failure you won't see coming: the scheduled task that \"succeeds\" and quietly does nothing. On a headless Mac mini running a dozen jobs, a green exit code tells you almost nothing."
     }
   ]
 }
