@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Daily Brief &middot; Wednesday, December 30, 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Mono:wght@300;400;500&display=swap');
+:root{--bg:#f5f0e8;--ink:#1a1410;--muted:#7a7060;--dim:#c8c0b0;--rule:#d8d0c0;--accent:#c8390a;--card:#ede8e0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'Lora',Georgia,serif;padding-bottom:130px}
+.mast{border-bottom:3px double var(--ink);padding:16px 20px 12px;text-align:center}
+.mast-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.meta,.badge{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.meta{color:var(--muted)}.badge{color:#2a7a3a;border:1px solid #2a7a3a;padding:2px 8px}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:clamp(42px,12vw,72px);letter-spacing:.04em;line-height:1}
+.logo span{color:var(--accent)}
+.hrule{height:1px;background:var(--ink);margin:8px 0 6px}
+.tagline{font-family:'Lora',serif;font-style:italic;font-size:11px;color:var(--muted)}
+.stats{display:flex;border-bottom:1px solid var(--rule);font-family:'DM Mono',monospace;font-size:10px;color:var(--muted)}
+.stat{flex:1;padding:8px 12px;border-right:1px solid var(--rule);text-align:center}
+.stat:last-child{border-right:none}
+.sv{font-size:18px;color:var(--ink);display:block;font-weight:500}
+.pa-wrap{padding:14px 20px;border-bottom:1px solid var(--rule)}
+.pa{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:var(--bg);border:none;padding:14px;font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.12em;cursor:pointer;transition:background .15s}
+.pa:hover{background:var(--accent)}
+.sh{display:flex;align-items:center;padding:0 20px;margin-top:24px}
+.sl{font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:.25em;color:#fff;padding:3px 10px}
+.sln{flex:1;height:2px;background:var(--rule);margin-left:10px}
+.sl-list{padding:0 20px}
+.card{border-bottom:1px solid var(--rule);padding:14px 0;cursor:pointer;position:relative;transition:background .15s}
+.card:hover,.card.active{background:var(--card);margin:0 -20px;padding:14px 20px}
+.card.active::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent)}
+.kicker{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.num{font-family:'DM Mono',monospace;font-size:9px;color:var(--dim)}
+.stag{font-family:'DM Mono',monospace;font-size:8px;letter-spacing:.15em;text-transform:uppercase;padding:1px 6px;color:#fff;border-radius:1px}
+.stitle{font-family:'Lora',serif;font-size:15px;font-weight:600;line-height:1.35;color:var(--ink);margin-bottom:5px}
+.sbody{font-size:13px;line-height:1.65;color:var(--muted)}
+.bars{display:none;align-items:flex-end;gap:2px;height:14px;margin-top:8px}
+.card.active .bars{display:flex}
+.bars span{display:block;width:3px;border-radius:1px;background:var(--accent);animation:bw .8s ease-in-out infinite}
+.bars span:nth-child(1){height:6px}.bars span:nth-child(2){height:12px;animation-delay:.1s}
+.bars span:nth-child(3){height:8px;animation-delay:.2s}.bars span:nth-child(4){height:14px;animation-delay:.05s}
+.bars span:nth-child(5){height:5px;animation-delay:.15s}
+@keyframes bw{0%,100%{transform:scaleY(.4);opacity:.5}50%{transform:scaleY(1);opacity:1}}
+.footer{padding:20px;font-family:'DM Mono',monospace;font-size:9px;color:var(--dim);border-top:1px solid var(--rule);margin-top:20px;text-align:center;line-height:1.8}
+.player{position:fixed;bottom:0;left:0;right:0;background:var(--ink);border-top:3px solid var(--accent);padding:10px 16px 20px;z-index:100}
+.pnow{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.pnow-t{color:#f5f0e8;font-size:10px;flex:1;margin-left:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pctrl{display:flex;align-items:center;gap:10px}
+.pbtn{width:42px;height:42px;border-radius:50%;background:var(--accent);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .15s}
+.pbtn:hover{background:#e04010}.pbtn:active{transform:scale(.95)}.pbtn svg{fill:white}
+.pskip{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.pskip svg{fill:rgba(255,255,255,.6)}
+.pw{flex:1}
+.pt{width:100%;height:3px;background:rgba(255,255,255,.12);border-radius:2px;cursor:pointer;margin-bottom:4px}
+.pf{height:100%;background:var(--accent);border-radius:2px;width:0%;transition:width .5s linear}
+.tr{display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:rgba(255,255,255,.35)}
+.spd{font-family:'DM Mono',monospace;font-size:10px;color:rgba(255,255,255,.5);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:5px 8px;cursor:pointer;border-radius:2px}
+</style>
+</head>
+<body>
+<div class="mast">
+  <div class="mast-top">
+    <span class="meta">WEDNESDAY, DECEMBER 30, 2026</span>
+    <span class="badge">  AI GENERATED</span>
+  </div>
+  <div class="logo">Daily <span>Brief</span></div>
+  <div class="hrule"></div>
+    <div class="tagline">Wednesday, December 30, 2026 &middot; 19 stories &middot; ~43 min</div>
+</div>
+<div class="stats">
+  <div class="stat"><span class="sv">19</span>Stories</div>
+    <div class="stat"><span class="sv">8</span>Sections</div>
+  <div class="stat"><span class="sv">~43m</span>Duration</div>
+</div>
+<div class="pa-wrap">
+  <button class="pa" onclick="startAll()">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+    PLAY ALL STORIES
+  </button>
+</div>
+<div class="sh"><span class="sl" style="background:#2a7a3a">RE   NYC</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="0" data-speech="RE   NYC. The 10-Year Is Heading for Its Highest Year-End Level in 25 Years. The Washington Post says the Treasury rate that anchors mortgage pricing is set to finish the year at its highest year-end level in 25 years. That&#39;s the headline for anyone with a loan coming due. The Mortgage Reports&#39; December 29 update adds that mortgage rates may edge up as the 10-year yield rises. Today&#39;s feed doesn&#39;t give us a new yield print, so the last hard number we have is still 5.022% from the December 22 update. The direction hasn&#39;t changed, and the calendar is about to lock in the year-end figure. The St. Louis Fed is also running a piece on what drives Treasury yields beyond Fed expectations. That framing fits a market where the benchmark has climbed even as the Fed&#39;s own path remains in debate. For an NYC multifamily owner, the practical effect is on the spread-plus-index math. Agency and bank fixed-rate quotes start from a higher base, and the proceeds and DSCR on a refi shrink with it. Owners whose loans were written in a cheaper rate environment face the biggest reset. With the rent freeze capping income on stabilized units, there&#39;s little NOI growth to absorb that cost. If you&#39;re holding a maturity in the next two quarters, the sensible move is to run your refi sizing at today&#39;s index, not last summer&#39;s." onclick="playStory(0)">
+<div class="kicker"><span class="num">01</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">The 10-Year Is Heading for Its Highest Year-End Level in 25 Years</div>
+<div class="sbody">The Washington Post says the Treasury rate that anchors mortgage pricing is set to finish the year at its highest year-end level in 25 years. That&#39;s the headline for anyone with a loan coming due. The Mortgage Reports&#39; December 29 update adds that mortgage rates may edge up as the 10-year yield rises. Today&#39;s feed doesn&#39;t give us a new yield print, so the last hard number we have is still 5.022% from the December 22 update. The direction hasn&#39;t changed, and the calendar is about to lock in the year-end figure. The St. Louis Fed is also running a piece on what drives Treasury yields beyond Fed expectations. That framing fits a market where the benchmark has climbed even as the Fed&#39;s own path remains in debate. For an NYC multifamily owner, the practical effect is on the spread-plus-index math. Agency and bank fixed-rate quotes start from a higher base, and the proceeds and DSCR on a refi shrink with it. Owners whose loans were written in a cheaper rate environment face the biggest reset. With the rent freeze capping income on stabilized units, there&#39;s little NOI growth to absorb that cost. If you&#39;re holding a maturity in the next two quarters, the sensible move is to run your refi sizing at today&#39;s index, not last summer&#39;s.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="1" data-speech="RE   NYC. Mamdani Rules Out a Property Tax Hike for the Coming Year. Mayor Zohran Mamdani has ruled out raising New York City property taxes for the coming year, according to CPA Practice Advisor. For owners of multifamily buildings, the tax bill is one of the biggest lines in the operating budget, so any signal on it matters. The headline doesn&#39;t say how the commitment is framed. It doesn&#39;t say whether it covers only the tax rate, or whether it also touches assessments, abatements, or exemptions. Those are separate levers, and the difference matters when you&#39;re underwriting expenses. It also doesn&#39;t say how the administration plans to cover its budget needs without a rate increase. Earlier this week we reported that the City Council voted on a resolution asking Albany for a full property tax break for seniors. That request would need state action, and it points to how much of the city&#39;s housing and tax agenda runs through the state capital. Supporters of a no-hike pledge will read it as stability for owners and tenants alike. Others will want to see the budget math first. For now, hold your tax projections for next year flat on the rate and keep watching assessment notices and any change to abatement programs. Those would move your numbers even without a rate hike." onclick="playStory(1)">
+<div class="kicker"><span class="num">02</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">Mamdani Rules Out a Property Tax Hike for the Coming Year</div>
+<div class="sbody">Mayor Zohran Mamdani has ruled out raising New York City property taxes for the coming year, according to CPA Practice Advisor. For owners of multifamily buildings, the tax bill is one of the biggest lines in the operating budget, so any signal on it matters. The headline doesn&#39;t say how the commitment is framed. It doesn&#39;t say whether it covers only the tax rate, or whether it also touches assessments, abatements, or exemptions. Those are separate levers, and the difference matters when you&#39;re underwriting expenses. It also doesn&#39;t say how the administration plans to cover its budget needs without a rate increase. Earlier this week we reported that the City Council voted on a resolution asking Albany for a full property tax break for seniors. That request would need state action, and it points to how much of the city&#39;s housing and tax agenda runs through the state capital. Supporters of a no-hike pledge will read it as stability for owners and tenants alike. Others will want to see the budget math first. For now, hold your tax projections for next year flat on the rate and keep watching assessment notices and any change to abatement programs. Those would move your numbers even without a rate hike.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="2" data-speech="RE   NYC. Dermot and Affinius Capital Secure $125 Million for 220 East 72nd Street. Dermot Company and Affinius Capital have secured $125 million tied to 220 East 72nd Street on the Upper East Side, Commercial Observer reports. The headline gives us the two names, the dollar figure, and the address. It doesn&#39;t say whether this is a refinancing, an acquisition loan, or a recapitalization. It also doesn&#39;t name the lender or say how many units the building has. Because of that, there&#39;s no price-per-unit or loan-to-value to work out, and I&#39;m not going to guess at one. What we can say is that a $125 million financing on a Manhattan residential address is a data point on lender appetite at a time when the 10-year Treasury is sitting near 5%. Dermot is a name that shows up regularly in New York multifamily, and the pairing with Affinius suggests institutional capital is still available for the right asset. The more useful question for operators is the pricing. If the terms surface, the spread over the Treasury will say more about where Manhattan multifamily debt is clearing than the headline number does. We&#39;ll watch for the details." onclick="playStory(2)">
+<div class="kicker"><span class="num">03</span><span class="stag" style="background:#2a7a3a">RE   NYC</span></div>
+<div class="stitle">Dermot and Affinius Capital Secure $125 Million for 220 East 72nd Street</div>
+<div class="sbody">Dermot Company and Affinius Capital have secured $125 million tied to 220 East 72nd Street on the Upper East Side, Commercial Observer reports. The headline gives us the two names, the dollar figure, and the address. It doesn&#39;t say whether this is a refinancing, an acquisition loan, or a recapitalization. It also doesn&#39;t name the lender or say how many units the building has. Because of that, there&#39;s no price-per-unit or loan-to-value to work out, and I&#39;m not going to guess at one. What we can say is that a $125 million financing on a Manhattan residential address is a data point on lender appetite at a time when the 10-year Treasury is sitting near 5%. Dermot is a name that shows up regularly in New York multifamily, and the pairing with Affinius suggests institutional capital is still available for the right asset. The more useful question for operators is the pricing. If the terms surface, the spread over the Treasury will say more about where Manhattan multifamily debt is clearing than the headline number does. We&#39;ll watch for the details.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a6a5a">ECONOMY</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="3" data-speech="ECONOMY. America Is Making Drugs Again, and Weight-Loss Medications Are Behind It. A factory boom is under way in the American drug industry, and the engine is a single class of medication: GLP-1s. These blockbuster drugs are driving new manufacturing activity in states like North Carolina. Factories are not a common growth story in the U.S. economy, so that alone is notable. Making these medications takes specialized plants, and plants mean construction work and permanent jobs in the communities that host them.
+
+There&#39;s a catch, though. The widely used generics that most Americans pick up at the pharmacy still come largely from overseas. So the boom is lopsided. The high-value, headline-grabbing medicines are being built at home, while the everyday pills are still made abroad.
+
+That split matters for ordinary people in two ways. One is local: a new plant can change the job market and tax base of a town. The other is about supply. A country that makes its newest drugs but imports its workhorse ones still depends on foreign supply chains for a big share of what fills its medicine cabinets.
+
+The reporting doesn&#39;t put a dollar figure on the investment, and I won&#39;t guess at one. What it does show is that demand for a single drug category can pull manufacturing back to the U.S. Whether that spreads to generics is the open question." onclick="playStory(3)">
+<div class="kicker"><span class="num">04</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">America Is Making Drugs Again, and Weight-Loss Medications Are Behind It</div>
+<div class="sbody">A factory boom is under way in the American drug industry, and the engine is a single class of medication: GLP-1s. These blockbuster drugs are driving new manufacturing activity in states like North Carolina. Factories are not a common growth story in the U.S. economy, so that alone is notable. Making these medications takes specialized plants, and plants mean construction work and permanent jobs in the communities that host them.
+
+There&#39;s a catch, though. The widely used generics that most Americans pick up at the pharmacy still come largely from overseas. So the boom is lopsided. The high-value, headline-grabbing medicines are being built at home, while the everyday pills are still made abroad.
+
+That split matters for ordinary people in two ways. One is local: a new plant can change the job market and tax base of a town. The other is about supply. A country that makes its newest drugs but imports its workhorse ones still depends on foreign supply chains for a big share of what fills its medicine cabinets.
+
+The reporting doesn&#39;t put a dollar figure on the investment, and I won&#39;t guess at one. What it does show is that demand for a single drug category can pull manufacturing back to the U.S. Whether that spreads to generics is the open question.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="4" data-speech="ECONOMY. AI&#39;s Top CEOs Head to Capitol Hill, and Rivals Wonder Who Safety Rules Will Help. The heads of the biggest artificial intelligence companies are due to face questions from a new Democratic-led Congress. The hearings are coming, and the argument over what they&#39;ll accomplish has already started.
+
+Some experts see the hearings as political theater: lots of cameras and tough questions, with little that turns into law. Others make a more pointed economic case. They say new AI safety regulations could end up helping Big Tech, because compliance raises costs for rivals.
+
+The logic is simple. A giant company can absorb the expense of lawyers, auditors and testing. A smaller competitor may struggle to. Rules written to protect the public could therefore also protect the market position of the firms being regulated. That&#39;s one view, and it&#39;s contested.
+
+The other side of the debate is that safety rules exist to address real risks, and that cost to rivals shouldn&#39;t be a reason to hold off. The reporting doesn&#39;t settle that argument, and neither will a single hearing.
+
+For listeners, this is not abstract. AI is already tied up with jobs, investment and the apps you use every day. Who gets to build it, and under what rules, will shape prices, competition and which companies are left standing. The hearings are an early signal of how Washington&#39;s new balance of power may approach that question." onclick="playStory(4)">
+<div class="kicker"><span class="num">05</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">AI&#39;s Top CEOs Head to Capitol Hill, and Rivals Wonder Who Safety Rules Will Help</div>
+<div class="sbody">The heads of the biggest artificial intelligence companies are due to face questions from a new Democratic-led Congress. The hearings are coming, and the argument over what they&#39;ll accomplish has already started.
+
+Some experts see the hearings as political theater: lots of cameras and tough questions, with little that turns into law. Others make a more pointed economic case. They say new AI safety regulations could end up helping Big Tech, because compliance raises costs for rivals.
+
+The logic is simple. A giant company can absorb the expense of lawyers, auditors and testing. A smaller competitor may struggle to. Rules written to protect the public could therefore also protect the market position of the firms being regulated. That&#39;s one view, and it&#39;s contested.
+
+The other side of the debate is that safety rules exist to address real risks, and that cost to rivals shouldn&#39;t be a reason to hold off. The reporting doesn&#39;t settle that argument, and neither will a single hearing.
+
+For listeners, this is not abstract. AI is already tied up with jobs, investment and the apps you use every day. Who gets to build it, and under what rules, will shape prices, competition and which companies are left standing. The hearings are an early signal of how Washington&#39;s new balance of power may approach that question.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="5" data-speech="ECONOMY. Poundstretcher Gets 10 Business Days to Find a Lifeline. British discount chain Poundstretcher is on the brink of administration. It now has 10 business days of breathing room from its creditors while efforts continue to find a new owner.
+
+Administration is a formal insolvency process. It gives a struggling company temporary protection so a rescue or sale can be attempted. That is the stage Poundstretcher is at. The clock is short, and a deal has to come together inside it.
+
+The headline doesn&#39;t say how many stores or workers are involved, and it doesn&#39;t say who might buy the business, so I won&#39;t speculate. What&#39;s clear is that the company is looking for a buyer and the 10 days are the window it has.
+
+Discount retailers tend to be where cash-strapped households shop. A chain like this teetering says something about how tight margins have become, even in a corner of retail that is supposed to benefit when budgets shrink. It follows the Boxing Day footfall figures we covered earlier in the week, which showed UK shop traffic well below last year.
+
+The next ten business days will show whether a buyer steps forward and the shelves stay stocked, or whether the process takes a harder turn for the chain&#39;s shoppers, staff and suppliers." onclick="playStory(5)">
+<div class="kicker"><span class="num">06</span><span class="stag" style="background:#1a6a5a">ECONOMY</span></div>
+<div class="stitle">Poundstretcher Gets 10 Business Days to Find a Lifeline</div>
+<div class="sbody">British discount chain Poundstretcher is on the brink of administration. It now has 10 business days of breathing room from its creditors while efforts continue to find a new owner.
+
+Administration is a formal insolvency process. It gives a struggling company temporary protection so a rescue or sale can be attempted. That is the stage Poundstretcher is at. The clock is short, and a deal has to come together inside it.
+
+The headline doesn&#39;t say how many stores or workers are involved, and it doesn&#39;t say who might buy the business, so I won&#39;t speculate. What&#39;s clear is that the company is looking for a buyer and the 10 days are the window it has.
+
+Discount retailers tend to be where cash-strapped households shop. A chain like this teetering says something about how tight margins have become, even in a corner of retail that is supposed to benefit when budgets shrink. It follows the Boxing Day footfall figures we covered earlier in the week, which showed UK shop traffic well below last year.
+
+The next ten business days will show whether a buyer steps forward and the shelves stay stocked, or whether the process takes a harder turn for the chain&#39;s shoppers, staff and suppliers.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a4a8a">STOCKS</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="6" data-speech="STOCKS. Dow and S&amp;P 500 Flash Their First &quot;Death Crosses&quot; Since April 2025. Two of Wall Street&#39;s most-watched benchmarks just lit up one of the market&#39;s scariest-sounding warning signs. Both the Dow and the S&amp;P 500 have now posted a &quot;death cross,&quot; their first since April 2025. I don&#39;t have index levels or percentage moves in this morning&#39;s feed, so I won&#39;t hand you numbers I can&#39;t back up. The signal itself is easy to explain, though. A death cross happens when an index&#39;s shorter-term moving average drops below its longer-term one, and it&#39;s usually read as a sign that momentum has turned weak. The name sounds ominous, but the analysts quoted say it&#39;s more often than not a lagging indicator. In other words, it tends to confirm weakness that has already happened rather than predict what comes next. They still say it deserves attention, and that&#39;s a fair reading. When two major indexes flash the same signal together, it tells you the softness isn&#39;t confined to one corner of the market. For ordinary investors, the practical question is whether to do anything. A lagging signal is a poor reason to dump a diversified portfolio or a 401(k) in a panic, especially if you&#39;re investing for decades rather than months. It&#39;s better treated as a prompt to check that your mix of stocks and bonds still matches your timeline and your nerves. The next few weeks will show whether this is a brief wobble or the start of something longer." onclick="playStory(6)">
+<div class="kicker"><span class="num">07</span><span class="stag" style="background:#1a4a8a">STOCKS</span></div>
+<div class="stitle">Dow and S&amp;P 500 Flash Their First &quot;Death Crosses&quot; Since April 2025</div>
+<div class="sbody">Two of Wall Street&#39;s most-watched benchmarks just lit up one of the market&#39;s scariest-sounding warning signs. Both the Dow and the S&amp;P 500 have now posted a &quot;death cross,&quot; their first since April 2025. I don&#39;t have index levels or percentage moves in this morning&#39;s feed, so I won&#39;t hand you numbers I can&#39;t back up. The signal itself is easy to explain, though. A death cross happens when an index&#39;s shorter-term moving average drops below its longer-term one, and it&#39;s usually read as a sign that momentum has turned weak. The name sounds ominous, but the analysts quoted say it&#39;s more often than not a lagging indicator. In other words, it tends to confirm weakness that has already happened rather than predict what comes next. They still say it deserves attention, and that&#39;s a fair reading. When two major indexes flash the same signal together, it tells you the softness isn&#39;t confined to one corner of the market. For ordinary investors, the practical question is whether to do anything. A lagging signal is a poor reason to dump a diversified portfolio or a 401(k) in a panic, especially if you&#39;re investing for decades rather than months. It&#39;s better treated as a prompt to check that your mix of stocks and bonds still matches your timeline and your nerves. The next few weeks will show whether this is a brief wobble or the start of something longer.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="7" data-speech="STOCKS. Gifting $19,000 Tax-Free Sounds Simple. Family Expectations Complicate It.. Handing a relative $19,000 with no tax bill sounds like the easiest move in retirement planning. MarketWatch says it&#39;s more complicated than that. Annual cash gifts are a common part of retirement planning, and the $19,000 figure is the tax-free amount at the center of the piece. The trouble isn&#39;t the arithmetic. It&#39;s the people. Once money changes hands, family expectations can come with it, and so can strings attached, whether anyone says so out loud or not. A gift you meant as generosity can start to feel like a loan, or like a vote on how someone should live. That matters if you&#39;re drawing down a nest egg, because every dollar you give away is a dollar your portfolio no longer has to work with. The advice here is to proceed with caution. That means being clear with yourself, and with the person on the receiving end, about what the money is for and whether anything is expected in return. It also means making sure you can afford the gift without leaning on the savings you&#39;ll need later. If you&#39;re thinking about year-end gifts, it&#39;s worth settling those questions before you write the check, not after." onclick="playStory(7)">
+<div class="kicker"><span class="num">08</span><span class="stag" style="background:#1a4a8a">STOCKS</span></div>
+<div class="stitle">Gifting $19,000 Tax-Free Sounds Simple. Family Expectations Complicate It.</div>
+<div class="sbody">Handing a relative $19,000 with no tax bill sounds like the easiest move in retirement planning. MarketWatch says it&#39;s more complicated than that. Annual cash gifts are a common part of retirement planning, and the $19,000 figure is the tax-free amount at the center of the piece. The trouble isn&#39;t the arithmetic. It&#39;s the people. Once money changes hands, family expectations can come with it, and so can strings attached, whether anyone says so out loud or not. A gift you meant as generosity can start to feel like a loan, or like a vote on how someone should live. That matters if you&#39;re drawing down a nest egg, because every dollar you give away is a dollar your portfolio no longer has to work with. The advice here is to proceed with caution. That means being clear with yourself, and with the person on the receiving end, about what the money is for and whether anything is expected in return. It also means making sure you can afford the gift without leaning on the savings you&#39;ll need later. If you&#39;re thinking about year-end gifts, it&#39;s worth settling those questions before you write the check, not after.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#c8390a">WORLD</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="8" data-speech="WORLD. Russia Hits Ukraine&#39;s Power Grid Again, Hours Before a New Year Ceasefire. Miners are trapped underground in Ukraine tonight after another round of Russian attacks, which struck just hours before a New Year ceasefire is meant to begin. At least one person was killed. The strikes cut power in Kyiv and nine other regions, according to Al Jazeera. The New York Times says Russia is trying to break the backs of Ukrainian cities by shutting off heat and electricity in the middle of winter. If so, it&#39;s a strategy that bites hardest in the coldest week of the year. The timing follows a pattern. Russia hit Ukraine hard on the eve of the Christmas ceasefire, killing at least 10 people. Then it struck Kyiv within minutes of that truce expiring. Ukraine has been hitting back, including at the transport links feeding Russian-held Crimea. The reports I have don&#39;t say whether the New Year truce will hold, or whether rescuers have reached the trapped miners. Those two things are what to watch in the next day or two." onclick="playStory(8)">
+<div class="kicker"><span class="num">09</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Russia Hits Ukraine&#39;s Power Grid Again, Hours Before a New Year Ceasefire</div>
+<div class="sbody">Miners are trapped underground in Ukraine tonight after another round of Russian attacks, which struck just hours before a New Year ceasefire is meant to begin. At least one person was killed. The strikes cut power in Kyiv and nine other regions, according to Al Jazeera. The New York Times says Russia is trying to break the backs of Ukrainian cities by shutting off heat and electricity in the middle of winter. If so, it&#39;s a strategy that bites hardest in the coldest week of the year. The timing follows a pattern. Russia hit Ukraine hard on the eve of the Christmas ceasefire, killing at least 10 people. Then it struck Kyiv within minutes of that truce expiring. Ukraine has been hitting back, including at the transport links feeding Russian-held Crimea. The reports I have don&#39;t say whether the New Year truce will hold, or whether rescuers have reached the trapped miners. Those two things are what to watch in the next day or two.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="9" data-speech="WORLD. Bangladesh Launches Security Crackdown After Sheikh Hasina&#39;s Failed Return. Bangladesh&#39;s authorities have launched a security crackdown, and the trigger is the failed attempt by ousted leader Sheikh Hasina to come home. Officials say the operation is aimed at eliminating &quot;terrorism.&quot; They say her attempted return set off violence, though the reporting I have doesn&#39;t spell out what happened or who was hurt. Hasina is 79. She was sentenced to death after being found guilty of crimes against humanity. In recent days she has said she&#39;ll return, at one point reportedly saying she&#39;d come &quot;any minute.&quot; Her supporters took to the streets as the country braced for it. After the attempt fell short, she vowed to try again. That promise helps explain why the government is moving now. Her return would put her in the hands of the authorities who handed down that sentence. The details on arrests, deployments or casualties weren&#39;t in the material I have, so those are the numbers to look for as the crackdown develops." onclick="playStory(9)">
+<div class="kicker"><span class="num">10</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Bangladesh Launches Security Crackdown After Sheikh Hasina&#39;s Failed Return</div>
+<div class="sbody">Bangladesh&#39;s authorities have launched a security crackdown, and the trigger is the failed attempt by ousted leader Sheikh Hasina to come home. Officials say the operation is aimed at eliminating &quot;terrorism.&quot; They say her attempted return set off violence, though the reporting I have doesn&#39;t spell out what happened or who was hurt. Hasina is 79. She was sentenced to death after being found guilty of crimes against humanity. In recent days she has said she&#39;ll return, at one point reportedly saying she&#39;d come &quot;any minute.&quot; Her supporters took to the streets as the country braced for it. After the attempt fell short, she vowed to try again. That promise helps explain why the government is moving now. Her return would put her in the hands of the authorities who handed down that sentence. The details on arrests, deployments or casualties weren&#39;t in the material I have, so those are the numbers to look for as the crackdown develops.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="10" data-speech="WORLD. Iran Warns South Korea of &quot;Consequences&quot; Over Naval Operations Near Hormuz. Iran is warning South Korea that it will face &quot;consequences&quot; for expanding its naval operations into waters closer to Iran&#39;s shores. The warning centers on the area near the Strait of Hormuz, the narrow shipping lane that makes any naval activity there sensitive. The reporting I have doesn&#39;t say what South Korea&#39;s ships are doing there. Nor does it say what Iran means by consequences, or how Seoul has responded. The tension is surfacing against a tense backdrop. A New York Times examination reported this week that U.S. secrecy before the Iran war cut short preparations for a longer, wider conflict. And President Trump, after meeting Israel&#39;s new prime minister Gadi Eisenkot, said he had no immediate plan for further military action in Iran. Against that backdrop, Tehran is now putting a third country on notice over its naval presence. If Seoul holds its course, the next move will be Iran&#39;s, and that&#39;s what to watch." onclick="playStory(10)">
+<div class="kicker"><span class="num">11</span><span class="stag" style="background:#c8390a">WORLD</span></div>
+<div class="stitle">Iran Warns South Korea of &quot;Consequences&quot; Over Naval Operations Near Hormuz</div>
+<div class="sbody">Iran is warning South Korea that it will face &quot;consequences&quot; for expanding its naval operations into waters closer to Iran&#39;s shores. The warning centers on the area near the Strait of Hormuz, the narrow shipping lane that makes any naval activity there sensitive. The reporting I have doesn&#39;t say what South Korea&#39;s ships are doing there. Nor does it say what Iran means by consequences, or how Seoul has responded. The tension is surfacing against a tense backdrop. A New York Times examination reported this week that U.S. secrecy before the Iran war cut short preparations for a longer, wider conflict. And President Trump, after meeting Israel&#39;s new prime minister Gadi Eisenkot, said he had no immediate plan for further military action in Iran. Against that backdrop, Tehran is now putting a third country on notice over its naval presence. If Seoul holds its course, the next move will be Iran&#39;s, and that&#39;s what to watch.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#1a5c8a">US</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="11" data-speech="US. Rubio Phones Castro&#39;s Grandson After U.S. Strike on Cuba, Warns of More Force. Secretary of State Marco Rubio has picked up the phone to Fidel Castro&#39;s grandson. The call came after the U.S. attack on Cuba, and it carried both an offer and a warning. Rubio said the United States is still looking to strike a deal. He also said Washington could take further military action if there&#39;s no progress.
+
+That&#39;s the new development since President Trump said earlier this week that the U.S. had launched a military strike on the island. Trump said the attack targeted Cuba&#39;s drone and missile program. The call suggests the administration is pairing force with direct diplomatic contact, rather than treating the strike as the end of the matter.
+
+The headline doesn&#39;t say what a deal would include, or what counts as progress in Rubio&#39;s view. It also doesn&#39;t say how Castro&#39;s grandson responded. Those are the details to watch in the coming days. If talks move, the strike may be remembered as leverage. If they stall, Rubio has now said publicly that another round of military action is possible.
+
+For listeners following this, the key point is that the pressure is explicitly conditional. The administration is tying any further strikes to how negotiations go." onclick="playStory(11)">
+<div class="kicker"><span class="num">12</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">Rubio Phones Castro&#39;s Grandson After U.S. Strike on Cuba, Warns of More Force</div>
+<div class="sbody">Secretary of State Marco Rubio has picked up the phone to Fidel Castro&#39;s grandson. The call came after the U.S. attack on Cuba, and it carried both an offer and a warning. Rubio said the United States is still looking to strike a deal. He also said Washington could take further military action if there&#39;s no progress.
+
+That&#39;s the new development since President Trump said earlier this week that the U.S. had launched a military strike on the island. Trump said the attack targeted Cuba&#39;s drone and missile program. The call suggests the administration is pairing force with direct diplomatic contact, rather than treating the strike as the end of the matter.
+
+The headline doesn&#39;t say what a deal would include, or what counts as progress in Rubio&#39;s view. It also doesn&#39;t say how Castro&#39;s grandson responded. Those are the details to watch in the coming days. If talks move, the strike may be remembered as leverage. If they stall, Rubio has now said publicly that another round of military action is possible.
+
+For listeners following this, the key point is that the pressure is explicitly conditional. The administration is tying any further strikes to how negotiations go.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="12" data-speech="US. Medicaid Work Requirements Start Friday, and Hospitals Brace for &quot;Chaos&quot;. Hospitals and nonprofits across the country are racing the clock this week, and some of the people closest to the problem are already predicting &quot;chaos.&quot; On Friday, a wave of states will begin enforcing new work requirements for Medicaid recipients.
+
+The rules mean people covered by the program will face new conditions to stay enrolled. The groups that help patients navigate coverage are scrambling to get recipients ready. Their goal is to keep families from losing coverage over paperwork or confusion about the new process.
+
+That&#39;s the worry behind the word &quot;chaos.&quot; When a new requirement takes effect, the risk isn&#39;t only that some people won&#39;t qualify. It&#39;s also that people who do qualify may miss a notice, a deadline, or a reporting step. Hospitals have a stake in this too, because they treat patients whether or not those patients are still on the rolls.
+
+Work requirements have supporters and critics. Supporters see them as a way to tie benefits to work. Critics worry that eligible people will lose coverage. Both sides will be watching the early numbers closely.
+
+The headline says &quot;a wave of states&quot; is starting Friday, not every state. That means the experience will vary depending on where a family lives. For the families affected, the first weeks of enforcement will show how smoothly this works in practice." onclick="playStory(12)">
+<div class="kicker"><span class="num">13</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">Medicaid Work Requirements Start Friday, and Hospitals Brace for &quot;Chaos&quot;</div>
+<div class="sbody">Hospitals and nonprofits across the country are racing the clock this week, and some of the people closest to the problem are already predicting &quot;chaos.&quot; On Friday, a wave of states will begin enforcing new work requirements for Medicaid recipients.
+
+The rules mean people covered by the program will face new conditions to stay enrolled. The groups that help patients navigate coverage are scrambling to get recipients ready. Their goal is to keep families from losing coverage over paperwork or confusion about the new process.
+
+That&#39;s the worry behind the word &quot;chaos.&quot; When a new requirement takes effect, the risk isn&#39;t only that some people won&#39;t qualify. It&#39;s also that people who do qualify may miss a notice, a deadline, or a reporting step. Hospitals have a stake in this too, because they treat patients whether or not those patients are still on the rolls.
+
+Work requirements have supporters and critics. Supporters see them as a way to tie benefits to work. Critics worry that eligible people will lose coverage. Both sides will be watching the early numbers closely.
+
+The headline says &quot;a wave of states&quot; is starting Friday, not every state. That means the experience will vary depending on where a family lives. For the families affected, the first weeks of enforcement will show how smoothly this works in practice.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="13" data-speech="US. What Just Happened? How 2026 Handed Democrats Both Chambers of Congress. When this year began, few would have said the political map would look like this. As 2026 closes, Democrats are set to hold both the House and the Senate. A year-end look back at the election is now trying to explain how that happened.
+
+Some of the answers have already surfaced in recent days. Donald Trump Jr. said the war with Iran made 2026 &quot;hard to campaign&quot; for Republicans. That&#39;s a notable admission from inside the president&#39;s family about how the conflict weighed on his party.
+
+The new Congress will also bring in new faces. One is Adam Hamilton, a Democrat and megachurch pastor from Kansas. He won a Senate seat in a conservative state, and he&#39;s preparing for his swearing-in. Hamilton says he aims to unite Americans. His win is one example of how the map shifted.
+
+With Democrats in charge on both sides of the Capitol, the balance of power in Washington changes. The party that controls each chamber sets the agenda, runs the committees, and decides which bills get votes. It can also open oversight inquiries.
+
+That means the next two years could look very different from the last two. President Trump will now deal with a Congress controlled by the opposing party. Republicans, for their part, face questions about what went wrong and what comes next. The coming months will show how each side uses its position." onclick="playStory(13)">
+<div class="kicker"><span class="num">14</span><span class="stag" style="background:#1a5c8a">US</span></div>
+<div class="stitle">What Just Happened? How 2026 Handed Democrats Both Chambers of Congress</div>
+<div class="sbody">When this year began, few would have said the political map would look like this. As 2026 closes, Democrats are set to hold both the House and the Senate. A year-end look back at the election is now trying to explain how that happened.
+
+Some of the answers have already surfaced in recent days. Donald Trump Jr. said the war with Iran made 2026 &quot;hard to campaign&quot; for Republicans. That&#39;s a notable admission from inside the president&#39;s family about how the conflict weighed on his party.
+
+The new Congress will also bring in new faces. One is Adam Hamilton, a Democrat and megachurch pastor from Kansas. He won a Senate seat in a conservative state, and he&#39;s preparing for his swearing-in. Hamilton says he aims to unite Americans. His win is one example of how the map shifted.
+
+With Democrats in charge on both sides of the Capitol, the balance of power in Washington changes. The party that controls each chamber sets the agenda, runs the committees, and decides which bills get votes. It can also open oversight inquiries.
+
+That means the next two years could look very different from the last two. President Trump will now deal with a Congress controlled by the opposing party. Republicans, for their part, face questions about what went wrong and what comes next. The coming months will show how each side uses its position.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#8a4a1a">SPORTS</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="14" data-speech="SPORTS. Santos Goalkeeper Diógenes Missing After Boat Accident Near Rio. Rescue efforts are under way near Rio de Janeiro tonight after a boating accident that has left three people dead and a professional goalkeeper unaccounted for. Rio de Janeiro police say Santos goalkeeper Diógenes is missing following the incident, which happened Tuesday. Authorities say 25 people were involved, and they&#39;ve confirmed three fatalities. The summaries we have don&#39;t say who the three victims were, and they don&#39;t say what caused the accident. Those are the questions investigators will now be working through.
+
+For now, the focus is on finding Diógenes. A search involving this many people tends to move slowly and carefully, and families wait on every update. Police are the source for what&#39;s known so far, and the details may change as more information comes in. Santos hasn&#39;t been quoted in the material we have, but expect the club and Brazilian football to rally around this story in the hours ahead. We&#39;ll bring you more when there&#39;s a confirmed update on Diógenes or on what happened out on the water." onclick="playStory(14)">
+<div class="kicker"><span class="num">15</span><span class="stag" style="background:#8a4a1a">SPORTS</span></div>
+<div class="stitle">Santos Goalkeeper Diógenes Missing After Boat Accident Near Rio</div>
+<div class="sbody">Rescue efforts are under way near Rio de Janeiro tonight after a boating accident that has left three people dead and a professional goalkeeper unaccounted for. Rio de Janeiro police say Santos goalkeeper Diógenes is missing following the incident, which happened Tuesday. Authorities say 25 people were involved, and they&#39;ve confirmed three fatalities. The summaries we have don&#39;t say who the three victims were, and they don&#39;t say what caused the accident. Those are the questions investigators will now be working through.
+
+For now, the focus is on finding Diógenes. A search involving this many people tends to move slowly and carefully, and families wait on every update. Police are the source for what&#39;s known so far, and the details may change as more information comes in. Santos hasn&#39;t been quoted in the material we have, but expect the club and Brazilian football to rally around this story in the hours ahead. We&#39;ll bring you more when there&#39;s a confirmed update on Diógenes or on what happened out on the water.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="15" data-speech="SPORTS. Giants&#39; McCarthy Has a Fractured Thumb, and Winston Takes Over. J.J. McCarthy&#39;s exit from Monday night&#39;s game turns out to be more than a scare. The Giants quarterback has a fractured right thumb, and coach John Harbaugh said Tuesday it will sideline him for &quot;a few weeks.&quot; That makes Winston the team&#39;s QB1 going forward. McCarthy went down late in New York&#39;s 17-10 loss to the Lions, a game Detroit&#39;s defense controlled on its way to a fourth straight win.
+
+The Giants were already behind in that game, so the injury added to a night that went wrong in several ways. Now Harbaugh has to decide how to run his offense with a new starter under center. Harbaugh&#39;s &quot;few weeks&quot; doesn&#39;t give a firm return date, and the exact timeline will likely depend on how the thumb heals. A thumb fracture on a throwing hand is a real problem for a quarterback, which is why the team isn&#39;t rushing a timetable. For the Giants, the immediate question is whether Winston can steady things in the games that remain. We&#39;ll keep watching for updates on McCarthy&#39;s recovery." onclick="playStory(15)">
+<div class="kicker"><span class="num">16</span><span class="stag" style="background:#8a4a1a">SPORTS</span></div>
+<div class="stitle">Giants&#39; McCarthy Has a Fractured Thumb, and Winston Takes Over</div>
+<div class="sbody">J.J. McCarthy&#39;s exit from Monday night&#39;s game turns out to be more than a scare. The Giants quarterback has a fractured right thumb, and coach John Harbaugh said Tuesday it will sideline him for &quot;a few weeks.&quot; That makes Winston the team&#39;s QB1 going forward. McCarthy went down late in New York&#39;s 17-10 loss to the Lions, a game Detroit&#39;s defense controlled on its way to a fourth straight win.
+
+The Giants were already behind in that game, so the injury added to a night that went wrong in several ways. Now Harbaugh has to decide how to run his offense with a new starter under center. Harbaugh&#39;s &quot;few weeks&quot; doesn&#39;t give a firm return date, and the exact timeline will likely depend on how the thumb heals. A thumb fracture on a throwing hand is a real problem for a quarterback, which is why the team isn&#39;t rushing a timetable. For the Giants, the immediate question is whether Winston can steady things in the games that remain. We&#39;ll keep watching for updates on McCarthy&#39;s recovery.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#6a2a8a">BBALL</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="16" data-speech="BBALL. Warriors Land Anthony Davis in Four-Player Blockbuster, and Draymond Green Is Headed to Washington. Golden State has traded for Anthony Davis, and it cost them Draymond Green. ESPN&#39;s Shams Charania, citing sources, reports that Davis is going to the Warriors and Green is going to the Wizards in a four-player deal. The package from Golden State&#39;s side is big. One breakdown of the trade says Davis comes to the Warriors for Green, Kristaps Porzingis, Moses Moody and a 2032 first-round pick. That&#39;s three players and a long-dated draft pick going out for one star. The framing around the move is that the Warriors have gone all-in on another title. Analysts are now asking whether Golden State is much improved, and one set of trade grades says Washington gets the edge, but only barely. That tells you how closely the two sides are being judged. The deal also left a loose end, because Green may not stay in Washington. LeBron James was asked about the possibility of Green joining the 76ers if the Wizards waive him. James deferred to Philadelphia&#39;s front office, but he did say Green is valuable to contenders. So the Warriors have their new star, Washington has a handful of pieces and a pick, and Green&#39;s next stop may not be settled yet." onclick="playStory(16)">
+<div class="kicker"><span class="num">17</span><span class="stag" style="background:#6a2a8a">BBALL</span></div>
+<div class="stitle">Warriors Land Anthony Davis in Four-Player Blockbuster, and Draymond Green Is Headed to Washington</div>
+<div class="sbody">Golden State has traded for Anthony Davis, and it cost them Draymond Green. ESPN&#39;s Shams Charania, citing sources, reports that Davis is going to the Warriors and Green is going to the Wizards in a four-player deal. The package from Golden State&#39;s side is big. One breakdown of the trade says Davis comes to the Warriors for Green, Kristaps Porzingis, Moses Moody and a 2032 first-round pick. That&#39;s three players and a long-dated draft pick going out for one star. The framing around the move is that the Warriors have gone all-in on another title. Analysts are now asking whether Golden State is much improved, and one set of trade grades says Washington gets the edge, but only barely. That tells you how closely the two sides are being judged. The deal also left a loose end, because Green may not stay in Washington. LeBron James was asked about the possibility of Green joining the 76ers if the Wizards waive him. James deferred to Philadelphia&#39;s front office, but he did say Green is valuable to contenders. So the Warriors have their new star, Washington has a handful of pieces and a pick, and Green&#39;s next stop may not be settled yet.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div><div class="card" data-idx="17" data-speech="BBALL. Lillard Returns After 14 Missed Games and Scores 24 in 26 Minutes as Blazers Beat Nets. Damian Lillard needed only 26 minutes to remind the Trail Blazers what they&#39;d been missing. He scored 24 points in his return on Tuesday night, and Portland beat the Nets 132-118. Lillard had been out for the previous 14 games. A 14-game absence is a long stretch for a team&#39;s top scorer, and a 14-point win in his first night back is the kind of result Portland wanted. His scoring pace was efficient, close to a point a minute. The limited minutes suggest the team was careful with him, though the summary doesn&#39;t say whether that was a formal restriction. The Blazers scored 132 and never looked back against Brooklyn. Portland now gets to see what a healthy Lillard does to the rotation over a longer run. The next few games will show whether he can keep up that scoring on a normal workload." onclick="playStory(17)">
+<div class="kicker"><span class="num">18</span><span class="stag" style="background:#6a2a8a">BBALL</span></div>
+<div class="stitle">Lillard Returns After 14 Missed Games and Scores 24 in 26 Minutes as Blazers Beat Nets</div>
+<div class="sbody">Damian Lillard needed only 26 minutes to remind the Trail Blazers what they&#39;d been missing. He scored 24 points in his return on Tuesday night, and Portland beat the Nets 132-118. Lillard had been out for the previous 14 games. A 14-game absence is a long stretch for a team&#39;s top scorer, and a 14-point win in his first night back is the kind of result Portland wanted. His scoring pace was efficient, close to a point a minute. The limited minutes suggest the team was careful with him, though the summary doesn&#39;t say whether that was a formal restriction. The Blazers scored 132 and never looked back against Brooklyn. Portland now gets to see what a healthy Lillard does to the rotation over a longer run. The next few games will show whether he can keep up that scoring on a normal workload.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div><div class="sh"><span class="sl" style="background:#d4660a">AI</span><div class="sln"></div></div><div class="sl-list"><div class="card" data-idx="18" data-speech="AI. Batch API for Lease Audits: Stack the Discounts and Key Everything by ID. Nothing in today&#39;s headlines is a new capability you can use, so here&#39;s a fallback lesson, and it&#39;s about the batch API, which most power users treat as a simple half-price coupon. The non-obvious move is stacking it with prompt caching. Batches don&#39;t run in order or on a schedule you control, and individual requests can take longer than the default five-minute cache window. So put the one-hour cache setting on your shared prefix, or you&#39;ll quietly pay full price for the part you thought was cached.
+
+Here&#39;s the concrete setup. Say you&#39;re auditing sixty leases at once. Your system prompt holds the abstraction rubric, your late-fee and escalation rules, and the building&#39;s house style. That goes first, marked for the one-hour cache. Each lease goes after it as the only part that changes. The batch discount is 50 percent on input and output, and the cached prefix gets its own savings on top.
+
+Set each request&#39;s custom ID to the Buildium lease ID, not a counter. Results come back in no guaranteed order, so the ID is your only join key. Pair that with a forced tool call that carries a JSON schema for renewal date, escalation terms, late-fee language and a flags array. Then you&#39;re writing rows to a sheet, not parsing prose.
+
+Failure handling is where this gets elegant. Every result comes back as succeeded, errored, canceled or expired. Don&#39;t rerun the whole batch. Filter for anything that isn&#39;t succeeded and resubmit only those IDs, with a ledger recording what&#39;s already landed, so a crashed ingest job can&#39;t double-write.
+
+Then add a tiering trick. Run the whole stack through Haiku as a cheap triage pass that only answers &quot;is anything odd in this lease?&quot; Send just the flagged ones to a second batch on Opus for the careful read. On a typical portfolio, most leases are boring, so the expensive tier sees maybe a fifth of them.
+
+Know the limits before you design around them. Batches expire after 24 hours, though most finish much sooner, and results stay retrievable for a limited window, so ingest promptly. This isn&#39;t for anything interactive, like a tenant waiting on an email reply. It&#39;s for the overnight rent-roll audit, the quarterly violation sweep, or re-abstracting every vendor contract when your template changes. Submit at midnight from your Mac mini, poll at breakfast, and have a clean exceptions list waiting before your first call." onclick="playStory(18)">
+<div class="kicker"><span class="num">19</span><span class="stag" style="background:#d4660a">AI</span></div>
+<div class="stitle">Batch API for Lease Audits: Stack the Discounts and Key Everything by ID</div>
+<div class="sbody">Nothing in today&#39;s headlines is a new capability you can use, so here&#39;s a fallback lesson, and it&#39;s about the batch API, which most power users treat as a simple half-price coupon. The non-obvious move is stacking it with prompt caching. Batches don&#39;t run in order or on a schedule you control, and individual requests can take longer than the default five-minute cache window. So put the one-hour cache setting on your shared prefix, or you&#39;ll quietly pay full price for the part you thought was cached.
+
+Here&#39;s the concrete setup. Say you&#39;re auditing sixty leases at once. Your system prompt holds the abstraction rubric, your late-fee and escalation rules, and the building&#39;s house style. That goes first, marked for the one-hour cache. Each lease goes after it as the only part that changes. The batch discount is 50 percent on input and output, and the cached prefix gets its own savings on top.
+
+Set each request&#39;s custom ID to the Buildium lease ID, not a counter. Results come back in no guaranteed order, so the ID is your only join key. Pair that with a forced tool call that carries a JSON schema for renewal date, escalation terms, late-fee language and a flags array. Then you&#39;re writing rows to a sheet, not parsing prose.
+
+Failure handling is where this gets elegant. Every result comes back as succeeded, errored, canceled or expired. Don&#39;t rerun the whole batch. Filter for anything that isn&#39;t succeeded and resubmit only those IDs, with a ledger recording what&#39;s already landed, so a crashed ingest job can&#39;t double-write.
+
+Then add a tiering trick. Run the whole stack through Haiku as a cheap triage pass that only answers &quot;is anything odd in this lease?&quot; Send just the flagged ones to a second batch on Opus for the careful read. On a typical portfolio, most leases are boring, so the expensive tier sees maybe a fifth of them.
+
+Know the limits before you design around them. Batches expire after 24 hours, though most finish much sooner, and results stay retrievable for a limited window, so ingest promptly. This isn&#39;t for anything interactive, like a tenant waiting on an email reply. It&#39;s for the overnight rent-roll audit, the quarterly violation sweep, or re-abstracting every vendor contract when your template changes. Submit at midnight from your Mac mini, poll at breakfast, and have a clean exceptions list waiting before your first call.</div>
+<div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+</div></div>
+<div class="footer">
+    Generated by Claude AI &middot; Reuters &middot; NYT &middot; BBC &middot; FT &middot; MarketWatch &middot; ESPN &middot; The Real Deal &middot; HousingWire<br>
+    Wednesday, December 30, 2026 &middot; Your Daily Brief
+</div>
+<div class="player">
+  <div class="pnow"><span>Now Playing</span><span class="pnow-t" id="nt">Tap Play All to begin</span></div>
+  <div class="pctrl">
+    <button class="pbtn" onclick="togglePlay()"><svg id="pi" width="20" height="20" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+    <button class="pskip" onclick="skipNext()"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg></button>
+    <div class="pw">
+      <div class="pt" onclick="seek(event)"><div class="pf" id="pf"></div></div>
+      <div class="tr"><span id="tc">0:00</span><span id="tt">0:00</span></div>
+    </div>
+    <button class="spd" id="sb" onclick="cycleSPd()">1.1x</button>
+  </div>
+</div>
+<script>
+const cards=Array.from(document.querySelectorAll('.card'));
+const stories=cards.map(c=>({title:c.querySelector('.stitle').textContent,speech:c.dataset.speech}));
+let cur=-1,going=false,paused=false,allMode=false,si=2,utt=null,dur=0,el=0,ts=null,tid=null;
+    const spds=[0.85,1,1.1,1.2,1.5,1.75],slab=['0.85x','1x','1.1x','1.2x','1.5x','1.75x'];
+const syn=window.speechSynthesis;
+function gv(){
+  const v=syn.getVoices();
+  const preferred=['Samantha','Karen','Daniel','Google US English','Google UK English Female','Microsoft Zira','Microsoft Mark','Moira','Tessa'];
+  for(const name of preferred){const f=v.find(x=>x.name.includes(name)&&x.lang.startsWith('en'));if(f)return f;}
+  return v.find(x=>x.lang==='en-US')||v.find(x=>x.lang.startsWith('en'))||v[0];
+}
+function fmt(s){if(!s||isNaN(s))return'0:00';return Math.floor(s/60)+':'+(Math.floor(s%60)+'').padStart(2,'0');}
+function tick(){if(!ts)return;el=(Date.now()-ts)/1000;document.getElementById('pf').style.width=Math.min(el/dur*100,100)+'%';document.getElementById('tc').textContent=fmt(el);}
+function setActive(i){cards.forEach(c=>c.classList.remove('active'));if(i>=0){cards[i].classList.add('active');cards[i].scrollIntoView({behavior:'smooth',block:'center'});}}
+function playStory(i,auto=false){
+  if(!auto)allMode=false;
+  syn.cancel();clearInterval(tid);going=false;paused=false;
+  cur=i;const s=stories[i];
+  document.getElementById('nt').textContent=s.title;
+  setActive(i);
+  utt=new SpeechSynthesisUtterance(s.speech);
+  utt.rate=spds[si];utt.pitch=1.05;utt.volume=1;
+  const v=gv();if(v)utt.voice=v;
+  dur=s.speech.split(' ').length/(150*spds[si])*60;
+  document.getElementById('tt').textContent=fmt(dur);
+  document.getElementById('tc').textContent='0:00';
+  document.getElementById('pf').style.width='0%';
+  utt.onstart=()=>{going=true;ts=Date.now();tid=setInterval(tick,600);document.getElementById('pi').innerHTML='<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';};
+  utt.onend=()=>{going=false;clearInterval(tid);document.getElementById('pf').style.width='100%';document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>';if(allMode&&cur<stories.length-1)setTimeout(()=>playStory(cur+1,true),700);else if(allMode){document.getElementById('nt').textContent='  All stories complete!';setActive(-1);allMode=false;}};
+  utt.onerror=()=>{going=false;clearInterval(tid);document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>'};
+  syn.speak(utt);
+}
+function togglePlay(){
+  if(!going&&!paused){if(cur===-1&&stories.length){allMode=true;playStory(0,true);}else if(cur>=0)playStory(cur,allMode);return;}
+  if(going){syn.pause();going=false;paused=true;clearInterval(tid);document.getElementById('pi').innerHTML='<path d="M8 5v14l11-7z"/>';}
+  else{syn.resume();going=true;paused=false;ts=Date.now()-(el*1000);tid=setInterval(tick,600);document.getElementById('pi').innerHTML='<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';}
+}
+function skipNext(){if(cur<stories.length-1)playStory(cur+1,allMode);}
+function startAll(){allMode=true;playStory(0,true);}
+function cycleSpd(){si=(si+1)%spds.length;document.getElementById('sb').textContent=slab[si];if(going||paused){const i=cur;syn.cancel();clearInterval(tid);going=false;paused=false;playStory(i,allMode);}}
+function seek(e){el=(e.offsetX/e.currentTarget.offsetWidth)*dur;if(cur>=0){const i=cur;syn.cancel();clearInterval(tid);going=false;paused=false;playStory(i,allMode);}}
+if(syn.onvoiceschanged!==undefined)syn.onvoiceschanged=()=>{};
+</script>
+</body>
+</html>
