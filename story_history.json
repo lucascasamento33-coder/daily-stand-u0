@@ -1,111 +1,4 @@
 {
-  "2026-12-19": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Where Rates Stand: A Hiking Fed, a 10-Year Near 4.90%, and Agency Money Still Moving",
-      "facts": "There's no fresh rate print in today's headlines, so here's the most recent picture. The Fed raised rates this month and signaled more to come."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Council Bill Would Study Safety and Cost of Expanding Plastic Pipes in NYC Buildings",
-      "facts": "A City Council bill would call for a study of the safety and cost of expanding the use of plastic pipes in New York City buildings. Crain's New York Business reported it."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "EMP Capital Pays $26.6 Million for the Astoria Steinway Street Site It Planned a 335-Unit Project On",
-      "facts": "EMP Capital Group has closed on the Astoria site where it had spent months planning and financing a multifamily project. Property records show it paid $26.6 million for 35-19 Steinway Street."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Bronx Stabilized Building Sales Fall 61% After the Rent Freeze While Brooklyn Prices Jump 28%",
-      "facts": "The first market data since the rent freeze shows a sharp split between boroughs. Bushwick Daily reports that Bronx rent-stabilized building sales dropped 61% after the freeze, while Brooklyn prices jumped 28%."
-    },
-    {
-      "section": "Economy",
-      "title": "U.S. Puts 47 More Targets on Its Trade Blacklist as Criticism Over A.I. Chip Exports Grows",
-      "facts": "The Trump administration has added 47 targets to its trade blacklist, and they include companies tied to Megaspeed, a firm caught up in the Nvidia scandal. The move comes as the administration faces criticism that it hasn't done enough to police exports of artificial intelligence technology."
-    },
-    {
-      "section": "Economy",
-      "title": "An Explosion in Cyberattacks Is Hitting Services and Big Brands",
-      "facts": "Hacking has exploded over the last two months, and the targets include both public services and household-name brands. That's the picture from a new BBC analysis, which says it has never seen this many cyberattacks."
-    },
-    {
-      "section": "Economy",
-      "title": "Cartel of Building Firms Rigged Bids for Schools and Hospitals, Regulator Finds",
-      "facts": "An illegal cartel in the construction industry rigged bids for public projects, including schools and hospitals. That's the finding of Britain's Competition and Markets Authority."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Anthropic's Stock Surge Pushes Its Value Past $2 Trillion",
-      "facts": "Anthropic is now worth more than $2 trillion. A surge in its stock has pushed the company's market value past that mark."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Cannabis Stocks Crater After Judge Recommends Against Rescheduling Recreational Weed",
-      "facts": "Marijuana stocks took a beating on Friday. One cannabis ETF finished the day down 25%, a drop that would rattle any investor, and it came after a DEA judge recommended against rescheduling marijuana for recreational use."
-    },
-    {
-      "section": "World News",
-      "title": "Powerful Floods Kill 11 in Ecuador, With More People Missing",
-      "facts": "Rescuers in western Ecuador are searching for missing people tonight after powerful floods killed at least 11. The worst-hit places are the towns of San Vicente and Manta."
-    },
-    {
-      "section": "World News",
-      "title": "France Gets Its Election-Year Budget as Lecornu Survives No-Confidence Votes",
-      "facts": "France now has a budget, but the government had to fight through a gauntlet to get one. Prime Minister S\u00e9bastien Lecornu survived several no-confidence votes on Friday, and that ensured the budget's passage."
-    },
-    {
-      "section": "World News",
-      "title": "Trump Threatens to Pull U.S. Troops From South Korea Over Trade Deficit",
-      "facts": "President Trump is putting American troops on the bargaining table with South Korea. He says he'll pull U.S."
-    },
-    {
-      "section": "World News",
-      "title": "Washington Presses Ahead With Proposed $7 Billion Weapons Sale to Israel",
-      "facts": "The United States is moving forward with a proposed $7 billion weapons deal for Israel, and the timing is notable. The push comes just days before President Trump is due to host Israel's new prime minister."
-    },
-    {
-      "section": "US News",
-      "title": "Judge Orders Trump Administration to Restore More Than $7 Billion in Grants to Blue States",
-      "facts": "The Energy Department has told a court, in its own filings, why it cut the money. It said the funding was going to states that did not vote for President Trump."
-    },
-    {
-      "section": "US News",
-      "title": "State Department Moves to Deport More Than 4,400 Somalis, Calling Them a Threat",
-      "facts": "More than 4,400 Somalis living in the United States without green cards could be forced to leave the country. The State Department is moving to deport them, and it describes them as a threat."
-    },
-    {
-      "section": "US News",
-      "title": "Supreme Court Memo Reveals Battle With Justice Department Over Dobbs Leak Inquiry",
-      "facts": "The Supreme Court is so worried about how the Justice Department is handling the Dobbs leak investigation that it hired its own outside lawyer. That's what a court memo shows."
-    },
-    {
-      "section": "Sports",
-      "title": "Whitecaps Win Vancouver's First MLS Cup, and Revolution Lose a Sixth Straight Final",
-      "facts": "Vancouver has its first MLS Cup. The Whitecaps beat the New England Revolution 1-0 in Friday night's final."
-    },
-    {
-      "section": "Sports",
-      "title": "MLB Ends Special Pride Night Uniforms, Citing \"Needless, Counterproductive Controversy\"",
-      "facts": "Major League Baseball is taking the special jerseys and caps out of Pride Night. The league will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Haliburton Out for Extended Time With Aggravated Hamstring Strain",
-      "facts": "Tyrese Haliburton's season just hit a significant bump. ESPN's Shams Charania reports, citing sources, that the Pacers star will miss extended time with an aggravated strain of his left hamstring."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Secret NBA-Union Deal Minimized Kawhi Leonard's Punishment and Blindsided the Clippers",
-      "facts": "The NBA and the players' union cut a deal behind closed doors, and the Clippers didn't see it coming. According to sources who spoke to ESPN, the league and the union secretly negotiated a minimized punishment for Kawhi Leonard."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Prompt Caching for Scheduled Tasks: The Cache Won't Survive Until Tomorrow, So Build for the Run",
-      "facts": "Nothing in today's headlines is a new capability you can use, so this is a fallback lesson, and it starts with a trap. If you assume prompt caching makes your daily scheduled tasks cheaper because the prompt is the same every morning, you're mostly wrong."
-    }
-  ],
   "2026-12-20": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1129,6 +1022,103 @@
       "section": "Claude & AI",
       "title": "Observability for Headless Agents: Log the Silence, Not Just the Success",
       "facts": "Nothing in today's headlines is a new capability you can use, so here's a fallback lesson on the failure you won't see coming: the scheduled task that \"succeeds\" and quietly does nothing. On a headless Mac mini running a dozen jobs, a green exit code tells you almost nothing."
+    }
+  ],
+  "2026-12-30": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "The 10-Year Is Heading for Its Highest Year-End Level in 25 Years",
+      "facts": "The Washington Post says the Treasury rate that anchors mortgage pricing is set to finish the year at its highest year-end level in 25 years. That's the headline for anyone with a loan coming due."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Mamdani Rules Out a Property Tax Hike for the Coming Year",
+      "facts": "Mayor Zohran Mamdani has ruled out raising New York City property taxes for the coming year, according to CPA Practice Advisor. For owners of multifamily buildings, the tax bill is one of the biggest lines in the operating budget, so any signal on it matters."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Dermot and Affinius Capital Secure $125 Million for 220 East 72nd Street",
+      "facts": "Dermot Company and Affinius Capital have secured $125 million tied to 220 East 72nd Street on the Upper East Side, Commercial Observer reports. The headline gives us the two names, the dollar figure, and the address."
+    },
+    {
+      "section": "Economy",
+      "title": "America Is Making Drugs Again, and Weight-Loss Medications Are Behind It",
+      "facts": "A factory boom is under way in the American drug industry, and the engine is a single class of medication: GLP-1s. These blockbuster drugs are driving new manufacturing activity in states like North Carolina."
+    },
+    {
+      "section": "Economy",
+      "title": "AI's Top CEOs Head to Capitol Hill, and Rivals Wonder Who Safety Rules Will Help",
+      "facts": "The heads of the biggest artificial intelligence companies are due to face questions from a new Democratic-led Congress. The hearings are coming, and the argument over what they'll accomplish has already started."
+    },
+    {
+      "section": "Economy",
+      "title": "Poundstretcher Gets 10 Business Days to Find a Lifeline",
+      "facts": "British discount chain Poundstretcher is on the brink of administration. It now has 10 business days of breathing room from its creditors while efforts continue to find a new owner."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Dow and S&P 500 Flash Their First \"Death Crosses\" Since April 2025",
+      "facts": "Two of Wall Street's most-watched benchmarks just lit up one of the market's scariest-sounding warning signs. Both the Dow and the S&P 500 have now posted a \"death cross,\" their first since April 2025."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Gifting $19,000 Tax-Free Sounds Simple. Family Expectations Complicate It.",
+      "facts": "Handing a relative $19,000 with no tax bill sounds like the easiest move in retirement planning. MarketWatch says it's more complicated than that."
+    },
+    {
+      "section": "World News",
+      "title": "Russia Hits Ukraine's Power Grid Again, Hours Before a New Year Ceasefire",
+      "facts": "Miners are trapped underground in Ukraine tonight after another round of Russian attacks, which struck just hours before a New Year ceasefire is meant to begin. At least one person was killed."
+    },
+    {
+      "section": "World News",
+      "title": "Bangladesh Launches Security Crackdown After Sheikh Hasina's Failed Return",
+      "facts": "Bangladesh's authorities have launched a security crackdown, and the trigger is the failed attempt by ousted leader Sheikh Hasina to come home. Officials say the operation is aimed at eliminating \"terrorism.\" They say her attempted return set off violence, though the reporting I have doesn't spell out what happened or who was hurt."
+    },
+    {
+      "section": "World News",
+      "title": "Iran Warns South Korea of \"Consequences\" Over Naval Operations Near Hormuz",
+      "facts": "Iran is warning South Korea that it will face \"consequences\" for expanding its naval operations into waters closer to Iran's shores. The warning centers on the area near the Strait of Hormuz, the narrow shipping lane that makes any naval activity there sensitive."
+    },
+    {
+      "section": "US News",
+      "title": "Rubio Phones Castro's Grandson After U.S. Strike on Cuba, Warns of More Force",
+      "facts": "Secretary of State Marco Rubio has picked up the phone to Fidel Castro's grandson. The call came after the U.S."
+    },
+    {
+      "section": "US News",
+      "title": "Medicaid Work Requirements Start Friday, and Hospitals Brace for \"Chaos\"",
+      "facts": "Hospitals and nonprofits across the country are racing the clock this week, and some of the people closest to the problem are already predicting \"chaos.\" On Friday, a wave of states will begin enforcing new work requirements for Medicaid recipients. The rules mean people covered by the program will face new conditions to stay enrolled."
+    },
+    {
+      "section": "US News",
+      "title": "What Just Happened? How 2026 Handed Democrats Both Chambers of Congress",
+      "facts": "When this year began, few would have said the political map would look like this. As 2026 closes, Democrats are set to hold both the House and the Senate."
+    },
+    {
+      "section": "Sports",
+      "title": "Santos Goalkeeper Di\u00f3genes Missing After Boat Accident Near Rio",
+      "facts": "Rescue efforts are under way near Rio de Janeiro tonight after a boating accident that has left three people dead and a professional goalkeeper unaccounted for. Rio de Janeiro police say Santos goalkeeper Di\u00f3genes is missing following the incident, which happened Tuesday."
+    },
+    {
+      "section": "Sports",
+      "title": "Giants' McCarthy Has a Fractured Thumb, and Winston Takes Over",
+      "facts": "J.J. McCarthy's exit from Monday night's game turns out to be more than a scare."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Warriors Land Anthony Davis in Four-Player Blockbuster, and Draymond Green Is Headed to Washington",
+      "facts": "Golden State has traded for Anthony Davis, and it cost them Draymond Green. ESPN's Shams Charania, citing sources, reports that Davis is going to the Warriors and Green is going to the Wizards in a four-player deal."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Lillard Returns After 14 Missed Games and Scores 24 in 26 Minutes as Blazers Beat Nets",
+      "facts": "Damian Lillard needed only 26 minutes to remind the Trail Blazers what they'd been missing. He scored 24 points in his return on Tuesday night, and Portland beat the Nets 132-118."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Batch API for Lease Audits: Stack the Discounts and Key Everything by ID",
+      "facts": "Nothing in today's headlines is a new capability you can use, so here's a fallback lesson, and it's about the batch API, which most power users treat as a simple half-price coupon. The non-obvious move is stacking it with prompt caching."
     }
   ]
 }
