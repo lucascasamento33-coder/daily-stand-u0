@@ -1,111 +1,4 @@
 {
-  "2026-12-20": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Fed Signals Two More Hikes for 2027, and Debates Dropping the Dot Plot",
-      "facts": "ABC News is reporting that the Fed has raised rates again and that two more hikes are expected in 2027. That turns the hiking cycle into a schedule that lenders will price against."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Council Lifts the Senior Property Tax Exemption Cap to $75,000, and SCRIE/DRIE Gets Streamlined",
-      "facts": "Two tax-relief items for older and disabled New Yorkers are in the headlines, and both touch landlord paperwork. Hoodline reports that the City Council has raised the income cap for the senior property tax exemption to $75,000."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Marcus & Millichap Brokers a $4.85 Million Multifamily Sale in a New York City Suburb",
-      "facts": "Not every multifamily trade is a nine-figure headline, and this one is on the small end. Yield PRO reports that Marcus & Millichap brokered the $4.85 million sale of a multifamily property in a New York City suburb."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "U.S. Office Vacancy Dips to 18.3%, With New York Among the Outperformers",
-      "facts": "New York is one of three markets holding up better than the national office picture, according to a new CommercialCafe report. The report puts average U.S."
-    },
-    {
-      "section": "Economy",
-      "title": "Scottish Retailers Say a Late Christmas Rush Is \"Essential\"",
-      "facts": "The final days before Christmas now carry a lot of weight for Scotland's shops. The Scottish Retail Consortium says a late surge in Christmas shopping is \"essential\" for retailers."
-    },
-    {
-      "section": "Economy",
-      "title": "AI Bots Are Now Making Millions of Phone Calls for Us",
-      "facts": "Your next phone call to a business might come from a machine acting on someone else's behalf. A BBC reporter put it to the test by asking an AI bot to make phone calls for them, and the experiment landed in the headlines this week."
-    },
-    {
-      "section": "Economy",
-      "title": "Food Banks Report a Surge in Demand as Christmas Nears",
-      "facts": "One food bank is describing this season in stark terms. It says it is \"incredibly busy this year,\" and that \"it seems to get worse around Christmas time.\" That's how a food bank put it in a report on the charities trying to ease Christmas anxiety for families."
-    },
-    {
-      "section": "US Stocks",
-      "title": "BofA Calls Cybersecurity Stocks a \"Contra-AI Trade\" Built to Win in Almost Any Scenario",
-      "facts": "Wall Street has spent weeks worrying about whether the AI boom is peaking, and one Bank of America analyst says there's a corner of the market that doesn't depend on the answer. The bank calls cybersecurity stocks a \"contra-AI trade,\" meaning a bet designed to hold up whether AI spending runs hot or cold."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Wired Headphones and Digital Cameras Top Holiday Wish Lists as Retro Tech Rolls On",
-      "facts": "Wired headphones and digital cameras are back at the top of holiday wish lists, and the people asking for them are the ones who grew up with smartphones. A new report says 78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday season."
-    },
-    {
-      "section": "World News",
-      "title": "Serbia Asks for International Help as the U.S. Is Said to Blame Russian Spies for the Factory Blasts",
-      "facts": "The death toll from the explosions at a Serbian TNT plant has risen, and so has the political stakes. At least 16 people were killed and more than 1,700 injured at one of Europe's largest TNT producers."
-    },
-    {
-      "section": "World News",
-      "title": "A Times Investigation Finds Nepal Turned Down Help for Days Before a Flood That Killed Thousands",
-      "facts": "Thousands of people died in the Nepal flood, and a New York Times investigation now says pride and politics played a part. The Times found that Nepal rejected offers of help for days while the disaster unfolded."
-    },
-    {
-      "section": "World News",
-      "title": "Miners Say They Warned Bosses for Weeks Before India's Deadliest Mine Blast in Decades",
-      "facts": "More than 40 people were killed in an explosion at an Indian mine this month, and the workers who survived say the danger was no secret. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions."
-    },
-    {
-      "section": "World News",
-      "title": "Jordan Executes Nine Men in Its Biggest Mass Execution in Nearly a Decade",
-      "facts": "Jordan has carried out nine executions at once, and three of the men were put to death over a deadly church shooting. The other six were executed alongside them."
-    },
-    {
-      "section": "US News",
-      "title": "Senate Extends Surveillance Powers While the Defense Bill Stalls",
-      "facts": "The Senate has approved an extension of surveillance authority, but the bigger drama on Capitol Hill is over a bill that hasn't passed. The National Defense Authorization Act is stuck."
-    },
-    {
-      "section": "US News",
-      "title": "U.S. Ends Deportation Protections for Sudanese Immigrants as Fighting Rages at Home",
-      "facts": "The U.S. government is condemning atrocities in Sudan and, at the same time, preparing to send Sudanese refugees back."
-    },
-    {
-      "section": "US News",
-      "title": "Record Black Turnout Drove Democratic Gains Across the South",
-      "facts": "Across the South, Black voters showed up in record numbers in the midterm elections. That turnout drove Democratic gains in a region long dominated by conservatives."
-    },
-    {
-      "section": "Sports",
-      "title": "Bills Beat the Bears and Clinch the AFC East",
-      "facts": "Josh Allen threw four touchdown passes Saturday night, and the Buffalo Bills used them to win the AFC East. They beat the Chicago Bears 34-28 at Highmark Stadium."
-    },
-    {
-      "section": "Sports",
-      "title": "MLB Players' Union Chief Pushes Back After Latino Liaison Resigns",
-      "facts": "The baseball lockout has taken a new turn, and this one is about the union's unity. After the players' liaison to Latino players resigned, MLBPA chief Bruce Meyer defended the union's solidarity in an interview with ESPN."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "NBA Hits Bucks With Two Lost First-Round Picks, a $15 Million Fine and a Suspended GM",
-      "facts": "The NBA has taken two first-round picks away from the Milwaukee Bucks. The league found that the Bucks circumvented the salary cap when they re-signed Gary Trent Jr."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Cooper Flagg Scores 48 in His Last Game as a Teenager as Mavericks Rout Bulls",
-      "facts": "Cooper Flagg went out as a teenager with a bang. The 19-year-old Dallas star scored 48 points Saturday night as the Mavericks beat the Chicago Bulls 128-107 at American Airlines Center."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Rattle Preview: Build the Proof-Checker Loop Before You Have Access",
-      "facts": "The Defiant reports that Anthropic has previewed Rattle, a language built for proofs, and that's all the headline gives us. So I won't guess at syntax, access, or how it plugs into Claude Code."
-    }
-  ],
   "2026-12-21": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1119,6 +1012,113 @@
       "section": "Claude & AI",
       "title": "Batch API for Lease Audits: Stack the Discounts and Key Everything by ID",
       "facts": "Nothing in today's headlines is a new capability you can use, so here's a fallback lesson, and it's about the batch API, which most power users treat as a simple half-price coupon. The non-obvious move is stacking it with prompt caching."
+    }
+  ],
+  "2026-12-31": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Fed Minutes Lean Toward More Hikes, and Some Officials Are Open to Bigger Ones",
+      "facts": "The December Fed minutes read like a warning label for anyone with a loan maturing in 2027. Reuters says they show a strong lean toward more rate hikes and heightened concern about inflation."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Julia Salazar Tapped to Chair the State Senate Housing Committee",
+      "facts": "Albany has a new gatekeeper for housing bills. Bushwick Daily reports that Bushwick's Julia Salazar has been tapped to chair the New York State Senate Housing Committee."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Greystone Arranges $106 Million Multifamily Refinancing for Bayshore Properties",
+      "facts": "Greystone has provided Bayshore Properties with a $106 million multifamily refinancing, Commercial Observer reports. The headline is thin."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Interborough Express Could Begin Service in 2035, MTA Says",
+      "facts": "The long-promised rail link between Queens and Brooklyn now has a target date, and it's 2035. Governor Hochul released the draft environmental impact statement for the Interborough Express on Wednesday, 6sqft reports."
+    },
+    {
+      "section": "Economy",
+      "title": "Copper Surges After Trump's Latest Tariff Move",
+      "facts": "Copper prices are jumping after the Trump administration's latest tariff action, and the move is already sorting industries into winners and losers. Copper miners rallied after the announcement."
+    },
+    {
+      "section": "Economy",
+      "title": "Trump Signs Ban on Chinese Cars in the US Market",
+      "facts": "President Trump has signed legislation that bans Chinese cars from the American market. The measure is described as one of the biggest motor industry actions by Washington in decades."
+    },
+    {
+      "section": "Economy",
+      "title": "British Energy Bills to Dip Just 1% in Spring, and the Grid Faces Questions",
+      "facts": "Britain's household energy bills are forecast to fall this spring, but only by about 1%. That prediction comes from the energy consultancy Cornwall Insight."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Bitcoin Bursts Through $50,000 as Developers Rally Around a Cryptography Fix",
+      "facts": "Bitcoin just punched through $50,000, and the timing is a year-end surprise. The rally came Thursday."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Wall Street Gets Another Three-Day Weekend as New Year's Day Lands on a Friday",
+      "facts": "If you've got a stock trade on your to-do list for 2026, you're running out of days. New Year's Day falls on a Friday, so Wall Street gets another three-day holiday weekend."
+    },
+    {
+      "section": "World News",
+      "title": "Cuban Officials Say They're Digging In as Washington Demands They Give Up Power",
+      "facts": "\"Over our dead bodies.\" That's the message from Cuban officials to the Trump administration, which wants the country's leaders to step aside. The defiance follows U.S."
+    },
+    {
+      "section": "World News",
+      "title": "Russia and Ukraine Swap Hundreds More Prisoners as the New Year Truce Holds",
+      "facts": "The guns have gone quiet, at least for now. Russia and Ukraine have exchanged hundreds more prisoners, and a New Year ceasefire appears to be holding."
+    },
+    {
+      "section": "World News",
+      "title": "Avalanche Buries a Kashmir Village, Leaving at Least 28 Dead and More Than 60 Missing",
+      "facts": "A massive avalanche has torn through a remote valley in Kashmir and buried a village. At least 28 people are confirmed dead."
+    },
+    {
+      "section": "World News",
+      "title": "Iran Says It's \"Ready for War\" as Reports Say Trump Weighs New Strikes",
+      "facts": "Iran's foreign minister is telling the world his country is ready for war. Abbas Araghchi made the comments after reports that President Trump is considering new military action."
+    },
+    {
+      "section": "US News",
+      "title": "Kohberger Analyzed the Idaho Killings With His Family Before His Arrest, Recording Shows",
+      "facts": "An audio recording is giving the public a new look at what went on inside Bryan Kohberger's family before he was arrested. The recording is of an F.B.I."
+    },
+    {
+      "section": "US News",
+      "title": "Rose Parade Postponed for the First Time Ever as Storms Batter Southern California",
+      "facts": "Pasadena's Rose Parade, a New Year's Day fixture for more than a century, won't roll on schedule this year. Organizers have postponed it for the first time ever."
+    },
+    {
+      "section": "US News",
+      "title": "U.S. Airlines Urge Trump to Drop Proposed 10 Percent Tariff on Brazilian Jets",
+      "facts": "American airlines are pushing back on a proposed tariff that would land on the planes they fly. Several airlines and industry groups have asked President Trump not to impose a 10 percent tariff on aircraft from Brazil."
+    },
+    {
+      "section": "Sports",
+      "title": "Pochettino Says Man United Still Need Signings, Even After Back-to-Back Wins",
+      "facts": "Two wins in a row haven't convinced Mauricio Pochettino that Manchester United are fixed. He said the club still needs new players in the January transfer window, even as it ends the year with consecutive victories."
+    },
+    {
+      "section": "Sports",
+      "title": "49ers Lead the NFL With 10 Pro Bowl Picks While Seven Teams Get Shut Out",
+      "facts": "San Francisco dominated the Pro Bowl vote. The 49ers landed an NFL-high 10 selections for the 2027 Pro Bowl, and nine of them were named NFC starters."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Anthony Davis Gets Draymond Green's Old Locker, and a Saturday Debut Is Coming",
+      "facts": "Anthony Davis is already settling into Draymond Green's old locker, and the Warriors expect him to play his first game Saturday against the Nets. That's according to team sources who spoke to ESPN."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Celtics Finish a Perfect December, Only the Second Undefeated Month in Franchise History",
+      "facts": "Twelve games, twelve wins. The Celtics wrapped up December without a loss on Wednesday night by beating the Bulls 115-100."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Prompt-Injection Defense: Split the Agent That Reads from the Agent That Acts",
+      "facts": "Nothing in today's headlines is a new Claude capability you can use. The Musk and SpaceX dispute and the data-retention and trust stories are company business, so here's a fallback lesson on defending an unattended agent against prompt injection."
     }
   ]
 }
