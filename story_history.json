@@ -1,111 +1,4 @@
 {
-  "2026-12-22": [
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Sticky Core PCE Keeps Rate-Hike Bets Alive, and Gold Is Feeling It",
-      "facts": "Core PCE inflation is staying sticky, and that's keeping more Federal Reserve rate hikes in play. StoneX makes that call in its latest read on the inflation gauge."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "City Council Unveils a Playbook for 110,000 New Homes",
-      "facts": "The City Council has put out what Patch calls a playbook to make room for 110,000 new homes. That's the number the headline gives, and it frames the Council's housing agenda around supply."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "SL Green and Mori Building Pay $257.4 Million for 350 Madison Avenue",
-      "facts": "SL Green Realty has teamed up with Tokyo-based Mori Building Company to buy 350 Madison Avenue, a 25-story office property in Midtown East. The seller is RFR Holding."
-    },
-    {
-      "section": "US Real Estate (NYC Focus)",
-      "title": "Maddd Equities Lands a $61 Million Refi in Mott Haven",
-      "facts": "Jorge Madruga's Maddd Equities has landed a $61 million refinancing for a South Bronx property that's currently occupied by a charter school. Commercial Observer reports that the financing comes from Metropolitan Commercial Bank."
-    },
-    {
-      "section": "Economy",
-      "title": "Even the Skeptics Now Say A.I. Is Squeezing Young Workers Out of Jobs",
-      "facts": "The evidence that artificial intelligence is hurting job prospects for young workers has now won over some of the people who doubted it most. Economists spent a while skeptical that A.I."
-    },
-    {
-      "section": "Economy",
-      "title": "Congress Passes AI Chip Export Limits, and Beijing Threatens Countermeasures",
-      "facts": "Congress has now finished the job. The House followed the Senate in passing the Match Act, a set of export restrictions on artificial intelligence chips."
-    },
-    {
-      "section": "Economy",
-      "title": "UK Borrows Less Than Expected in November, but Growth Gets Marked Down",
-      "facts": "Britain's government borrowed \u00a38.7 billion last month, and that came in lower than expected. That's the headline from official figures on November's public finances."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Tom Lee Sees the S&P 500 Reaching 8,500 by May",
-      "facts": "Tom Lee has put a number and a deadline on the next leg of the market: 8,500 on the S&P 500 by May. His case rests on history."
-    },
-    {
-      "section": "US Stocks",
-      "title": "Citi Says Stocks Have Room to Breathe, but Lack a Crucial Spark",
-      "facts": "Citi's read on the stock market comes down to two ideas. Stocks have room to breathe, but something important is missing."
-    },
-    {
-      "section": "World News",
-      "title": "Argentina Court Set to Rule in the Trial Over Maradona's Death",
-      "facts": "Argentina is about to hear a verdict in the case over how one of its most famous sons died. A court is set to announce its ruling in the trial over Diego Maradona's 2020 death."
-    },
-    {
-      "section": "World News",
-      "title": "Russian Attacks Bring Cold and Layoffs to Ukraine's \"Heart of Steel\"",
-      "facts": "Winter is setting in, and in President Zelensky's hometown the threat is both the cold and the loss of work. The city is preparing for the potential loss of thousands of jobs at a steelworks."
-    },
-    {
-      "section": "World News",
-      "title": "Barrick Declares Force Majeure at Pakistan Mine After Deadly Attack",
-      "facts": "One of the biggest names in mining has stopped work at a key project in Pakistan. The Canadian firm Barrick has suspended operations at its copper-gold mine and declared force majeure after a deadly attack."
-    },
-    {
-      "section": "World News",
-      "title": "Iran Blames the U.S. for an Iraq Strike That Killed Three Iranians and an Iraqi",
-      "facts": "Tehran is pointing the finger at Washington after a deadly strike on a vehicle in Iraq. Iran says the attack in Dhi Qar killed three Iranians and an Iraqi."
-    },
-    {
-      "section": "US News",
-      "title": "Eisenkot Heads to Mar-a-Lago Just 12 Days Into the Job",
-      "facts": "Israel's new prime minister, Eisenkot, is about to take his first big diplomatic trip, and it's to Florida. He'll meet President Trump face to face at Mar-a-Lago, only 12 days after taking office."
-    },
-    {
-      "section": "US News",
-      "title": "Trump's Clemency Decisions Draw Scrutiny: Allies Pardoned, Long-Serving Black Inmates Rejected",
-      "facts": "A new look at President Trump's use of clemency finds two very different outcomes. Allies of the president have received pardons."
-    },
-    {
-      "section": "US News",
-      "title": "Three Workers Dead at a Maine Wreath Company as Federal Officials Investigate",
-      "facts": "Three workers at a Maine company that makes holiday wreaths died during a respiratory virus outbreak in November, and federal officials are now investigating. The company sits in a big seasonal industry in Down East Maine."
-    },
-    {
-      "section": "Sports",
-      "title": "Roberto Mart\u00ednez Takes Over the USMNT After Pochettino's Exit",
-      "facts": "The U.S. men's national team has a new head coach, and he's a familiar name on the international scene."
-    },
-    {
-      "section": "Sports",
-      "title": "DeVito Rallies the Patriots Past the Chiefs",
-      "facts": "Tommy DeVito called it a \"street fight,\" and the Patriots won it. Monday night at Arrowhead Stadium, the New England quarterback engineered a 23-20 comeback over the Kansas City Chiefs, capped by a late touchdown."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Nike Cuts Ties With Kevin Durant Over Rival Youth League",
-      "facts": "Nike has ended its partnership with Kevin Durant, and the Rockets star says he never saw it coming. The company terminated the relationship over Durant's investment in a competing youth basketball league."
-    },
-    {
-      "section": "Basketball (NBA & College)",
-      "title": "Klay Thompson Becomes Third Player Ever to Hit 3,000 Career Threes",
-      "facts": "Klay Thompson has joined a club with only two other members. On Monday night he made the 3,000th three-pointer of his career."
-    },
-    {
-      "section": "Claude & AI",
-      "title": "Opus 5.6 and Sonnet 5.6: Build a Replay Harness Before You Repoint Anything",
-      "facts": "Anthropic has introduced Claude Opus 5.6 and Claude Sonnet 5.6. The headlines don't give benchmarks, pricing, or model IDs, so the move is to measure them yourself rather than trust a launch post."
-    }
-  ],
   "2026-12-23": [
     {
       "section": "US Real Estate (NYC Focus)",
@@ -1124,6 +1017,103 @@
       "section": "Claude & AI",
       "title": "Tool Error Retries: Sort the Failure Before You Decide to Retry",
       "facts": "A Claude outage that ran nine hours and 45 minutes is a good excuse to ask what your scheduled tasks do when the thing they depend on disappears for a whole workday. The non-obvious answer is that retry logic isn't one pattern."
+    }
+  ],
+  "2027-01-02": [
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Julie Menin's First Year as Council Speaker Gets a Look Back",
+      "facts": "Hoodline is out with a review of Julie Menin's first year as City Council Speaker, and for landlords it's a useful moment to take stock of who holds the pen on housing. The headline is all we have, so there are no vote counts or bill details to report here."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Marcus & Millichap Brokers a Bronx Multifamily Sale",
+      "facts": "Marcus & Millichap has brokered the sale of a multifamily property in the Bronx, Yield PRO reports. That's the entire headline."
+    },
+    {
+      "section": "US Real Estate (NYC Focus)",
+      "title": "Midtown Office Availability Drops to Pre-Pandemic Levels",
+      "facts": "Midtown Manhattan's office availability has fallen back to where it stood before the pandemic. Commercial Observer reports the fourth quarter of 2026 was another strong stretch for the Manhattan office market."
+    },
+    {
+      "section": "Economy",
+      "title": "El-Erian Warns Middle East Escalation Could Push the World Toward Recession",
+      "facts": "Economist Mohamed El-Erian is warning that the latest flare-up between the US, Israel and Iran could tip the global economy closer to recession. Professor El-Erian says higher energy costs and higher mortgage rates are \"almost inevitable\" if the escalation continues."
+    },
+    {
+      "section": "Economy",
+      "title": "UK Energy Price Cap Jumps 26% as 20 Million Homes Get a \u00a3100 Payment",
+      "facts": "Britain's energy price cap has jumped by 26%, and households are about to feel it. Gas and electricity costs are rising just as the weather turns colder, which is when people use the most energy."
+    },
+    {
+      "section": "Economy",
+      "title": "New Rules Make It Easier to Cancel a Subscription",
+      "facts": "A small rule change could save a lot of people real money. Firms must now warn customers when a subscription renewal payment is due."
+    },
+    {
+      "section": "US Stocks",
+      "title": "Tax-Loss Selling Has Beaten Down Quality Stocks, and January Could Be the Bargain Window",
+      "facts": "The selling that hammers some stocks in December may be setting up buying opportunities in January. MarketWatch is highlighting six stocks that look attractive because they've been beaten down by tax-loss selling."
+    },
+    {
+      "section": "World News",
+      "title": "Cuba Says the Drones Hit in the U.S. Strike Were Purely \"Defensive\"",
+      "facts": "Cuba is now putting numbers on what the United States hit. The head of the targeted military complex says it housed up to 30 aerial drones and 50 naval drones, and he insists none of them were meant for offensive use."
+    },
+    {
+      "section": "World News",
+      "title": "Ukraine's Drone Makers Recruit Beauticians for Their Steady Hands",
+      "facts": "Ukraine's defense industry has found a talent pool in an unexpected place: the nail salon. Drone makers are trying to recruit more women, and beauticians are turning out to be a strong fit because of their fine motor skills."
+    },
+    {
+      "section": "World News",
+      "title": "K-Pop Star Rain Performs in Myanmar, Stirring Controversy Over a Shunned Government",
+      "facts": "Myanmar rang in the new year with a K-pop show, and the act that performed was Rain. He's described as the biggest K-pop name to perform in the country since the coup."
+    },
+    {
+      "section": "World News",
+      "title": "24 Lebanese Security Officers Hurt in Hezbollah Protests as Standoff Intensifies",
+      "facts": "Twenty-four members of Lebanon's security forces have been hurt in protests by Hezbollah supporters. The Lebanese Army says both army personnel and police officers were attacked."
+    },
+    {
+      "section": "US News",
+      "title": "Missiles Fall on Iran, and the Goal Is Unclear",
+      "facts": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill. That timing is no accident in the eyes of many Washington watchers."
+    },
+    {
+      "section": "US News",
+      "title": "New York Times Finds 44 ICE Hires With Red Flags",
+      "facts": "A New York Times analysis of Immigration and Customs Enforcement's newest hires has turned up dozens of officers with troubling backgrounds. The Times identified 44 of them."
+    },
+    {
+      "section": "US News",
+      "title": "Stewart Brand, Creator of the Whole Earth Catalog, Dies at 88",
+      "facts": "Stewart Brand, the man behind the \"Whole Earth Catalog,\" has died at 88. He was a counterculture guru, and his catalog was a compendium for hippies that won a National Book Award."
+    },
+    {
+      "section": "Sports",
+      "title": "Brazilian Striker Arthur Sales Dies at 24, Nearly Two Weeks After Training Collision",
+      "facts": "Mamelodi Sundowns are mourning a young player. The club announced Friday that Brazilian forward Arthur Sales has died at the age of 24."
+    },
+    {
+      "section": "Sports",
+      "title": "Giants Claim Carson Wentz and Send J.J. McCarthy to Injured Reserve",
+      "facts": "The Giants' quarterback room changed again Friday. New York claimed Carson Wentz off waivers and placed J.J."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Curry Is \"Still a Little Numb\" as Warriors Explain the Draymond Trade",
+      "facts": "Steph Curry says he's \"still a little numb\" after the Warriors traded Draymond Green. Curry and coach Steve Kerr both made clear Friday evening that neither of them was part of the decision to send Green out for Anthony Davis."
+    },
+    {
+      "section": "Basketball (NBA & College)",
+      "title": "Celtics Win 14th Straight Without Tatum as Paul George Drops 33",
+      "facts": "Boston is missing star forward Jayson Tatum and still can't be stopped. Paul George scored 33 points Friday night, and the Celtics beat the Utah Jazz 121-107 at the Delta Center."
+    },
+    {
+      "section": "Claude & AI",
+      "title": "Structured Outputs: Order Your Schema Fields So the Model Has to Show Its Work",
+      "facts": "Nothing in today's headlines is a new capability you can use, so here's a fallback lesson on structured outputs, and the trick isn't the schema itself but the order of the fields inside it. Models generate fields in the sequence you declare them."
     }
   ]
 }
